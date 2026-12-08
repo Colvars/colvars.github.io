@@ -88,9 +88,11 @@ Inheritance diagram for colvar_grid&lt; T &gt;:</div>
 <div class="center"><img src="classcolvar__grid__inherit__graph.png" border="0" usemap="#acolvar__grid_3_01T_01_4_inherit__map" alt="Inheritance graph"/></div>
 <map name="acolvar__grid_3_01T_01_4_inherit__map" id="acolvar__grid_3_01T_01_4_inherit__map">
 <area shape="rect" title="Grid of values of a function of several collective variables." alt="" coords="83,155,199,181"/>
+<area shape="rect" href="classcolvar__grid__scalar__function.html" title="Grid of a scalar function of the colvars." alt="" coords="77,229,204,271"/>
 <area shape="rect" href="classcolvar__grid__params.html" title="Unified base class for grid of values of a function of several collective variables." alt="" coords="5,80,140,107"/>
 <area shape="rect" href="classcolvarparse.html" title="Base class containing parsing functions; all objects which need to parse input inherit from this." alt="" coords="165,80,255,107"/>
 <area shape="rect" href="classcolvarparams.html" title=" " alt="" coords="160,5,260,32"/>
+<area shape="rect" href="classcolvargrid__integrate.html" title="Integrate (1D, 2D or 3D) gradients." alt="" coords="73,319,208,345"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -323,7 +325,7 @@ virtual T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href=
 <tr class="separator:ad4dcf2f50185200905c01061462ce1c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a38d00c25455794f8a98c6f62ce23057e"><td class="memItemLeft" align="right" valign="top"><a id="a38d00c25455794f8a98c6f62ce23057e"></a>
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar__grid.html#a38d00c25455794f8a98c6f62ce23057e">value_input</a> (std::vector&lt; int &gt; const &amp;ix, T const &amp;t, size_t const &amp;imult=0, bool add=false)</td></tr>
-<tr class="memdesc:a38d00c25455794f8a98c6f62ce23057e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the value from a formatted output and transform it into the internal representation (the two may be different, e.g. when using <a class="el" href="classcolvar__grid__count.html" title="Colvar_grid derived class to hold counters in discrete n-dim colvar space.">colvar_grid_count</a>) <br /></td></tr>
+<tr class="memdesc:a38d00c25455794f8a98c6f62ce23057e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the value from a formatted output and transform it into the internal representation (the two may be different, e.g. when using colvar_grid_count) <br /></td></tr>
 <tr class="separator:a38d00c25455794f8a98c6f62ce23057e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a77d2af2858f9081521b14ccad4ca0cc1"><td class="memItemLeft" align="right" valign="top"><a id="a77d2af2858f9081521b14ccad4ca0cc1"></a>
 std::vector&lt; int &gt; const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar__grid.html#a77d2af2858f9081521b14ccad4ca0cc1">new_index</a> () const</td></tr>
@@ -551,10 +553,8 @@ size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cl
 std::vector&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar__grid.html#a55315b2161c9487ade559bf1174b31dd">data</a></td></tr>
 <tr class="memdesc:a55315b2161c9487ade559bf1174b31dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Low-level array of values. <br /></td></tr>
 <tr class="separator:a55315b2161c9487ade559bf1174b31dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a20d09cac84efdd3a92c983e7bac02aa6"><td class="memItemLeft" align="right" valign="top"><a id="a20d09cac84efdd3a92c983e7bac02aa6"></a>
-std::vector&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar__grid.html#a20d09cac84efdd3a92c983e7bac02aa6">new_data</a></td></tr>
-<tr class="memdesc:a20d09cac84efdd3a92c983e7bac02aa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Newly read data (used for count grids, when adding several grids read from disk) <br /></td></tr>
-<tr class="separator:a20d09cac84efdd3a92c983e7bac02aa6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb92d02dd6bffe56216d98adcaf8d12c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar__grid.html#aeb92d02dd6bffe56216d98adcaf8d12c">new_data</a></td></tr>
+<tr class="separator:aeb92d02dd6bffe56216d98adcaf8d12c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af677742f27496b127887c4443c1fb5fd"><td class="memItemLeft" align="right" valign="top"><a id="af677742f27496b127887c4443c1fb5fd"></a>
 std::vector&lt; <a class="el" href="classcolvar.html">colvar</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar__grid.html#af677742f27496b127887c4443c1fb5fd">cv</a></td></tr>
 <tr class="memdesc:af677742f27496b127887c4443c1fb5fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colvars collected in this grid. <br /></td></tr>
@@ -1209,6 +1209,24 @@ template&lt;class T &gt; </div>
 
 </div>
 </div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="aeb92d02dd6bffe56216d98adcaf8d12c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb92d02dd6bffe56216d98adcaf8d12c">&#9670;&nbsp;</a></span>new_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;T&gt; <a class="el" href="classcolvar__grid.html">colvar_grid</a>&lt; T &gt;::new_data</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Newly read data, saved when adding a grid read from disk if a parent grid needs it (e.g. the count grid of a gradient grid, see has_parent_data) </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="colvargrid_8h_source.html">colvargrid.h</a></li>
 <li><a class="el" href="colvargrid__def_8h_source.html">colvargrid_def.h</a></li>
@@ -1216,7 +1234,7 @@ template&lt;class T &gt; </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Fri Dec 4 2026 14:46:45 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Tue Dec 8 2026 16:29:49 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

@@ -96,21 +96,21 @@ Collaboration diagram for colvarbias_opes:</div>
 <div class="dyncontent">
 <div class="center"><img src="classcolvarbias__opes__coll__graph.png" border="0" usemap="#acolvarbias__opes_coll__map" alt="Collaboration graph"/></div>
 <map name="acolvarbias__opes_coll__map" id="acolvarbias__opes_coll__map">
-<area shape="rect" title=" " alt="" coords="392,477,508,504"/>
-<area shape="rect" href="classcolvarbias.html" title="Collective variable bias, base class." alt="" coords="175,388,256,415"/>
-<area shape="rect" href="classcolvardeps.html" title="Parent class for a member object of a bias, cv or cvc etc. containing features and their dependencies..." alt="" coords="172,233,256,260"/>
-<area shape="rect" href="classcolvarparse.html" title="Base class containing parsing functions; all objects which need to parse input inherit from this." alt="" coords="215,5,306,32"/>
-<area shape="rect" href="classcolvarmodule.html" title="Collective variables module (main class)" alt="" coords="397,175,495,202"/>
-<area shape="rect" href="classcolvar__grid.html" title=" " alt="" coords="18,175,181,202"/>
-<area shape="rect" href="classcolvarparams.html" title=" " alt="" coords="253,284,353,311"/>
-<area shape="rect" href="classcolvarmodule_1_1usage.html" title="Track usage of Colvars features." alt="" coords="487,284,629,311"/>
-<area shape="rect" href="classcolvarproxy.html" title=" " alt="" coords="653,284,743,311"/>
-<area shape="rect" href="classcolvarscript.html" title=" " alt="" coords="423,388,512,415"/>
-<area shape="rect" href="classcolvarmodule_1_1system__boundary__conditions.html" title="Class to store the system&#39;s boundary conditions." alt="" coords="701,168,850,209"/>
-<area shape="rect" href="classcolvarmodule_1_1rvector.html" title="vector of real numbers with three components" alt="" coords="702,5,849,32"/>
-<area shape="rect" href="classcolvar__grid__scalar.html" title="Class for accumulating a scalar function on a grid." alt="" coords="5,284,132,311"/>
-<area shape="rect" href="classcolvar__grid__params.html" title="Unified base class for grid of values of a function of several collective variables." alt="" coords="32,5,167,32"/>
-<area shape="rect" href="structcolvarbias__opes_1_1traj__line.html" title=" " alt="" coords="536,388,705,415"/>
+<area shape="rect" title=" " alt="" coords="371,492,487,519"/>
+<area shape="rect" href="classcolvarbias.html" title="Collective variable bias, base class." alt="" coords="153,403,235,429"/>
+<area shape="rect" href="classcolvardeps.html" title="Parent class for a member object of a bias, cv or cvc etc. containing features and their dependencies..." alt="" coords="151,233,235,260"/>
+<area shape="rect" href="classcolvarparse.html" title="Base class containing parsing functions; all objects which need to parse input inherit from this." alt="" coords="206,5,297,32"/>
+<area shape="rect" href="classcolvarmodule.html" title="Collective variables module (main class)" alt="" coords="375,175,474,202"/>
+<area shape="rect" href="classcolvar__grid.html" title="Grid of values of a function of several collective variables." alt="" coords="45,175,161,202"/>
+<area shape="rect" href="classcolvarparams.html" title=" " alt="" coords="232,291,332,318"/>
+<area shape="rect" href="classcolvarmodule_1_1usage.html" title="Track usage of Colvars features." alt="" coords="466,291,607,318"/>
+<area shape="rect" href="classcolvarproxy.html" title=" " alt="" coords="632,291,721,318"/>
+<area shape="rect" href="classcolvarscript.html" title=" " alt="" coords="401,403,491,429"/>
+<area shape="rect" href="classcolvarmodule_1_1system__boundary__conditions.html" title="Class to store the system&#39;s boundary conditions." alt="" coords="679,168,829,209"/>
+<area shape="rect" href="classcolvarmodule_1_1rvector.html" title="vector of real numbers with three components" alt="" coords="681,5,827,32"/>
+<area shape="rect" href="classcolvar__grid__scalar__function.html" title="Grid of a scalar function of the colvars." alt="" coords="5,284,132,325"/>
+<area shape="rect" href="classcolvar__grid__params.html" title="Unified base class for grid of values of a function of several collective variables." alt="" coords="36,5,171,32"/>
+<area shape="rect" href="structcolvarbias__opes_1_1traj__line.html" title=" " alt="" coords="515,403,684,429"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -790,7 +790,7 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>collectSampleToPMFGrid
 int&#160;</td><td class="memItemRight" valign="bottom"><b>computePMF</b> ()</td></tr>
 <tr class="separator:a9cec6ddd81592395aa19d432d66e6bda"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a20dc5f73cf41917155cb94334a20abae"><td class="memItemLeft" align="right" valign="top"><a id="a20dc5f73cf41917155cb94334a20abae"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><b>writePMF</b> (const std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar.html">colvar_grid_scalar</a> &gt; &amp;pmf_grid, const std::string &amp;filename, bool keep_open)</td></tr>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>writePMF</b> (const std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar__function.html">colvar_grid_scalar</a> &gt; &amp;pmf_grid, const std::string &amp;filename, bool keep_open)</td></tr>
 <tr class="separator:a20dc5f73cf41917155cb94334a20abae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
@@ -987,10 +987,10 @@ std::vector&lt; <a class="el" href="classcolvar.html">colvar</a> * &gt;&#160;</t
 std::string&#160;</td><td class="memItemRight" valign="bottom"><b>grid_conf</b></td></tr>
 <tr class="separator:a769d41f025ee8fd89b726b22fac671de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae390be314e0e31f70818fcbceb4bddb3"><td class="memItemLeft" align="right" valign="top"><a id="ae390be314e0e31f70818fcbceb4bddb3"></a>
-std::shared_ptr&lt; <a class="el" href="classcolvar__grid__scalar.html">colvar_grid_scalar</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_reweight_grid</b></td></tr>
+std::shared_ptr&lt; <a class="el" href="classcolvar__grid__scalar__function.html">colvar_grid_scalar</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_reweight_grid</b></td></tr>
 <tr class="separator:ae390be314e0e31f70818fcbceb4bddb3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a400d38de43bdd98bc5a93997f2b3d43e"><td class="memItemLeft" align="right" valign="top"><a id="a400d38de43bdd98bc5a93997f2b3d43e"></a>
-std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar.html">colvar_grid_scalar</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_pmf_grid</b></td></tr>
+std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar__function.html">colvar_grid_scalar</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_pmf_grid</b></td></tr>
 <tr class="separator:a400d38de43bdd98bc5a93997f2b3d43e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a087639907893fc8038e0add8a7d60dea"><td class="memItemLeft" align="right" valign="top"><a id="a087639907893fc8038e0add8a7d60dea"></a>
 <a class="el" href="classcolvarmodule.html#af5c180df4b713800d770d96612c59489">cvm::step_number</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_pmf_hist_freq</b></td></tr>
@@ -999,10 +999,10 @@ std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar.html">colvar_g
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_pmf_shared</b></td></tr>
 <tr class="separator:a9e9b5891eff650d7ecc5dc495165387a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a82b8462575c36e19d4bfd15228eba3b8"><td class="memItemLeft" align="right" valign="top"><a id="a82b8462575c36e19d4bfd15228eba3b8"></a>
-std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar.html">colvar_grid_scalar</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_global_reweight_grid</b></td></tr>
+std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar__function.html">colvar_grid_scalar</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_global_reweight_grid</b></td></tr>
 <tr class="separator:a82b8462575c36e19d4bfd15228eba3b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a96d71b5ac752cbc77fd63f1766349cc0"><td class="memItemLeft" align="right" valign="top"><a id="a96d71b5ac752cbc77fd63f1766349cc0"></a>
-std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar.html">colvar_grid_scalar</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_global_pmf_grid</b></td></tr>
+std::unique_ptr&lt; <a class="el" href="classcolvar__grid__scalar__function.html">colvar_grid_scalar</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_global_pmf_grid</b></td></tr>
 <tr class="separator:a96d71b5ac752cbc77fd63f1766349cc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2fc55be2a82cfdb56ce3e4e8f5b2620d"><td class="memItemLeft" align="right" valign="top"><a id="a2fc55be2a82cfdb56ce3e4e8f5b2620d"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_explore</b></td></tr>
@@ -1213,7 +1213,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <tr class="memdesc:a11e947b5d4c578a6f019ec8c14b99282 inherit pro_attribs_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flag used to tell if the state string being read is for this bias. <br /></td></tr>
 <tr class="separator:a11e947b5d4c578a6f019ec8c14b99282 inherit pro_attribs_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aff7750281ca9601e58b6628be38f1e66 inherit pro_attribs_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="aff7750281ca9601e58b6628be38f1e66"></a>
-<a class="el" href="classcolvar__grid__scalar.html">colvar_grid_scalar</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#aff7750281ca9601e58b6628be38f1e66">biasing_force_scaling_factors</a></td></tr>
+<a class="el" href="classcolvar__grid__scalar__function.html">colvar_grid_scalar</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#aff7750281ca9601e58b6628be38f1e66">biasing_force_scaling_factors</a></td></tr>
 <tr class="memdesc:aff7750281ca9601e58b6628be38f1e66 inherit pro_attribs_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">The biasing forces will be scaled by the factor in this grid if b_bias_force_scaled is true. <br /></td></tr>
 <tr class="separator:aff7750281ca9601e58b6628be38f1e66 inherit pro_attribs_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7015760eea38062ac71113d448067aab inherit pro_attribs_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="a7015760eea38062ac71113d448067aab"></a>
@@ -1302,7 +1302,7 @@ std::map&lt; std::string, <a class="el" href="classcolvarvalue.html">colvarvalue
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Fri Dec 4 2026 14:46:46 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Tue Dec 8 2026 16:29:50 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>
