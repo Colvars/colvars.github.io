@@ -115,7 +115,6 @@ var menudata={children:[
 {text:"a",url:"functions_eval.html#index_a"},
 {text:"f",url:"functions_eval.html#index_f"},
 {text:"m",url:"functions_eval.html#index_m"},
-{text:"p",url:"functions_eval.html#index_p"},
 {text:"s",url:"functions_eval.html#index_s"},
 {text:"t",url:"functions_eval.html#index_t"}]},
 {text:"Related Functions",url:"functions_rela.html"}]}]},
@@ -124,4 +123,5 @@ var menudata={children:[
 {text:"File Members",url:"globals.html",children:[
 {text:"All",url:"globals.html"},
 {text:"Functions",url:"globals_func.html"},
+{text:"Variables",url:"globals_vars.html"},
 {text:"Typedefs",url:"globals_type.html"}]}]}]}

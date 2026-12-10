@@ -74,7 +74,9 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#func-members">Functions</a>  </div>
+<a href="#define-members">Macros</a> &#124;
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle">
 <div class="title">colvarparse.h File Reference</div>  </div>
 </div><!--header-->
@@ -162,17 +164,74 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a8cce97d215886ef0a37e3f07e0826c83"><td class="memItemLeft" align="right" valign="top"><a id="a8cce97d215886ef0a37e3f07e0826c83"></a>
-<a class="el" href="classcolvarparse.html#aa59ba1cad3b7c486df29d56f5feb6bf4">colvarparse::Parse_Mode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#a8cce97d215886ef0a37e3f07e0826c83">operator|</a> (<a class="el" href="classcolvarparse.html#aa59ba1cad3b7c486df29d56f5feb6bf4">colvarparse::Parse_Mode</a> const &amp;mode1, <a class="el" href="classcolvarparse.html#aa59ba1cad3b7c486df29d56f5feb6bf4">colvarparse::Parse_Mode</a> const &amp;mode2)</td></tr>
-<tr class="memdesc:a8cce97d215886ef0a37e3f07e0826c83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bitwise OR between two Parse_mode flags. <br /></td></tr>
-<tr class="separator:a8cce97d215886ef0a37e3f07e0826c83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b53824adff71f472406ab64a7c763da"><td class="memItemLeft" align="right" valign="top"><a id="a4b53824adff71f472406ab64a7c763da"></a>
+constexpr colvarparse::Parse_Mode&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#a4b53824adff71f472406ab64a7c763da">operator|</a> (colvarparse::Parse_Mode mode1, colvarparse::Parse_Mode mode2)</td></tr>
+<tr class="memdesc:a4b53824adff71f472406ab64a7c763da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bitwise OR between two Parse_mode flags. <br /></td></tr>
+<tr class="separator:a4b53824adff71f472406ab64a7c763da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a38cd7176140c89214cd0b52c3d7a3111"><td class="memItemLeft" align="right" valign="top"><a id="a38cd7176140c89214cd0b52c3d7a3111"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#a38cd7176140c89214cd0b52c3d7a3111">parse_null</a> = 0</td></tr>
+<tr class="memdesc:a38cd7176140c89214cd0b52c3d7a3111"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zero for all flags. <br /></td></tr>
+<tr class="separator:a38cd7176140c89214cd0b52c3d7a3111"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd006856f5347c24b6d31d5f6131cbe6"><td class="memItemLeft" align="right" valign="top"><a id="acd006856f5347c24b6d31d5f6131cbe6"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#acd006856f5347c24b6d31d5f6131cbe6">parse_echo</a> = (1&lt;&lt;1)</td></tr>
+<tr class="memdesc:acd006856f5347c24b6d31d5f6131cbe6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print the value of a keyword if it is given. <br /></td></tr>
+<tr class="separator:acd006856f5347c24b6d31d5f6131cbe6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa133de31273cf4b71ebe4ccd48817eac"><td class="memItemLeft" align="right" valign="top"><a id="aa133de31273cf4b71ebe4ccd48817eac"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#aa133de31273cf4b71ebe4ccd48817eac">parse_echo_default</a> = (1&lt;&lt;2)</td></tr>
+<tr class="memdesc:aa133de31273cf4b71ebe4ccd48817eac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print the default value of a keyword, if it is NOT given. <br /></td></tr>
+<tr class="separator:aa133de31273cf4b71ebe4ccd48817eac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae6f4db6f4b45662c6515918d0df12758"><td class="memItemLeft" align="right" valign="top"><a id="ae6f4db6f4b45662c6515918d0df12758"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#ae6f4db6f4b45662c6515918d0df12758">parse_deprecation_warning</a> = (1&lt;&lt;3)</td></tr>
+<tr class="memdesc:ae6f4db6f4b45662c6515918d0df12758"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print a deprecation warning if the keyword is given. <br /></td></tr>
+<tr class="separator:ae6f4db6f4b45662c6515918d0df12758"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84b23969b0a2f074c48bd76ea2b151fd"><td class="memItemLeft" align="right" valign="top"><a id="a84b23969b0a2f074c48bd76ea2b151fd"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#a84b23969b0a2f074c48bd76ea2b151fd">parse_silent</a> = 0</td></tr>
+<tr class="memdesc:a84b23969b0a2f074c48bd76ea2b151fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do not print the keyword. <br /></td></tr>
+<tr class="separator:a84b23969b0a2f074c48bd76ea2b151fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abcf5395e7ff89d2500cc8169b6bbc464"><td class="memItemLeft" align="right" valign="top"><a id="abcf5395e7ff89d2500cc8169b6bbc464"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#abcf5395e7ff89d2500cc8169b6bbc464">parse_required</a> = (1&lt;&lt;16)</td></tr>
+<tr class="memdesc:abcf5395e7ff89d2500cc8169b6bbc464"><td class="mdescLeft">&#160;</td><td class="mdescRight">Raise error if the keyword is not provided. <br /></td></tr>
+<tr class="separator:abcf5395e7ff89d2500cc8169b6bbc464"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f7ff3294d69310936938e012ea641d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#a5f7ff3294d69310936938e012ea641d2">parse_override</a> = (1&lt;&lt;17)</td></tr>
+<tr class="separator:a5f7ff3294d69310936938e012ea641d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a7b39eec81e75dedffa30ee14299d84"><td class="memItemLeft" align="right" valign="top"><a id="a2a7b39eec81e75dedffa30ee14299d84"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#a2a7b39eec81e75dedffa30ee14299d84">parse_restart</a> = (1&lt;&lt;18)</td></tr>
+<tr class="memdesc:a2a7b39eec81e75dedffa30ee14299d84"><td class="mdescLeft">&#160;</td><td class="mdescRight">The call is being executed from a read_restart() function. <br /></td></tr>
+<tr class="separator:a2a7b39eec81e75dedffa30ee14299d84"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac11e91dcef9e8a381364151eb4ce3686"><td class="memItemLeft" align="right" valign="top"><a id="ac11e91dcef9e8a381364151eb4ce3686"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#ac11e91dcef9e8a381364151eb4ce3686">parse_required_restart</a> = (1&lt;&lt;16) | (1&lt;&lt;18)</td></tr>
+<tr class="memdesc:ac11e91dcef9e8a381364151eb4ce3686"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provide explicitly to silence clang-tidy warnings. <br /></td></tr>
+<tr class="separator:ac11e91dcef9e8a381364151eb4ce3686"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02e7fc6c6609e2ed71f005fc43549cbe"><td class="memItemLeft" align="right" valign="top"><a id="a02e7fc6c6609e2ed71f005fc43549cbe"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="colvarparse_8h.html#a02e7fc6c6609e2ed71f005fc43549cbe">parse_normal</a> = (1&lt;&lt;1) | (1&lt;&lt;2) | (1&lt;&lt;17)</td></tr>
+<tr class="memdesc:a02e7fc6c6609e2ed71f005fc43549cbe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Alias for old default behavior (should be phased out) <br /></td></tr>
+<tr class="separator:a02e7fc6c6609e2ed71f005fc43549cbe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Parsing functions for collective variables. </p>
-</div></div><!-- contents -->
+</div><h2 class="groupheader">Variable Documentation</h2>
+<a id="a5f7ff3294d69310936938e012ea641d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f7ff3294d69310936938e012ea641d2">&#9670;&nbsp;</a></span>parse_override</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">parse_override = (1&lt;&lt;17)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Successive calls to get_keyval() will override the previous values when the keyword is not given any more </p>
+
+</div>
+</div>
+</div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Dec 8 2026 16:29:49 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Thu Dec 10 2026 15:33:28 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

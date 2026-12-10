@@ -215,9 +215,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a07a138dc25160ffa1b5e3b838b3b555e">send_gm_atom_forces</a> ()</td></tr>
 <tr class="memdesc:a07a138dc25160ffa1b5e3b838b3b555e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Send Colvars forces to GlobalMaster. <br /></td></tr>
 <tr class="separator:a07a138dc25160ffa1b5e3b838b3b555e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab1cb3c124cace653c3ef92fd2075b8a4"><td class="memItemLeft" align="right" valign="top"><a id="ab1cb3c124cace653c3ef92fd2075b8a4"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>calculate</b> ()</td></tr>
-<tr class="separator:ab1cb3c124cace653c3ef92fd2075b8a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6f0e18b6fc6912abab58d541768d46d"><td class="memItemLeft" align="right" valign="top"><a id="ac6f0e18b6fc6912abab58d541768d46d"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>calculate</b> ()</td></tr>
+<tr class="separator:ac6f0e18b6fc6912abab58d541768d46d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab371ad622225bc954505459bb7a4d99d"><td class="memItemLeft" align="right" valign="top"><a id="ab371ad622225bc954505459bb7a4d99d"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#ab371ad622225bc954505459bb7a4d99d">log</a> (std::string const &amp;message) override</td></tr>
 <tr class="memdesc:ab371ad622225bc954505459bb7a4d99d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print a message to the main log. <br /></td></tr>
@@ -1138,6 +1138,10 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
+<tr class="memitem:a70e6f0d7ba9e224b771556caa9b10e22"><td class="memItemLeft" align="right" valign="top"><a id="a70e6f0d7ba9e224b771556caa9b10e22"></a>
+std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a70e6f0d7ba9e224b771556caa9b10e22">colvarsConfigFiles</a></td></tr>
+<tr class="memdesc:a70e6f0d7ba9e224b771556caa9b10e22"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of Colvars configuration files passed by NAMD keywords. <br /></td></tr>
+<tr class="separator:a70e6f0d7ba9e224b771556caa9b10e22"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0a78c0c6c1f43eea5156cd8626d91058"><td class="memItemLeft" align="right" valign="top"><a id="a0a78c0c6c1f43eea5156cd8626d91058"></a>
 <a class="el" href="classGlobalMasterColvars.html">GlobalMasterColvars</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a0a78c0c6c1f43eea5156cd8626d91058">globalmaster</a> = nullptr</td></tr>
 <tr class="memdesc:a0a78c0c6c1f43eea5156cd8626d91058"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to the parent GlobalMaster object. <br /></td></tr>
@@ -1150,6 +1154,10 @@ std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a c
 SimParameters *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a42f6ee08cc1a43c077cda44b0f248110">simparams</a> = nullptr</td></tr>
 <tr class="memdesc:a42f6ee08cc1a43c077cda44b0f248110"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to the NAMD simulation input object. <br /></td></tr>
 <tr class="separator:a42f6ee08cc1a43c077cda44b0f248110"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac72c81b414fc5c0308f231f759c73fd5"><td class="memItemLeft" align="right" valign="top"><a id="ac72c81b414fc5c0308f231f759c73fd5"></a>
+Molecule *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#ac72c81b414fc5c0308f231f759c73fd5">molecule</a> = nullptr</td></tr>
+<tr class="memdesc:ac72c81b414fc5c0308f231f759c73fd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to the NAMD Molecule object. <br /></td></tr>
+<tr class="separator:ac72c81b414fc5c0308f231f759c73fd5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a580758c9cec965d6904a590e6a524070"><td class="memItemLeft" align="right" valign="top"><a id="a580758c9cec965d6904a590e6a524070"></a>
 Controller const  *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a580758c9cec965d6904a590e6a524070">controller</a> = nullptr</td></tr>
 <tr class="memdesc:a580758c9cec965d6904a590e6a524070"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to Controller object. <br /></td></tr>
@@ -1171,15 +1179,15 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <tr class="memdesc:a8211bac892c0fe6b603da6ebe4ff5a88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Previous NAMD simulation step; used to test if the simulation is advancing. <br /></td></tr>
 <tr class="separator:a8211bac892c0fe6b603da6ebe4ff5a88"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adb099b35dd2457a711f177111c297704"><td class="memItemLeft" align="right" valign="top"><a id="adb099b35dd2457a711f177111c297704"></a>
-SubmitReduction *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#adb099b35dd2457a711f177111c297704">reduction</a></td></tr>
+SubmitReduction *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#adb099b35dd2457a711f177111c297704">reduction</a> = nullptr</td></tr>
 <tr class="memdesc:adb099b35dd2457a711f177111c297704"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to submit restraint energy as MISC. <br /></td></tr>
 <tr class="separator:adb099b35dd2457a711f177111c297704"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad63e08c1329c152bd2115d71b86fb0a1"><td class="memItemLeft" align="right" valign="top"><a id="ad63e08c1329c152bd2115d71b86fb0a1"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#ad63e08c1329c152bd2115d71b86fb0a1">accelMDOn</a></td></tr>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#ad63e08c1329c152bd2115d71b86fb0a1">accelMDOn</a> = false</td></tr>
 <tr class="memdesc:ad63e08c1329c152bd2115d71b86fb0a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accelerated MD reweighting factor. <br /></td></tr>
 <tr class="separator:ad63e08c1329c152bd2115d71b86fb0a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a74f76e0810b5b6348bfaffdc48ae1c49"><td class="memItemLeft" align="right" valign="top"><a id="a74f76e0810b5b6348bfaffdc48ae1c49"></a>
-<a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><b>amd_weight_factor</b></td></tr>
+<a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><b>amd_weight_factor</b> = 1.0</td></tr>
 <tr class="separator:a74f76e0810b5b6348bfaffdc48ae1c49"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a923f53f72cfb9f4e98d7031c6f2d4b37"><td class="memItemLeft" align="right" valign="top"><a id="a923f53f72cfb9f4e98d7031c6f2d4b37"></a>
 std::vector&lt; std::unique_ptr&lt; GridforceFullMainGrid &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a923f53f72cfb9f4e98d7031c6f2d4b37">internal_gridforce_grids_</a></td></tr>
@@ -1855,7 +1863,7 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Dec 8 2026 16:29:50 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Thu Dec 10 2026 15:33:29 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>
