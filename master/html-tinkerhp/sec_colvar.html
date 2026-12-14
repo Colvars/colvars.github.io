@@ -2,8 +2,8 @@
 <head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <title>4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP</title>
-<!--Generated on Thu Dec 10 15:32:36 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
-<!--Document created on Code version: 2026‐12‐10.-->
+<!--Generated on Mon Dec 14 21:54:42 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
+<!--Document created on Code version: 2026‐12‐14.-->
 
 <link rel="shortcut icon" href="logo/colvars-logo-compact.svg" type="image/svg+xml">
 <link rel="stylesheet" href="LaTeXML.css" type="text/css">
@@ -24,7 +24,7 @@
 <link rel="section" href="sec_compilation_notes.html" title="8 Compilation notes ‣ Collective Variables Module Reference manual for Tinker-HP">
 <link rel="index" href="idx.html" title="Index ‣ Collective Variables Module Reference manual for Tinker-HP">
 <link rel="bibliography" href="bib.html" title="References ‣ Collective Variables Module Reference manual for Tinker-HP">
-<meta name="keywords" lang="en" content=", , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,  and ,  and ,  and ,  and , , , any component, components with optional periodicity, periodic components">
+<meta name="keywords" lang="en" content=", , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,  and ,  and ,  and ,  and , , , any component, components with optional periodicity, periodic components">
 </head>
 <body>
 <nav class="ltx_page_navbar"><a href="./" title="" class="ltx_ref" rel="start"><span class="ltx_text ltx_ref_title">Collective Variables Module<span class="ltx_text"> </span>Reference manual for Tinker-HP</span></a>
@@ -104,10 +104,11 @@ references coordinates.</span></a></li>
 </ol>
 </li>
 <li class="ltx_tocentry ltx_tocentry_subsection">
-<a href="#sec:cvc_alch" title="In 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4.9 </span>Alchemical variables for lambda-dynamics</span></a>
+<a href="#sec:cvc_alch" title="In 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4.9 </span>Ensemble parameters controlled by the engine</span></a>
 <ol class="ltx_toclist ltx_toclist_subsection">
-<li class="ltx_tocentry ltx_tocentry_subsubsection"><a href="#colvar%7CalchLambda" title="In 4.9 Alchemical variables for lambda-dynamics ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4.9.1 </span><span class="ltx_text ltx_font_typewriter">alchLambda</span>: alchemical lambda parameter.</span></a></li>
-<li class="ltx_tocentry ltx_tocentry_subsubsection"><a href="#colvar%7CalchFlambda" title="In 4.9 Alchemical variables for lambda-dynamics ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4.9.2 </span><span class="ltx_text ltx_font_typewriter">alchFlambda</span>: Force on the alchemical lambda parameter.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsubsection"><a href="#colvar%7CalchLambda" title="In 4.9 Ensemble parameters controlled by the engine ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4.9.1 </span><span class="ltx_text ltx_font_typewriter">alchLambda</span>: alchemical lambda parameter.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsubsection"><a href="#colvar%7CtemperatureScaling" title="In 4.9 Ensemble parameters controlled by the engine ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4.9.2 </span><span class="ltx_text ltx_font_typewriter">temperatureScaling</span>: temperature scaling factor.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_subsubsection"><a href="#colvar%7CalchFlambda" title="In 4.9 Ensemble parameters controlled by the engine ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4.9.3 </span><span class="ltx_text ltx_font_typewriter">alchFlambda</span>: Force on the alchemical lambda parameter.</span></a></li>
 </ol>
 </li>
 <li class="ltx_tocentry ltx_tocentry_subsection">
@@ -427,13 +428,19 @@ from a set of reference coordinates;</p>
 <li id="I3.i29" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
 <div id="I3.i29.p1" class="ltx_para">
-<p class="ltx_p"><a href="#colvar%7CalchLambda" title="4.9.1 alchLambda: alchemical lambda parameter. ‣ 4.9 Alchemical variables for lambda-dynamics ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">alchLambda</a>: alchemical lambda parameter (for controlling the back-end).</p>
+<p class="ltx_p"><a href="#colvar%7CalchLambda" title="4.9.1 alchLambda: alchemical lambda parameter. ‣ 4.9 Ensemble parameters controlled by the engine ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">alchLambda</a>: alchemical lambda parameter (for controlling the back-end).</p>
 </div>
 </li>
 <li id="I3.i30" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
 <div id="I3.i30.p1" class="ltx_para">
-<p class="ltx_p"><a href="#colvar%7CalchFlambda" title="4.9.2 alchFlambda: Force on the alchemical lambda parameter. ‣ 4.9 Alchemical variables for lambda-dynamics ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">alchFlambda</a>: force along alchLambda.</p>
+<p class="ltx_p"><a href="#colvar%7CalchFlambda" title="4.9.3 alchFlambda: Force on the alchemical lambda parameter. ‣ 4.9 Ensemble parameters controlled by the engine ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">alchFlambda</a>: force along alchLambda.</p>
+</div>
+</li>
+<li id="I3.i31" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="I3.i31.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_ref ltx_missing_label ltx_font_typewriter ltx_ref_self">externalParameter</span>: any parameter of the simulated ensemble exposed by the back-end.</p>
 </div>
 </li>
 </ul>
@@ -2401,8 +2408,10 @@ the <span class="ltx_text ltx_font_italic">P</span> axis to the <span class="ltx
 </li>
 </ul>
 </div>
+<div class="ltx_logical-block">
 <div id="SS7.SSS6.p2" class="ltx_para">
 <img src="eulerangles-512px.png" id="SS7.SSS6.g1" class="ltx_graphics ltx_centering ltx_img_square" width="512" height="424" alt="[Uncaptioned image]">
+</div>
 </div>
 <div id="SS7.SSS6.p3" class="ltx_para">
 <p class="ltx_p">Although Euler angles are more straightforward to use than quaternions, they are also potentially subject to the “gimbal lock” problem:
@@ -2796,8 +2805,23 @@ as in the files output by Carma.<cite class="ltx_cite ltx_citemacro_cite">Glykos
 </section>
 <section id="sec:cvc_alch" class="ltx_subsection">
 <h2 class="ltx_title ltx_title_subsection">
-<span class="ltx_tag ltx_tag_subsection">4.9 </span>Alchemical variables for lambda-dynamics</h2>
+<span class="ltx_tag ltx_tag_subsection">4.9 </span>Ensemble parameters controlled by the engine</h2>
 
+<div id="SS9.p1" class="ltx_para">
+<p class="ltx_p">Some parameters of the simulated ensemble, such as the alchemical coupling parameter <math id="SS9.p1.m1" class="ltx_Math" alttext="\lambda" display="inline"><mi>λ</mi></math>, are
+owned by Tinker-HP, which computes the derivative of the potential energy with respect to them.
+A colvar made of a single such component follows the value of the parameter; if it is also an
+extended-Lagrangian variable (<a href="#sec:colvar_extended" title="4.23 Extended Lagrangian ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.23</span></a>), it <em class="ltx_emph ltx_font_italic">drives</em> the parameter instead: the
+extended coordinate evolves under the force <math id="SS9.p1.m2" class="ltx_Math" alttext="-\partial U/\partial p" display="inline"><mrow><mo>−</mo><mrow><mo lspace="0em" rspace="0em">∂</mo><mrow><mi>U</mi><mo>/</mo><mrow><mo lspace="0em" rspace="0em">∂</mo><mi>p</mi></mrow></mrow></mrow></mrow></math> computed by Tinker-HP (plus
+any biasing force), and its value is sent back to Tinker-HP at each step.
+No coupling potential is used, and <span class="ltx_text ltx_font_typewriter">extendedMass</span> must be given directly.
+When restarting, the value of the extended coordinate in the state file is sent to Tinker-HP.</p>
+</div>
+<div id="SS9.p2" class="ltx_para">
+<p class="ltx_p">When Tinker-HP defines an allowed range for the parameter, it provides the default values of
+<a href="#colvar%7ClowerBoundary" title="1st item ‣ 4.21 Defining grid parameters for a colvar ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">lowerBoundary</a> and <a href="#colvar%7CupperBoundary" title="2nd item ‣ 4.21 Defining grid parameters for a colvar ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">upperBoundary</a>;
+boundaries set explicitly must lie within that range.</p>
+</div>
 <section id="colvar|alchLambda" class="ltx_subsubsection">
 <h3 class="ltx_title ltx_title_subsubsection">
 <span class="ltx_tag ltx_tag_subsubsection">4.9.1 </span><span class="ltx_text ltx_font_typewriter">alchLambda</span>: alchemical lambda parameter.</h3>
@@ -2836,15 +2860,57 @@ Reflecting boundary conditions are recommended for lambda-dynamics to ensure tha
 variable remains precisely within its physical range.</p>
 </div>
 </section>
-<section id="colvar|alchFlambda" class="ltx_subsubsection">
+<section id="colvar|temperatureScaling" class="ltx_subsubsection">
 <h3 class="ltx_title ltx_title_subsubsection">
-<span class="ltx_tag ltx_tag_subsubsection">4.9.2 </span><span class="ltx_text ltx_font_typewriter">alchFlambda</span>: Force on the alchemical lambda parameter.</h3>
+<span class="ltx_tag ltx_tag_subsubsection">4.9.2 </span><span class="ltx_text ltx_font_typewriter">temperatureScaling</span>: temperature scaling factor.</h3>
 
 <div id="SS9.SSS2.p1" class="ltx_para">
+<p class="ltx_p">The <span class="ltx_text ltx_font_typewriter">temperatureScaling</span> block defines a component returning the factor <math id="SS9.SSS2.p1.m1" class="ltx_Math" alttext="\alpha" display="inline"><mi>α</mi></math> by which
+the potential energy <math id="SS9.SSS2.p1.m2" class="ltx_Math" alttext="U" display="inline"><mi>U</mi></math> is divided in NAMD: configurations are then sampled as at the temperature <math id="SS9.SSS2.p1.m3" class="ltx_Math" alttext="\alpha T" display="inline"><mrow><mi>α</mi><mo>⁢</mo><mi>T</mi></mrow></math>.
+When <math id="SS9.SSS2.p1.m4" class="ltx_Math" alttext="\alpha" display="inline"><mi>α</mi></math> is driven by extended-Lagrangian dynamics and biased by ABF
+(<a href="sec_colvarbias.html#sec:colvarbias_abf" title="6.3 Adaptive Biasing Force ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.3</span></a>), the force on <math id="SS9.SSS2.p1.m5" class="ltx_Math" alttext="\alpha" display="inline"><mi>α</mi></math> is
+<math id="SS9.SSS2.p1.m6" class="ltx_Math" alttext="-\partial(U/\alpha)/\partial\alpha=U/\alpha^{2}" display="inline"><mrow><mrow><mo>−</mo><mrow><mo lspace="0em" rspace="0em">∂</mo><mrow><mrow><mo stretchy="false">(</mo><mrow><mi>U</mi><mo>/</mo><mi>α</mi></mrow><mo stretchy="false">)</mo></mrow><mo>/</mo><mrow><mo lspace="0em" rspace="0em">∂</mo><mi>α</mi></mrow></mrow></mrow></mrow><mo>=</mo><mrow><mi>U</mi><mo>/</mo><msup><mi>α</mi><mn>2</mn></msup></mrow></mrow></math>:
+the combination of temperature scaling and ABF applied to the scaling factor is the tempering ABF (tABF) method.
+The allowed range of <math id="SS9.SSS2.p1.m7" class="ltx_Math" alttext="\alpha" display="inline"><mi>α</mi></math> is set in NAMD (<span class="ltx_text ltx_font_typewriter">temperatureScalingMinFactor</span>, <span class="ltx_text ltx_font_typewriter">temperatureScalingMaxFactor</span>); the colvar
+uses exactly this range, and <a href="#colvar%7CreflectingLowerBoundary" title="7th item ‣ 4.23 Extended Lagrangian ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">reflectingLowerBoundary</a> and
+<a href="#colvar%7CreflectingUpperBoundary" title="8th item ‣ 4.23 Extended Lagrangian ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">reflectingUpperBoundary</a> are enabled by default and may not be disabled.
+Driving <math id="SS9.SSS2.p1.m8" class="ltx_Math" alttext="\alpha" display="inline"><mi>α</mi></math> requires <span class="ltx_text ltx_font_typewriter">temperatureScaling on</span> in the NAMD configuration, as well as
+<span class="ltx_text ltx_font_typewriter">nonbondedFrequency</span>, <span class="ltx_text ltx_font_typewriter">fullElectFrequency</span> and <span class="ltx_text ltx_font_typewriter">globalMasterFrequency</span> equal to 1.
+The CZAR and UI estimators of ABF are not available while <math id="SS9.SSS2.p1.m9" class="ltx_Math" alttext="\alpha" display="inline"><mi>α</mi></math> is driven, because they assume
+a constant temperature.
+This component requires a version of NAMD that supports temperature scaling.</p>
+</div>
+</section>
+<section id="colvar|alchFlambda" class="ltx_subsubsection">
+<h3 class="ltx_title ltx_title_subsubsection">
+<span class="ltx_tag ltx_tag_subsubsection">4.9.3 </span><span class="ltx_text ltx_font_typewriter">alchFlambda</span>: Force on the alchemical lambda parameter.</h3>
+
+<div id="SS9.SSS3.p1" class="ltx_para">
 <p class="ltx_p">The <span class="ltx_text ltx_font_typewriter">alchFlambda {}</span> block defines a component returning the force exterted on the alchemical
 lambda parameter of the back-end simulation in Tinker-HP, provided that it is enabled using the appropriate options
 of Tinker-HP. This coordinate is obtained from the back-end at each time step of a simulation.
-The <span class="ltx_text ltx_font_typewriter">alchFlambda</span> block itself takes no parameters, it should be left empty.</p>
+<span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
+<ul id="I40" class="ltx_itemize">
+<li id="I40.i1" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="I40.i1.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">parameter</span> — <em class="ltx_emph ltx_font_italic">Name of the lambda parameter</em>
+<br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">alchLambda</span> [ string, context: <span class="ltx_text ltx_font_typewriter">alchFlambda</span> ]</span></p>
+</div>
+<div id="I40.i1.p2" class="ltx_para">
+<p class="ltx_p">Name of the parameter (see <span class="ltx_ref ltx_missing_label ltx_font_typewriter ltx_ref_self">externalParameter</span>) whose energy
+derivative is returned.
+Biasing forces can only be applied when this is <span class="ltx_text ltx_font_typewriter">alchLambda</span>.</p>
+</div>
+</li>
+<li id="I40.i2" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="I40.i2.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
+<br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
+</div>
+</li>
+</ul>
 </div>
 </section>
 </section>
@@ -2863,22 +2929,22 @@ the Cartesian coordinates of all participating atoms, in the order
 </div>
 <div id="SS10.SSS1.p2" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I40" class="ltx_itemize">
-<li id="I40.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I41" class="ltx_itemize">
+<li id="I41.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I40.i1.p1" class="ltx_para">
+<div id="I41.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">atoms</span> — <em class="ltx_emph ltx_font_italic">Group of atoms</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ <a href="sec_colvar_atom_groups.html" title="5 Selecting atoms ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">Atom group</a>, context: <span class="ltx_text ltx_font_typewriter">cartesian</span> ]</span></p>
 </div>
-<div id="I40.i1.p2" class="ltx_para">
+<div id="I41.i1.p2" class="ltx_para">
 <p class="ltx_p">Defines the atoms whose coordinates make up the value of the component.
 If <span class="ltx_text ltx_font_typewriter">rotateToReference</span>, <span class="ltx_text ltx_font_typewriter">centerToReference</span>, or <span class="ltx_text ltx_font_typewriter">centerToOrigin</span> are defined, coordinates
 are evaluated within the moving frame of reference.</p>
 </div>
 </li>
-<li id="I40.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I41.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I40.i2.p1" class="ltx_para">
+<div id="I41.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -2896,22 +2962,22 @@ This can be useful, for example, to develop a new variable defined over two grou
 </div>
 <div id="SS10.SSS2.p2" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I41" class="ltx_itemize">
-<li id="I41.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I42" class="ltx_itemize">
+<li id="I42.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I41.i1.p1" class="ltx_para">
+<div id="I42.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">group1</span> — same definition as <a href="#colvar%7Cdistance%7Cgroup1" title="1st item ‣ 4.3.1 distance: center-of-mass distance between two groups. ‣ 4.3 Distances ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">group1</a> (<span class="ltx_text ltx_font_typewriter">distance</span> component)</p>
 </div>
 </li>
-<li id="I41.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I42.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I41.i2.p1" class="ltx_para">
+<div id="I42.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">group2</span> — analogous to <span class="ltx_text ltx_font_typewriter">group1</span></p>
 </div>
 </li>
-<li id="I41.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I42.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I41.i3.p1" class="ltx_para">
+<div id="I42.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -2970,70 +3036,70 @@ This can be useful, for example, to develop a new variable defined over two grou
 </div>
 <div id="SS11.SSS1.p2" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I42" class="ltx_itemize">
-<li id="I42.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I43" class="ltx_itemize">
+<li id="I43.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I42.i1.p1" class="ltx_para">
+<div id="I43.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">atoms</span> — <em class="ltx_emph ltx_font_italic">Group of atoms</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ <a href="sec_colvar_atom_groups.html" title="5 Selecting atoms ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">Atom group</a>, context: <span class="ltx_text ltx_font_typewriter">gspath</span> and <span class="ltx_text ltx_font_typewriter">gzpath</span> ]</span></p>
 </div>
-<div id="I42.i1.p2" class="ltx_para">
+<div id="I43.i1.p2" class="ltx_para">
 <p class="ltx_p">Defines the atoms whose coordinates make up the value of the component.</p>
 </div>
 </li>
-<li id="I42.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I43.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I42.i2.p1" class="ltx_para">
+<div id="I43.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">refPositionsCol</span> — <em class="ltx_emph ltx_font_italic">PDB column containing atom flags</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ <span class="ltx_text ltx_font_typewriter">O</span>, <span class="ltx_text ltx_font_typewriter">B</span>, <span class="ltx_text ltx_font_typewriter">X</span>, <span class="ltx_text ltx_font_typewriter">Y</span>, or <span class="ltx_text ltx_font_typewriter">Z</span>, context: <span class="ltx_text ltx_font_typewriter">gspath</span> and <span class="ltx_text ltx_font_typewriter">gzpath</span> ]</span></p>
 </div>
-<div id="I42.i2.p2" class="ltx_para">
+<div id="I43.i2.p2" class="ltx_para">
 <p class="ltx_p">If <span class="ltx_text ltx_font_typewriter">refPositionsFileN</span> is a PDB file that contains all the atoms in the topology, this option may be provided to set which PDB field is used to flag the reference coordinates for <span class="ltx_text ltx_font_typewriter">atoms</span>.</p>
 </div>
 </li>
-<li id="I42.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I43.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I42.i3.p1" class="ltx_para">
+<div id="I43.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">refPositionsFileN</span> — <em class="ltx_emph ltx_font_italic">File containing the reference positions for fitting</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">gspath</span> and <span class="ltx_text ltx_font_typewriter">gzpath</span> ]</span></p>
 </div>
-<div id="I42.i3.p2" class="ltx_para">
-<p class="ltx_p">The path is defined by multiple <span class="ltx_text ltx_font_typewriter">refPositionsFile</span>s which are similiar to <span class="ltx_text ltx_font_typewriter">refPositionsFile</span> in the <span class="ltx_text ltx_font_typewriter">rmsd</span> CV. If your path consists of <math id="I42.i3.p2.m1" class="ltx_Math" alttext="10" display="inline"><mn>10</mn></math> nodes, you can list the coordinate file (in PDB or XYZ format) from <span class="ltx_text ltx_font_typewriter">refPositionsFile1</span> to <span class="ltx_text ltx_font_typewriter">refPositionsFile10</span>.</p>
+<div id="I43.i3.p2" class="ltx_para">
+<p class="ltx_p">The path is defined by multiple <span class="ltx_text ltx_font_typewriter">refPositionsFile</span>s which are similiar to <span class="ltx_text ltx_font_typewriter">refPositionsFile</span> in the <span class="ltx_text ltx_font_typewriter">rmsd</span> CV. If your path consists of <math id="I43.i3.p2.m1" class="ltx_Math" alttext="10" display="inline"><mn>10</mn></math> nodes, you can list the coordinate file (in PDB or XYZ format) from <span class="ltx_text ltx_font_typewriter">refPositionsFile1</span> to <span class="ltx_text ltx_font_typewriter">refPositionsFile10</span>.</p>
 </div>
 </li>
-<li id="I42.i4" class="ltx_item" style="list-style-type:none;">
+<li id="I43.i4" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I42.i4.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useSecondClosestFrame</span> — <em class="ltx_emph ltx_font_italic">Define <math id="I42.i4.p1.m1" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> as the second closest frame?</em>
+<div id="I43.i4.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useSecondClosestFrame</span> — <em class="ltx_emph ltx_font_italic">Define <math id="I43.i4.p1.m1" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> as the second closest frame?</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">on</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">gspath</span> and <span class="ltx_text ltx_font_typewriter">gzpath</span> ]</span></p>
 </div>
-<div id="I42.i4.p2" class="ltx_para">
-<p class="ltx_p">The definition assumes the second closest frame is neighbouring to the closest frame. This is not always true especially when the path is crooked. If this option is set to <span class="ltx_text ltx_font_typewriter">on</span> (default), <math id="I42.i4.p2.m1" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> is defined as the second closest frame. If this option is set to <span class="ltx_text ltx_font_typewriter">off</span>, <math id="I42.i4.p2.m2" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> is defined as the left or right neighbouring frame of the closest frame.</p>
+<div id="I43.i4.p2" class="ltx_para">
+<p class="ltx_p">The definition assumes the second closest frame is neighbouring to the closest frame. This is not always true especially when the path is crooked. If this option is set to <span class="ltx_text ltx_font_typewriter">on</span> (default), <math id="I43.i4.p2.m1" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> is defined as the second closest frame. If this option is set to <span class="ltx_text ltx_font_typewriter">off</span>, <math id="I43.i4.p2.m2" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> is defined as the left or right neighbouring frame of the closest frame.</p>
 </div>
 </li>
-<li id="I42.i5" class="ltx_item" style="list-style-type:none;">
+<li id="I43.i5" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I42.i5.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useThirdClosestFrame</span> — <em class="ltx_emph ltx_font_italic">Define <math id="I42.i5.p1.m1" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> as the third closest frame?</em>
+<div id="I43.i5.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useThirdClosestFrame</span> — <em class="ltx_emph ltx_font_italic">Define <math id="I43.i5.p1.m1" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> as the third closest frame?</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">gspath</span> and <span class="ltx_text ltx_font_typewriter">gzpath</span> ]</span></p>
 </div>
-<div id="I42.i5.p2" class="ltx_para">
-<p class="ltx_p">The definition assumes the third closest frame is neighbouring to the closest frame. This is not always true especially when the path is crooked. If this option is set to <span class="ltx_text ltx_font_typewriter">on</span>, <math id="I42.i5.p2.m1" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> is defined as the third closest frame. If this option is set to <span class="ltx_text ltx_font_typewriter">off</span> (default), <math id="I42.i5.p2.m2" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> is defined as the left or right neighbouring frame of the closest frame.</p>
+<div id="I43.i5.p2" class="ltx_para">
+<p class="ltx_p">The definition assumes the third closest frame is neighbouring to the closest frame. This is not always true especially when the path is crooked. If this option is set to <span class="ltx_text ltx_font_typewriter">on</span>, <math id="I43.i5.p2.m1" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> is defined as the third closest frame. If this option is set to <span class="ltx_text ltx_font_typewriter">off</span> (default), <math id="I43.i5.p2.m2" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> is defined as the left or right neighbouring frame of the closest frame.</p>
 </div>
 </li>
-<li id="I42.i6" class="ltx_item" style="list-style-type:none;">
+<li id="I43.i6" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I42.i6.p1" class="ltx_para">
+<div id="I43.i6.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">fittingAtoms</span> — <em class="ltx_emph ltx_font_italic">The atoms that are used for alignment</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ Group of atoms, context: <span class="ltx_text ltx_font_typewriter">gspath</span> and <span class="ltx_text ltx_font_typewriter">gzpath</span> ]</span></p>
 </div>
-<div id="I42.i6.p2" class="ltx_para">
-<p class="ltx_p">Before calculating <math id="I42.i6.p2.m1" class="ltx_Math" alttext="\mathbf{v}_{1}" display="inline"><msub><mi>𝐯</mi><mn>1</mn></msub></math>, <math id="I42.i6.p2.m2" class="ltx_Math" alttext="\mathbf{v}_{2}" display="inline"><msub><mi>𝐯</mi><mn>2</mn></msub></math>, <math id="I42.i6.p2.m3" class="ltx_Math" alttext="\mathbf{v}_{3}" display="inline"><msub><mi>𝐯</mi><mn>3</mn></msub></math> and <math id="I42.i6.p2.m4" class="ltx_Math" alttext="\mathbf{v}_{4}" display="inline"><msub><mi>𝐯</mi><mn>4</mn></msub></math>, the current frame need to be aligned to the corresponding reference frames. This option specifies which atoms are used to do alignment.</p>
+<div id="I43.i6.p2" class="ltx_para">
+<p class="ltx_p">Before calculating <math id="I43.i6.p2.m1" class="ltx_Math" alttext="\mathbf{v}_{1}" display="inline"><msub><mi>𝐯</mi><mn>1</mn></msub></math>, <math id="I43.i6.p2.m2" class="ltx_Math" alttext="\mathbf{v}_{2}" display="inline"><msub><mi>𝐯</mi><mn>2</mn></msub></math>, <math id="I43.i6.p2.m3" class="ltx_Math" alttext="\mathbf{v}_{3}" display="inline"><msub><mi>𝐯</mi><mn>3</mn></msub></math> and <math id="I43.i6.p2.m4" class="ltx_Math" alttext="\mathbf{v}_{4}" display="inline"><msub><mi>𝐯</mi><mn>4</mn></msub></math>, the current frame need to be aligned to the corresponding reference frames. This option specifies which atoms are used to do alignment.</p>
 </div>
 </li>
-<li id="I42.i7" class="ltx_item" style="list-style-type:none;">
+<li id="I43.i7" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I42.i7.p1" class="ltx_para">
+<div id="I43.i7.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -3047,20 +3113,20 @@ This can be useful, for example, to develop a new variable defined over two grou
 
 <div id="SS11.SSS2.p1" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I43" class="ltx_itemize">
-<li id="I43.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I44" class="ltx_itemize">
+<li id="I44.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I43.i1.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useZsquare</span> — <em class="ltx_emph ltx_font_italic">Compute <math id="I43.i1.p1.m1" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> instead of <math id="I43.i1.p1.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math></em>
+<div id="I44.i1.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useZsquare</span> — <em class="ltx_emph ltx_font_italic">Compute <math id="I44.i1.p1.m1" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> instead of <math id="I44.i1.p1.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math></em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">gzpath</span> ]</span></p>
 </div>
-<div id="I43.i1.p2" class="ltx_para">
-<p class="ltx_p"><math id="I43.i1.p2.m1" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math> is not differentiable when it is zero. This implementation workarounds it by setting the derivative of <math id="I43.i1.p2.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math> to zero when <math id="I43.i1.p2.m3" class="ltx_Math" alttext="z=0" display="inline"><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow></math>. Another workaround is set this option to <span class="ltx_text ltx_font_typewriter">on</span>, which computes <math id="I43.i1.p2.m4" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> instead of <math id="I43.i1.p2.m5" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math>, and then <math id="I43.i1.p2.m6" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> is differentiable when it is zero.</p>
+<div id="I44.i1.p2" class="ltx_para">
+<p class="ltx_p"><math id="I44.i1.p2.m1" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math> is not differentiable when it is zero. This implementation workarounds it by setting the derivative of <math id="I44.i1.p2.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math> to zero when <math id="I44.i1.p2.m3" class="ltx_Math" alttext="z=0" display="inline"><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow></math>. Another workaround is set this option to <span class="ltx_text ltx_font_typewriter">on</span>, which computes <math id="I44.i1.p2.m4" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> instead of <math id="I44.i1.p2.m5" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math>, and then <math id="I44.i1.p2.m6" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> is differentiable when it is zero.</p>
 </div>
 </li>
-<li id="I43.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I44.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I43.i2.p1" class="ltx_para">
+<div id="I44.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -3128,40 +3194,40 @@ colvar {
 </div>
 <div id="SS11.SSS5.p2" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I44" class="ltx_itemize">
-<li id="I44.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I45" class="ltx_itemize">
+<li id="I45.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I44.i1.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useSecondClosestFrame</span> — <em class="ltx_emph ltx_font_italic">Define <math id="I44.i1.p1.m1" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> as the second closest frame?</em>
+<div id="I45.i1.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useSecondClosestFrame</span> — <em class="ltx_emph ltx_font_italic">Define <math id="I45.i1.p1.m1" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> as the second closest frame?</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">on</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">gspathCV</span> and <span class="ltx_text ltx_font_typewriter">gzpathCV</span> ]</span></p>
 </div>
-<div id="I44.i1.p2" class="ltx_para">
-<p class="ltx_p">The definition assumes the second closest frame is neighbouring to the closest frame. This is not always true especially when the path is crooked. If this option is set to <span class="ltx_text ltx_font_typewriter">on</span> (default), <math id="I44.i1.p2.m1" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> is defined as the second closest frame. If this option is set to <span class="ltx_text ltx_font_typewriter">off</span>, <math id="I44.i1.p2.m2" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> is defined as the left or right neighbouring frame of the closest frame.</p>
+<div id="I45.i1.p2" class="ltx_para">
+<p class="ltx_p">The definition assumes the second closest frame is neighbouring to the closest frame. This is not always true especially when the path is crooked. If this option is set to <span class="ltx_text ltx_font_typewriter">on</span> (default), <math id="I45.i1.p2.m1" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> is defined as the second closest frame. If this option is set to <span class="ltx_text ltx_font_typewriter">off</span>, <math id="I45.i1.p2.m2" class="ltx_Math" alttext="\mathbf{s}_{m-1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></msub></math> is defined as the left or right neighbouring frame of the closest frame.</p>
 </div>
 </li>
-<li id="I44.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I45.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I44.i2.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useThirdClosestFrame</span> — <em class="ltx_emph ltx_font_italic">Define <math id="I44.i2.p1.m1" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> as the third closest frame?</em>
+<div id="I45.i2.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useThirdClosestFrame</span> — <em class="ltx_emph ltx_font_italic">Define <math id="I45.i2.p1.m1" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> as the third closest frame?</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">gspathCV</span> and <span class="ltx_text ltx_font_typewriter">gzpathCV</span> ]</span></p>
 </div>
-<div id="I44.i2.p2" class="ltx_para">
-<p class="ltx_p">The definition assumes the third closest frame is neighbouring to the closest frame. This is not always true especially when the path is crooked. If this option is set to <span class="ltx_text ltx_font_typewriter">on</span>, <math id="I44.i2.p2.m1" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> is defined as the third closest frame. If this option is set to <span class="ltx_text ltx_font_typewriter">off</span> (default), <math id="I44.i2.p2.m2" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> is defined as the left or right neighbouring frame of the closest frame.</p>
+<div id="I45.i2.p2" class="ltx_para">
+<p class="ltx_p">The definition assumes the third closest frame is neighbouring to the closest frame. This is not always true especially when the path is crooked. If this option is set to <span class="ltx_text ltx_font_typewriter">on</span>, <math id="I45.i2.p2.m1" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> is defined as the third closest frame. If this option is set to <span class="ltx_text ltx_font_typewriter">off</span> (default), <math id="I45.i2.p2.m2" class="ltx_Math" alttext="\mathbf{s}_{m+1}" display="inline"><msub><mi>𝐬</mi><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow></msub></math> is defined as the left or right neighbouring frame of the closest frame.</p>
 </div>
 </li>
-<li id="I44.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I45.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I44.i3.p1" class="ltx_para">
+<div id="I45.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">pathFile</span> — <em class="ltx_emph ltx_font_italic">The file name of the path file.</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">gspathCV</span> and <span class="ltx_text ltx_font_typewriter">gzpathCV</span> ]</span></p>
 </div>
-<div id="I44.i3.p2" class="ltx_para">
+<div id="I45.i3.p2" class="ltx_para">
 <p class="ltx_p">Defines the nodes or images that constitutes the path in CV space. The CVs of an image are listed in a line of <span class="ltx_text ltx_font_typewriter">pathFile</span> using space-seperated format. Lines from top to button in <span class="ltx_text ltx_font_typewriter">pathFile</span> corresponds images from initial to last.</p>
 </div>
 </li>
-<li id="I44.i4" class="ltx_item" style="list-style-type:none;">
+<li id="I45.i4" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I44.i4.p1" class="ltx_para">
+<div id="I45.i4.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -3175,20 +3241,20 @@ colvar {
 
 <div id="SS11.SSS6.p1" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I45" class="ltx_itemize">
-<li id="I45.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I46" class="ltx_itemize">
+<li id="I46.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I45.i1.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useZsquare</span> — <em class="ltx_emph ltx_font_italic">Compute <math id="I45.i1.p1.m1" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> instead of <math id="I45.i1.p1.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math></em>
+<div id="I46.i1.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">useZsquare</span> — <em class="ltx_emph ltx_font_italic">Compute <math id="I46.i1.p1.m1" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> instead of <math id="I46.i1.p1.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math></em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">gzpathCV</span> ]</span></p>
 </div>
-<div id="I45.i1.p2" class="ltx_para">
-<p class="ltx_p"><math id="I45.i1.p2.m1" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math> is not differentiable when it is zero. This implementation workarounds it by setting the derivative of <math id="I45.i1.p2.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math> to zero when <math id="I45.i1.p2.m3" class="ltx_Math" alttext="z=0" display="inline"><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow></math>. Another workaround is set this option to <span class="ltx_text ltx_font_typewriter">on</span>, which computes <math id="I45.i1.p2.m4" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> instead of <math id="I45.i1.p2.m5" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math>, and then <math id="I45.i1.p2.m6" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> is differentiable when it is zero.</p>
+<div id="I46.i1.p2" class="ltx_para">
+<p class="ltx_p"><math id="I46.i1.p2.m1" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math> is not differentiable when it is zero. This implementation workarounds it by setting the derivative of <math id="I46.i1.p2.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math> to zero when <math id="I46.i1.p2.m3" class="ltx_Math" alttext="z=0" display="inline"><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow></math>. Another workaround is set this option to <span class="ltx_text ltx_font_typewriter">on</span>, which computes <math id="I46.i1.p2.m4" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> instead of <math id="I46.i1.p2.m5" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math>, and then <math id="I46.i1.p2.m6" class="ltx_Math" alttext="z^{2}" display="inline"><msup><mi>z</mi><mn>2</mn></msup></math> is differentiable when it is zero.</p>
 </div>
 </li>
-<li id="I45.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I46.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I45.i2.p1" class="ltx_para">
+<div id="I46.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -3301,40 +3367,40 @@ definition of <math id="SS12.p3.m14" class="ltx_Math" alttext="s" display="inlin
 </div>
 <div id="SS12.SSS1.p2" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I46" class="ltx_itemize">
-<li id="I46.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I47" class="ltx_itemize">
+<li id="I47.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I46.i1.p1" class="ltx_para">
+<div id="I47.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">weights</span> — <em class="ltx_emph ltx_font_italic">Coefficients of the collective variables</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">{1.0 ...}</span> [ space-separated numbers in a <span class="ltx_text ltx_font_typewriter">{...}</span> block, context: <span class="ltx_text ltx_font_typewriter">aspathCV</span> and <span class="ltx_text ltx_font_typewriter">azpathCV</span> ]</span></p>
 </div>
-<div id="I46.i1.p2" class="ltx_para">
-<p class="ltx_p">Define the coefficients. The <math id="I46.i1.p2.m1" class="ltx_Math" alttext="j" display="inline"><mi>j</mi></math>-th value in the <span class="ltx_text ltx_font_typewriter">{...}</span> block corresponds the <math id="I46.i1.p2.m2" class="ltx_Math" alttext="c_{j}" display="inline"><msub><mi>c</mi><mi>j</mi></msub></math> in the equations.</p>
+<div id="I47.i1.p2" class="ltx_para">
+<p class="ltx_p">Define the coefficients. The <math id="I47.i1.p2.m1" class="ltx_Math" alttext="j" display="inline"><mi>j</mi></math>-th value in the <span class="ltx_text ltx_font_typewriter">{...}</span> block corresponds the <math id="I47.i1.p2.m2" class="ltx_Math" alttext="c_{j}" display="inline"><msub><mi>c</mi><mi>j</mi></msub></math> in the equations.</p>
 </div>
 </li>
-<li id="I46.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I47.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I46.i2.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">lambda</span> — <em class="ltx_emph ltx_font_italic">Smoothness of the variation of <math id="I46.i2.p1.m1" class="ltx_Math" alttext="s" display="inline"><mi>s</mi></math> and <math id="I46.i2.p1.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math></em>
+<div id="I47.i2.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">lambda</span> — <em class="ltx_emph ltx_font_italic">Smoothness of the variation of <math id="I47.i2.p1.m1" class="ltx_Math" alttext="s" display="inline"><mi>s</mi></math> and <math id="I47.i2.p1.m2" class="ltx_Math" alttext="z" display="inline"><mi>z</mi></math></em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: inverse of the mean square displacements of successive reference frames [ decimal, context: <span class="ltx_text ltx_font_typewriter">aspathCV</span> and <span class="ltx_text ltx_font_typewriter">azpathCV</span> ]</span></p>
 </div>
-<div id="I46.i2.p2" class="ltx_para">
-<p class="ltx_p">The value of <math id="I46.i2.p2.m1" class="ltx_Math" alttext="\lambda" display="inline"><mi>λ</mi></math> in the equations.</p>
+<div id="I47.i2.p2" class="ltx_para">
+<p class="ltx_p">The value of <math id="I47.i2.p2.m1" class="ltx_Math" alttext="\lambda" display="inline"><mi>λ</mi></math> in the equations.</p>
 </div>
 </li>
-<li id="I46.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I47.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I46.i3.p1" class="ltx_para">
+<div id="I47.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">pathFile</span> — <em class="ltx_emph ltx_font_italic">The file name of the path file.</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">aspathCV</span> and <span class="ltx_text ltx_font_typewriter">azpathCV</span> ]</span></p>
 </div>
-<div id="I46.i3.p2" class="ltx_para">
+<div id="I47.i3.p2" class="ltx_para">
 <p class="ltx_p">Defines the nodes or images that constitutes the path in CV space. The CVs of an image are listed in a line of <span class="ltx_text ltx_font_typewriter">pathFile</span> using space-separated format. Lines from top to button in <span class="ltx_text ltx_font_typewriter">pathFile</span> corresponds images from initial to last.</p>
 </div>
 </li>
-<li id="I46.i4" class="ltx_item" style="list-style-type:none;">
+<li id="I47.i4" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I46.i4.p1" class="ltx_para">
+<div id="I47.i4.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -3420,50 +3486,50 @@ an atomic position is a vector.</p>
 </div>
 <div id="SS12.SSS3.p2" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I47" class="ltx_itemize">
-<li id="I47.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I48" class="ltx_itemize">
+<li id="I48.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I47.i1.p1" class="ltx_para">
+<div id="I48.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">atoms</span> — <em class="ltx_emph ltx_font_italic">Group of atoms</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ <a href="sec_colvar_atom_groups.html" title="5 Selecting atoms ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">Atom group</a>, context: <span class="ltx_text ltx_font_typewriter">aspath</span> and <span class="ltx_text ltx_font_typewriter">azpath</span> ]</span></p>
 </div>
-<div id="I47.i1.p2" class="ltx_para">
+<div id="I48.i1.p2" class="ltx_para">
 <p class="ltx_p">Defines the atoms whose coordinates make up the value of the component.</p>
 </div>
 </li>
-<li id="I47.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I48.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I47.i2.p1" class="ltx_para">
+<div id="I48.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">refPositionsCol</span> — <em class="ltx_emph ltx_font_italic">PDB column containing atom flags</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ <span class="ltx_text ltx_font_typewriter">O</span>, <span class="ltx_text ltx_font_typewriter">B</span>, <span class="ltx_text ltx_font_typewriter">X</span>, <span class="ltx_text ltx_font_typewriter">Y</span>, or <span class="ltx_text ltx_font_typewriter">Z</span>, context: <span class="ltx_text ltx_font_typewriter">aspath</span> and <span class="ltx_text ltx_font_typewriter">azpath</span> ]</span></p>
 </div>
-<div id="I47.i2.p2" class="ltx_para">
+<div id="I48.i2.p2" class="ltx_para">
 <p class="ltx_p">If <span class="ltx_text ltx_font_typewriter">refPositionsFileN</span> is a PDB file that contains all the atoms in the topology, this option may be provided to set which PDB field is used to flag the reference coordinates for <span class="ltx_text ltx_font_typewriter">atoms</span>.</p>
 </div>
 </li>
-<li id="I47.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I48.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I47.i3.p1" class="ltx_para">
+<div id="I48.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">refPositionsFileN</span> — <em class="ltx_emph ltx_font_italic">File containing the reference positions for fitting</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">aspath</span> and <span class="ltx_text ltx_font_typewriter">azpath</span> ]</span></p>
 </div>
-<div id="I47.i3.p2" class="ltx_para">
-<p class="ltx_p">The path is defined by multiple <span class="ltx_text ltx_font_typewriter">refPositionsFile</span>s which are similiar to <span class="ltx_text ltx_font_typewriter">refPositionsFile</span> in the <span class="ltx_text ltx_font_typewriter">rmsd</span> CV. If your path consists of <math id="I47.i3.p2.m1" class="ltx_Math" alttext="10" display="inline"><mn>10</mn></math> nodes, you can list the coordinate file (in PDB or XYZ format) from <span class="ltx_text ltx_font_typewriter">refPositionsFile1</span> to <span class="ltx_text ltx_font_typewriter">refPositionsFile10</span>.</p>
+<div id="I48.i3.p2" class="ltx_para">
+<p class="ltx_p">The path is defined by multiple <span class="ltx_text ltx_font_typewriter">refPositionsFile</span>s which are similiar to <span class="ltx_text ltx_font_typewriter">refPositionsFile</span> in the <span class="ltx_text ltx_font_typewriter">rmsd</span> CV. If your path consists of <math id="I48.i3.p2.m1" class="ltx_Math" alttext="10" display="inline"><mn>10</mn></math> nodes, you can list the coordinate file (in PDB or XYZ format) from <span class="ltx_text ltx_font_typewriter">refPositionsFile1</span> to <span class="ltx_text ltx_font_typewriter">refPositionsFile10</span>.</p>
 </div>
 </li>
-<li id="I47.i4" class="ltx_item" style="list-style-type:none;">
+<li id="I48.i4" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I47.i4.p1" class="ltx_para">
+<div id="I48.i4.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">fittingAtoms</span> — <em class="ltx_emph ltx_font_italic">The atoms that are used for alignment</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ Group of atoms, context: <span class="ltx_text ltx_font_typewriter">aspath</span> and <span class="ltx_text ltx_font_typewriter">azpath</span> ]</span></p>
 </div>
-<div id="I47.i4.p2" class="ltx_para">
-<p class="ltx_p">Before calculating <math id="I47.i4.p2.m1" class="ltx_Math" alttext="\mathbf{v}_{1}" display="inline"><msub><mi>𝐯</mi><mn>1</mn></msub></math>, <math id="I47.i4.p2.m2" class="ltx_Math" alttext="\mathbf{v}_{2}" display="inline"><msub><mi>𝐯</mi><mn>2</mn></msub></math>, <math id="I47.i4.p2.m3" class="ltx_Math" alttext="\mathbf{v}_{3}" display="inline"><msub><mi>𝐯</mi><mn>3</mn></msub></math> and <math id="I47.i4.p2.m4" class="ltx_Math" alttext="\mathbf{v}_{4}" display="inline"><msub><mi>𝐯</mi><mn>4</mn></msub></math>, the current frame need to be aligned to the corresponding reference frames. This option specifies which atoms are used to do alignment.</p>
+<div id="I48.i4.p2" class="ltx_para">
+<p class="ltx_p">Before calculating <math id="I48.i4.p2.m1" class="ltx_Math" alttext="\mathbf{v}_{1}" display="inline"><msub><mi>𝐯</mi><mn>1</mn></msub></math>, <math id="I48.i4.p2.m2" class="ltx_Math" alttext="\mathbf{v}_{2}" display="inline"><msub><mi>𝐯</mi><mn>2</mn></msub></math>, <math id="I48.i4.p2.m3" class="ltx_Math" alttext="\mathbf{v}_{3}" display="inline"><msub><mi>𝐯</mi><mn>3</mn></msub></math> and <math id="I48.i4.p2.m4" class="ltx_Math" alttext="\mathbf{v}_{4}" display="inline"><msub><mi>𝐯</mi><mn>4</mn></msub></math>, the current frame need to be aligned to the corresponding reference frames. This option specifies which atoms are used to do alignment.</p>
 </div>
 </li>
-<li id="I47.i5" class="ltx_item" style="list-style-type:none;">
+<li id="I48.i5" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I47.i5.p1" class="ltx_para">
+<div id="I48.i5.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -3550,83 +3616,83 @@ An example Python script to export the parameters of a TensorFlow model is provi
 </div>
 <div id="SS13.p5" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I48" class="ltx_itemize">
+<ul id="I49" class="ltx_itemize">
 <li id="colvar|NeuralNetwork|output_component" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I48.i1.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">output_component</span> — <em class="ltx_emph ltx_font_italic">The <math id="I48.i1.p1.m1" class="ltx_Math" alttext="j" display="inline"><mi>j</mi></math>-th node of the output or the last layer</em>
+<div id="I49.i1.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">output_component</span> — <em class="ltx_emph ltx_font_italic">The <math id="I49.i1.p1.m1" class="ltx_Math" alttext="j" display="inline"><mi>j</mi></math>-th node of the output or the last layer</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ integer starting from 0, context: <span class="ltx_text ltx_font_typewriter">NeuralNetwork</span> ]</span></p>
 </div>
-<div id="I48.i1.p2" class="ltx_para">
+<div id="I49.i1.p2" class="ltx_para">
 <p class="ltx_p">The value of this option specifies the output node to be used as
 the value of this CV.</p>
 </div>
 </li>
 <li id="colvar|NeuralNetwork|layeri_WeightsFile" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I48.i2.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">layer<math id="I48.i2.p1.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_WeightsFile</span> — <em class="ltx_emph ltx_font_italic">The weights from layer <math id="I48.i2.p1.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I48.i2.p1.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math></em>
+<div id="I49.i2.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">layer<math id="I49.i2.p1.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_WeightsFile</span> — <em class="ltx_emph ltx_font_italic">The weights from layer <math id="I49.i2.p1.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I49.i2.p1.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math></em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">NeuralNetwork</span> ]</span></p>
 </div>
-<div id="I48.i2.p2" class="ltx_para">
-<p class="ltx_p">The letter <math id="I48.i2.p2.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math> in this option needs to be replaced with the indexing
+<div id="I49.i2.p2" class="ltx_para">
+<p class="ltx_p">The letter <math id="I49.i2.p2.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math> in this option needs to be replaced with the indexing
 number starting from 1, for example, <span class="ltx_text ltx_font_typewriter">layer1_WeightsFile</span> and
 <span class="ltx_text ltx_font_typewriter">layer2_WeightsFile</span>. The value of this option specifies a
-plain text file containing the weights from layer <math id="I48.i2.p2.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I48.i2.p2.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>.
-In the file, the number at <math id="I48.i2.p2.m4" class="ltx_Math" alttext="k" display="inline"><mi>k</mi></math>-th column and <math id="I48.i2.p2.m5" class="ltx_Math" alttext="l" display="inline"><mi>l</mi></math>-th row represents the
-weight from node <math id="I48.i2.p2.m6" class="ltx_Math" alttext="k" display="inline"><mi>k</mi></math> at layer <math id="I48.i2.p2.m7" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to node <math id="I48.i2.p2.m8" class="ltx_Math" alttext="l" display="inline"><mi>l</mi></math> at layer <math id="I48.i2.p2.m9" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>.</p>
+plain text file containing the weights from layer <math id="I49.i2.p2.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I49.i2.p2.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>.
+In the file, the number at <math id="I49.i2.p2.m4" class="ltx_Math" alttext="k" display="inline"><mi>k</mi></math>-th column and <math id="I49.i2.p2.m5" class="ltx_Math" alttext="l" display="inline"><mi>l</mi></math>-th row represents the
+weight from node <math id="I49.i2.p2.m6" class="ltx_Math" alttext="k" display="inline"><mi>k</mi></math> at layer <math id="I49.i2.p2.m7" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to node <math id="I49.i2.p2.m8" class="ltx_Math" alttext="l" display="inline"><mi>l</mi></math> at layer <math id="I49.i2.p2.m9" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>.</p>
 </div>
 </li>
 <li id="colvar|NeuralNetwork|layeri_BiasesFile" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I48.i3.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">layer<math id="I48.i3.p1.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_BiasesFile</span> — <em class="ltx_emph ltx_font_italic">The biases from layer <math id="I48.i3.p1.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I48.i3.p1.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math></em>
+<div id="I49.i3.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">layer<math id="I49.i3.p1.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_BiasesFile</span> — <em class="ltx_emph ltx_font_italic">The biases from layer <math id="I49.i3.p1.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I49.i3.p1.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math></em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">NeuralNetwork</span> ]</span></p>
 </div>
-<div id="I48.i3.p2" class="ltx_para">
-<p class="ltx_p">The letter <math id="I48.i3.p2.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math> in this option needs to be replaced with the indexing
+<div id="I49.i3.p2" class="ltx_para">
+<p class="ltx_p">The letter <math id="I49.i3.p2.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math> in this option needs to be replaced with the indexing
 number starting from 1, for example, <span class="ltx_text ltx_font_typewriter">layer1_BiasesFile</span> and
 <span class="ltx_text ltx_font_typewriter">layer2_BiasesFile</span>. The value of this option specifies a plain
-text file containing the weights of layer <math id="I48.i3.p2.m2" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>. The file should have
-only one column, where the number at <math id="I48.i3.p2.m3" class="ltx_Math" alttext="l" display="inline"><mi>l</mi></math>-th row represents the bias of
-node <math id="I48.i3.p2.m4" class="ltx_Math" alttext="l" display="inline"><mi>l</mi></math> from layer <math id="I48.i3.p2.m5" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I48.i3.p2.m6" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>.</p>
+text file containing the weights of layer <math id="I49.i3.p2.m2" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>. The file should have
+only one column, where the number at <math id="I49.i3.p2.m3" class="ltx_Math" alttext="l" display="inline"><mi>l</mi></math>-th row represents the bias of
+node <math id="I49.i3.p2.m4" class="ltx_Math" alttext="l" display="inline"><mi>l</mi></math> from layer <math id="I49.i3.p2.m5" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I49.i3.p2.m6" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>.</p>
 </div>
 </li>
 <li id="colvar|NeuralNetwork|layeri_activation" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I48.i4.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">layer<math id="I48.i4.p1.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_activation</span> — <em class="ltx_emph ltx_font_italic">The activation function from layer <math id="I48.i4.p1.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I48.i4.p1.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math></em>
+<div id="I49.i4.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">layer<math id="I49.i4.p1.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_activation</span> — <em class="ltx_emph ltx_font_italic">The activation function from layer <math id="I49.i4.p1.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I49.i4.p1.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math></em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ <span class="ltx_text ltx_font_typewriter">tanh</span>, <span class="ltx_text ltx_font_typewriter">sigmoid</span>, <span class="ltx_text ltx_font_typewriter">linear</span>, <span class="ltx_text ltx_font_typewriter">relu</span>, <span class="ltx_text ltx_font_typewriter">lrelu100</span>, <span class="ltx_text ltx_font_typewriter">elu</span> , context: <span class="ltx_text ltx_font_typewriter">NeuralNetwork</span> ]</span></p>
 </div>
-<div id="I48.i4.p2" class="ltx_para">
-<p class="ltx_p">The letter <math id="I48.i4.p2.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math> in this option needs to be replaced with the indexing
+<div id="I49.i4.p2" class="ltx_para">
+<p class="ltx_p">The letter <math id="I49.i4.p2.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math> in this option needs to be replaced with the indexing
 number starting from 1, for example, <span class="ltx_text ltx_font_typewriter">layer1_activation</span> and
-<span class="ltx_text ltx_font_typewriter">layer2_activation</span>. The activation function from layer <math id="I48.i4.p2.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math>
-to layer <math id="I48.i4.p2.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>. Available choices are <span class="ltx_text ltx_font_typewriter">tanh</span>,
+<span class="ltx_text ltx_font_typewriter">layer2_activation</span>. The activation function from layer <math id="I49.i4.p2.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math>
+to layer <math id="I49.i4.p2.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>. Available choices are <span class="ltx_text ltx_font_typewriter">tanh</span>,
 <span class="ltx_text ltx_font_typewriter">sigmoid</span>, <span class="ltx_text ltx_font_typewriter">linear</span> (identity), <span class="ltx_text ltx_font_typewriter">relu</span>, <span class="ltx_text ltx_font_typewriter">lrelu100</span>
-(a leaky rely with coefficients <math id="I48.i4.p2.m4" class="ltx_Math" alttext="10^{-2}" display="inline"><msup><mn>10</mn><mrow><mo>−</mo><mn>2</mn></mrow></msup></math> and 1), and <span class="ltx_text ltx_font_typewriter">elu</span> (with coefficient 1).</p>
+(a leaky rely with coefficients <math id="I49.i4.p2.m4" class="ltx_Math" alttext="10^{-2}" display="inline"><msup><mn>10</mn><mrow><mo>−</mo><mn>2</mn></mrow></msup></math> and 1), and <span class="ltx_text ltx_font_typewriter">elu</span> (with coefficient 1).</p>
 </div>
 </li>
 <li id="colvar|NeuralNetwork|layeri_custom_activation" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I48.i5.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">layer<math id="I48.i5.p1.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_custom_activation</span> — <em class="ltx_emph ltx_font_italic">An alternative custom expression as the activation function
-from layer <math id="I48.i5.p1.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I48.i5.p1.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math></em>
+<div id="I49.i5.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">layer<math id="I49.i5.p1.m1" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_custom_activation</span> — <em class="ltx_emph ltx_font_italic">An alternative custom expression as the activation function
+from layer <math id="I49.i5.p1.m2" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> to layer <math id="I49.i5.p1.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math></em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ string, context: <span class="ltx_text ltx_font_typewriter">NeuralNetwork</span> ]</span></p>
 </div>
-<div id="I48.i5.p2" class="ltx_para">
-<p class="ltx_p">Mathematical expression to define the activation function from layer <math id="I48.i5.p2.m1" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math>
-to layer <math id="I48.i5.p2.m2" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>. The input value must be written as <span class="ltx_text ltx_font_typewriter">x</span>. For example,
+<div id="I49.i5.p2" class="ltx_para">
+<p class="ltx_p">Mathematical expression to define the activation function from layer <math id="I49.i5.p2.m1" class="ltx_Math" alttext="i-1" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math>
+to layer <math id="I49.i5.p2.m2" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>. The input value must be written as <span class="ltx_text ltx_font_typewriter">x</span>. For example,
 the ELU activation function can be expressed as
 <span class="ltx_text ltx_font_typewriter">select(step(x), alpha*(exp(x)-1), x)</span>.
 For details of the expression syntax, see <a href="#colvar%7CcustomFunction" title="1st item ‣ 4.19 Custom functions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">customFunction</a>.
 This option is mutually exclusive with
-<a href="#colvar%7CNeuralNetwork%7Clayeri_activation" title="4th item ‣ 4.13 Dense neural network in CV space (MLCV) ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">layer<math id="I48.i5.p2.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_activation</a>.</p>
+<a href="#colvar%7CNeuralNetwork%7Clayeri_activation" title="4th item ‣ 4.13 Dense neural network in CV space (MLCV) ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">layer<math id="I49.i5.p2.m3" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>_activation</a>.</p>
 </div>
 </li>
-<li id="I48.i6" class="ltx_item" style="list-style-type:none;">
+<li id="I49.i6" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I48.i6.p1" class="ltx_para">
+<div id="I49.i6.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -3688,41 +3754,41 @@ colvar {
 </div>
 <div id="SS14.p3" class="ltx_para ltx_noindent">
 <p class="ltx_p"><span class="ltx_text ltx_font_bold">List of keywords</span> (see also <a href="#sec:cvc_pbcs" title="4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>, <a href="#sec:cvc_common" title="4.15 Shared keywords for all components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.15</span></a>, <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> and <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.18</span></a> for additional options):</p>
-<ul id="I49" class="ltx_itemize">
+<ul id="I50" class="ltx_itemize">
 <li id="colvar|torchANN|modelFile" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I49.i1.p1" class="ltx_para">
+<div id="I50.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">modelFile</span> — <em class="ltx_emph ltx_font_italic">Name of the file containing the model (PyTorch format)</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ filename, context: <span class="ltx_text ltx_font_typewriter">torchANN</span> ]</span></p>
 </div>
-<div id="I49.i1.p2" class="ltx_para">
+<div id="I50.i1.p2" class="ltx_para">
 <p class="ltx_p">This file contains the PyTorch model, as saved for example by the <span class="ltx_text ltx_font_typewriter">torch.jit.save()</span> function.
 The model is assumed to take a one-dimensional tensor (excluding batch dimension) as input.</p>
 </div>
 </li>
 <li id="colvar|torchANN|output_component" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I49.i2.p1" class="ltx_para">
+<div id="I50.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">output_component</span> — <em class="ltx_emph ltx_font_italic">Index of the output node to use</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: 0 [ 0-based integer, context: <span class="ltx_text ltx_font_typewriter">torchANN</span> ]</span></p>
 </div>
-<div id="I49.i2.p2" class="ltx_para">
+<div id="I50.i2.p2" class="ltx_para">
 <p class="ltx_p">This option specifies the index of the output node to be used as the value of the collective variable (see also the equivalent keyword <a href="#colvar%7CNeuralNetwork%7Coutput_component" title="1st item ‣ 4.13 Dense neural network in CV space (MLCV) ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">output_component</a> in the built-in neural network implementation).</p>
 </div>
 </li>
 <li id="colvar|torchANN|doubleInputTensor" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I49.i3.p1" class="ltx_para">
+<div id="I50.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">doubleInputTensor</span> — <em class="ltx_emph ltx_font_italic">Specify that the input model is in double precision</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">torchANN</span> ]</span></p>
 </div>
-<div id="I49.i3.p2" class="ltx_para">
+<div id="I50.i3.p2" class="ltx_para">
 <p class="ltx_p">This flags controls the precision of the PyTorch model contained in <span class="ltx_text ltx_font_typewriter">modelFile</span>.</p>
 </div>
 </li>
-<li id="I49.i4" class="ltx_item" style="list-style-type:none;">
+<li id="I50.i4" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I49.i4.p1" class="ltx_para">
+<div id="I50.i4.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">forceNoPBC</span> — <em class="ltx_emph ltx_font_italic">Use absolute rather than minimum-image distances?</em> (see <a href="#colvar%7Ccvc%7CforceNoPBC" title="1st item ‣ 4.2 Treatment of periodic boundary conditions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref">description</a>)
 <br class="ltx_break">Default: <span class="ltx_text ltx_font_typewriter">no</span></p>
 </div>
@@ -3789,26 +3855,26 @@ colvar {
 
 <div id="SS15.p1" class="ltx_para">
 <p class="ltx_p">The following options can be used for any of the above colvar components in order to obtain a polynomial combination or any user-supplied function provided by <a href="#sec:cvc_superp" title="4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">scriptedFunction</a>.</p>
-<ul id="I50" class="ltx_itemize">
-<li id="I50.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I51" class="ltx_itemize">
+<li id="I51.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I50.i1.p1" class="ltx_para">
+<div id="I51.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">name</span> — <em class="ltx_emph ltx_font_italic">Name of this component</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: type of component + numeric id [ string, context: any component ]</span></p>
 </div>
-<div id="I50.i1.p2" class="ltx_para">
+<div id="I51.i1.p2" class="ltx_para">
 <p class="ltx_p">The name is an unique case-sensitive string which allows the
 Colvars module to identify this component.
 This is useful, for example, when combining multiple components via a <span class="ltx_text ltx_font_typewriter">scriptedFunction</span>.It also defines the variable name representing the component’s value in a <a href="#colvar%7CcustomFunction" title="1st item ‣ 4.19 Custom functions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">customFunction</a> expression.</p>
 </div>
 </li>
-<li id="I50.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I51.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I50.i2.p1" class="ltx_para">
+<div id="I51.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">scalable</span> — <em class="ltx_emph ltx_font_italic">Attempt to calculate this component in parallel?</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">on</span>, if available [ boolean, context: any component ]</span></p>
 </div>
-<div id="I50.i2.p2" class="ltx_para">
+<div id="I51.i2.p2" class="ltx_para">
 <p class="ltx_p">If set to <span class="ltx_text ltx_font_typewriter">on</span> (default), the Colvars module will attempt to calculate this component in parallel to reduce overhead.
 Whether this option is available depends on the type of component: currently supported are <span class="ltx_text ltx_font_typewriter">distance</span>, <span class="ltx_text ltx_font_typewriter">distanceZ</span>, <span class="ltx_text ltx_font_typewriter">distanceXY</span>, <span class="ltx_text ltx_font_typewriter">distanceVec</span>, <span class="ltx_text ltx_font_typewriter">distanceDir</span>, <span class="ltx_text ltx_font_typewriter">angle</span> and <span class="ltx_text ltx_font_typewriter">dihedral</span>.
 This flag influences computational cost, but does not affect numerical results: therefore, it should only be turned off for debugging or testing purposes.</p>
@@ -3837,14 +3903,14 @@ optional periodicity if this is provided in the configuration.</p>
 variables (<a href="#sec:colvar_custom_function" title="4.19 Custom functions ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.19</span></a>)).</p>
 </div>
 <div id="SS16.p4" class="ltx_para">
-<ul id="I51" class="ltx_itemize">
+<ul id="I52" class="ltx_itemize">
 <li id="colvar|cvc|period" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I51.i1.p1" class="ltx_para">
+<div id="I52.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">period</span> — <em class="ltx_emph ltx_font_italic">Period of the component</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: 0.0, unless otherwise stated [ positive decimal, context: components with optional periodicity ]</span></p>
 </div>
-<div id="I51.i1.p2" class="ltx_para">
+<div id="I52.i1.p2" class="ltx_para">
 <p class="ltx_p">Setting this number enables the treatment of as
 a periodic component: by default, <span class="ltx_text ltx_font_typewriter">distanceZ</span> is not
 considered periodic. The keyword is supported, but irrelevant
@@ -3854,12 +3920,12 @@ period is always 360 degrees.</p>
 </li>
 <li id="colvar|cvc|wrapAround" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I51.i2.p1" class="ltx_para">
+<div id="I52.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">wrapAround</span> — <em class="ltx_emph ltx_font_italic">Center of the wrapping interval for periodic variables</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: 0.0 [ decimal, context: periodic components ]</span></p>
 </div>
-<div id="I51.i2.p2" class="ltx_para">
-<p class="ltx_p">By default, values of the periodic components are centered around zero, ranging from <math id="I51.i2.p2.m1" class="ltx_Math" alttext="-P/2" display="inline"><mrow><mo>−</mo><mrow><mi>P</mi><mo>/</mo><mn>2</mn></mrow></mrow></math> to <math id="I51.i2.p2.m2" class="ltx_Math" alttext="P/2" display="inline"><mrow><mi>P</mi><mo>/</mo><mn>2</mn></mrow></math>, where <math id="I51.i2.p2.m3" class="ltx_Math" alttext="P" display="inline"><mi>P</mi></math> is the period.
+<div id="I52.i2.p2" class="ltx_para">
+<p class="ltx_p">By default, values of the periodic components are centered around zero, ranging from <math id="I52.i2.p2.m1" class="ltx_Math" alttext="-P/2" display="inline"><mrow><mo>−</mo><mrow><mi>P</mi><mo>/</mo><mn>2</mn></mrow></mrow></math> to <math id="I52.i2.p2.m2" class="ltx_Math" alttext="P/2" display="inline"><mrow><mi>P</mi><mo>/</mo><mn>2</mn></mrow></math>, where <math id="I52.i2.p2.m3" class="ltx_Math" alttext="P" display="inline"><mi>P</mi></math> is the period.
 Setting this number centers the interval around this value.
 This can be useful for convenience of output, or to set the walls for a <span class="ltx_text ltx_font_typewriter">harmonicWalls</span> in an order that would not otherwise be allowed.</p>
 </div>
@@ -3876,24 +3942,24 @@ This can be useful for convenience of output, or to set the walls for a <span cl
 
 <div id="SS17.p1" class="ltx_para">
 <p class="ltx_p">When one of the following components are used, the defined colvar returns a value that is not a scalar number:</p>
-<ul id="I52" class="ltx_itemize">
-<li id="I52.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I53" class="ltx_itemize">
+<li id="I53.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I52.i1.p1" class="ltx_para">
+<div id="I53.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text ltx_font_typewriter">distanceVec</span>: 3-dimensional vector of the distance
 between two groups;</p>
 </div>
 </li>
-<li id="I52.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I53.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I52.i2.p1" class="ltx_para">
+<div id="I53.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text ltx_font_typewriter">distanceDir</span>: 3-dimensional unit vector of the distance
 between two groups;</p>
 </div>
 </li>
-<li id="I52.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I53.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I52.i3.p1" class="ltx_para">
+<div id="I53.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text ltx_font_typewriter">orientation</span>: 4-dimensional unit quaternion representing
 the best-fit rotation from a set of reference coordinates.</p>
 </div>
@@ -3908,23 +3974,23 @@ computed considering the closest of the two symmetric images.</p>
 </div>
 <div id="SS17.p2" class="ltx_para">
 <p class="ltx_p">Non-scalar components carry the following restrictions:</p>
-<ul id="I53" class="ltx_itemize">
-<li id="I53.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I54" class="ltx_itemize">
+<li id="I54.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I53.i1.p1" class="ltx_para">
+<div id="I54.i1.p1" class="ltx_para">
 <p class="ltx_p">Calculation of total forces (<span class="ltx_text ltx_font_typewriter">outputTotalForce</span> option)
 is currently not implemented.</p>
 </div>
 </li>
-<li id="I53.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I54.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I53.i2.p1" class="ltx_para">
+<div id="I54.i2.p1" class="ltx_para">
 <p class="ltx_p">Each colvar can only contain one non-scalar component.</p>
 </div>
 </li>
-<li id="I53.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I54.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I53.i3.p1" class="ltx_para">
+<div id="I54.i3.p1" class="ltx_para">
 <p class="ltx_p">Binning on a grid (<span class="ltx_text ltx_font_typewriter">abf</span>, <span class="ltx_text ltx_font_typewriter">histogram</span> and
 <span class="ltx_text ltx_font_typewriter">metadynamics</span> with <span class="ltx_text ltx_font_typewriter">useGrids</span> enabled) is currently
 not implemented for colvars based on such components.</p>
@@ -3979,26 +4045,26 @@ quaternion). By default, the colvar is the sum of its components.
 Linear or polynomial combinations (following
 equation (<a href="#eq:colvar_combination" title="In 4.18 Linear and polynomial combinations of components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">21</span></a>)) can be obtained by setting the
 following parameters, which are common to all components:</p>
-<ul id="I54" class="ltx_itemize">
-<li id="I54.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I55" class="ltx_itemize">
+<li id="I55.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I54.i1.p1" class="ltx_para">
+<div id="I55.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">componentCoeff</span> — <em class="ltx_emph ltx_font_italic">Coefficient of this component in the colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">1.0</span> [ decimal, context: any component ]</span></p>
 </div>
-<div id="I54.i1.p2" class="ltx_para">
+<div id="I55.i1.p2" class="ltx_para">
 <p class="ltx_p">Defines the coefficient by which this component is multiplied
 (after being raised to <span class="ltx_text ltx_font_typewriter">componentExp</span>) before being added
 to the sum.</p>
 </div>
 </li>
-<li id="I54.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I55.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I54.i2.p1" class="ltx_para">
+<div id="I55.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">componentExp</span> — <em class="ltx_emph ltx_font_italic">Exponent of this component in the colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">1</span> [ integer, context: any component ]</span></p>
 </div>
-<div id="I54.i2.p2" class="ltx_para">
+<div id="I55.i2.p2" class="ltx_para">
 <p class="ltx_p">Defines the power at which the value of this component is raised
 before being added to the sum. When this exponent is
 different than 1 (non-linear sum), total forces and the Jacobian
@@ -4026,26 +4092,26 @@ Such expression is parsed and calculated by Lepton, the lightweight expression p
 Although Lepton is generally available in most applications and builds where Colvars is included, it is best to check section <a href="sec_compilation_notes.html" title="8 Compilation notes ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">8</span></a> to confirm.</p>
 </div>
 <div id="SS19.p2" class="ltx_para">
-<ul id="I55" class="ltx_itemize">
+<ul id="I56" class="ltx_itemize">
 <li id="colvar|customFunction" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I55.i1.p1" class="ltx_para">
+<div id="I56.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">customFunction</span> — <em class="ltx_emph ltx_font_italic">Compute colvar as a custom function of its components</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ string, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I55.i1.p2" class="ltx_para">
+<div id="I56.i1.p2" class="ltx_para">
 <p class="ltx_p">Mathematical expression to define the colvar as a closed-form function of its colvar components.
 See below for the detailed syntax of Lepton expressions.
 Multiple mentions of this keyword can be used to define a vector variable (as in the example below).</p>
 </div>
 </li>
-<li id="I55.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I56.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I55.i2.p1" class="ltx_para">
+<div id="I56.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">customFunctionType</span> — <em class="ltx_emph ltx_font_italic">Type of value returned by the custom function</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">scalar</span> [ string, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I55.i2.p2" class="ltx_para">
+<div id="I56.i2.p2" class="ltx_para">
 <p class="ltx_p">With this flag, the user may specify whether the
 colvar is a scalar or one of the following vector types: <span class="ltx_text ltx_font_typewriter">vector3</span>
 (a 3D vector), <span class="ltx_text ltx_font_typewriter">unit_vector3</span> (a normalized 3D vector), or
@@ -4233,41 +4299,41 @@ the keyword <span class="ltx_text ltx_font_typewriter">period</span>, and the op
 same meaning as in periodic components (see <a href="#sec:cvc_periodic" title="4.16 Periodic components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.16</span></a> for details).</p>
 </div>
 <div id="SS20.p2" class="ltx_para">
-<ul id="I56" class="ltx_itemize">
+<ul id="I57" class="ltx_itemize">
 <li id="colvar|scriptedFunction" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I56.i1.p1" class="ltx_para">
+<div id="I57.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">scriptedFunction</span> — <em class="ltx_emph ltx_font_italic">Compute colvar as a scripted function of its components</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ string, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I56.i1.p2" class="ltx_para">
+<div id="I57.i1.p2" class="ltx_para">
 <p class="ltx_p">If this option is specified, the colvar will be computed as a
 scripted function of the values of its components.
 To that effect, the user should define two Tcl procedures:
-<span class="ltx_text ltx_font_typewriter">calc_<math id="I56.i1.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunction<math id="I56.i1.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span> and <span class="ltx_text ltx_font_typewriter">calc_<math id="I56.i1.p2.m3" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunction<math id="I56.i1.p2.m4" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>_gradient</span>,
+<span class="ltx_text ltx_font_typewriter">calc_<math id="I57.i1.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunction<math id="I57.i1.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span> and <span class="ltx_text ltx_font_typewriter">calc_<math id="I57.i1.p2.m3" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunction<math id="I57.i1.p2.m4" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>_gradient</span>,
 both accepting as many parameters as the colvar has components.
 Values of the components will be passed to those procedures in the
 order defined by their sorted <span class="ltx_text ltx_font_typewriter">name</span> strings. Note that if all
 components are of the same type, their default names are sorted in the
 order in which they are defined, so that names need only be specified
 for combinations of components of different types.
-<span class="ltx_text ltx_font_typewriter">calc_<math id="I56.i1.p2.m5" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunction<math id="I56.i1.p2.m6" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span> should return one value of
-type <math id="I56.i1.p2.m7" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunctionType<math id="I56.i1.p2.m8" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>, corresponding to the colvar value.
-<span class="ltx_text ltx_font_typewriter">calc_<math id="I56.i1.p2.m9" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunction<math id="I56.i1.p2.m10" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>_gradient</span> should return a Tcl list
+<span class="ltx_text ltx_font_typewriter">calc_<math id="I57.i1.p2.m5" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunction<math id="I57.i1.p2.m6" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span> should return one value of
+type <math id="I57.i1.p2.m7" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunctionType<math id="I57.i1.p2.m8" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>, corresponding to the colvar value.
+<span class="ltx_text ltx_font_typewriter">calc_<math id="I57.i1.p2.m9" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>scriptedFunction<math id="I57.i1.p2.m10" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>_gradient</span> should return a Tcl list
 containing the derivatives of the function with respect to each
 component.
 If both the function and some of the components are vectors, the gradient
 is really a Jacobian matrix that should be passed as a linear vector in
-row-major order, i.e. for a function <math id="I56.i1.p2.m11" class="ltx_Math" alttext="f_{i}(x_{j})" display="inline"><mrow><msub><mi>f</mi><mi>i</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false">)</mo></mrow></mrow></math>: <math id="I56.i1.p2.m12" class="ltx_Math" alttext="\nabla_{x}f_{1}\nabla_{x}f_{2}\cdots" display="inline"><mrow><mrow><msub><mo>∇</mo><mi>x</mi></msub><msub><mi>f</mi><mn>1</mn></msub></mrow><mo lspace="0.167em">⁢</mo><mrow><msub><mo rspace="0.167em">∇</mo><mi>x</mi></msub><mrow><msub><mi>f</mi><mn>2</mn></msub><mo>⁢</mo><mi mathvariant="normal">⋯</mi></mrow></mrow></mrow></math>.</p>
+row-major order, i.e. for a function <math id="I57.i1.p2.m11" class="ltx_Math" alttext="f_{i}(x_{j})" display="inline"><mrow><msub><mi>f</mi><mi>i</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false">)</mo></mrow></mrow></math>: <math id="I57.i1.p2.m12" class="ltx_Math" alttext="\nabla_{x}f_{1}\nabla_{x}f_{2}\cdots" display="inline"><mrow><mrow><msub><mo>∇</mo><mi>x</mi></msub><msub><mi>f</mi><mn>1</mn></msub></mrow><mo lspace="0.167em">⁢</mo><mrow><msub><mo rspace="0.167em">∇</mo><mi>x</mi></msub><mrow><msub><mi>f</mi><mn>2</mn></msub><mo>⁢</mo><mi mathvariant="normal">⋯</mi></mrow></mrow></mrow></math>.</p>
 </div>
 </li>
-<li id="I56.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I57.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I56.i2.p1" class="ltx_para">
+<div id="I57.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">scriptedFunctionType</span> — <em class="ltx_emph ltx_font_italic">Type of value returned by the scripted colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">scalar</span> [ string, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I56.i2.p2" class="ltx_para">
+<div id="I57.i2.p2" class="ltx_para">
 <p class="ltx_p">If a colvar is defined as a scripted function, its type is not constrained by
 the types of its components. With this flag, the user may specify whether the
 colvar is a scalar or one of the following vector types: <span class="ltx_text ltx_font_typewriter">vector3</span>
@@ -4277,13 +4343,13 @@ colvar is a scalar or one of the following vector types: <span class="ltx_text l
 Non-scalar values should be passed as space-separated lists.</p>
 </div>
 </li>
-<li id="I56.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I57.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I56.i3.p1" class="ltx_para">
+<div id="I57.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">scriptedFunctionVectorSize</span> — <em class="ltx_emph ltx_font_italic">Dimension of the vector value of a scripted colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ positive integer, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I56.i3.p2" class="ltx_para">
+<div id="I57.i3.p2" class="ltx_para">
 <p class="ltx_p">This parameter is only valid when <span class="ltx_text ltx_font_typewriter">scriptedFunctionType</span> is
 set to <span class="ltx_text ltx_font_typewriter">vector</span>. It defines the vector length of the colvar value
 returned by the function.</p>
@@ -4302,14 +4368,14 @@ The following keywords define these parameters for a specific variable, and will
 Some of these parameters can be set directly within a bias configuration by inserting a <a href="sec_colvarbias.html#sec:colvarbias_grid" title="6.1 Defining grids for biasing and analysis methods ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">grid</a> block (<a href="sec_colvarbias.html#sec:colvarbias_grid" title="6.1 Defining grids for biasing and analysis methods ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.1</span></a>).</p>
 </div>
 <div id="SS21.p2" class="ltx_para">
-<ul id="I57" class="ltx_itemize">
+<ul id="I58" class="ltx_itemize">
 <li id="colvar|lowerBoundary" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I57.i1.p1" class="ltx_para">
+<div id="I58.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">lowerBoundary</span> — <em class="ltx_emph ltx_font_italic">Lower boundary of the colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: natural boundary of the function [ decimal, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I57.i1.p2" class="ltx_para">
+<div id="I58.i1.p2" class="ltx_para">
 <p class="ltx_p">Defines the lowest end of the interval of “relevant” values for the variable.
 This number can be, for example, a true physical boundary imposed by the choice of function (e.g. the <span class="ltx_text ltx_font_typewriter">distance</span> function is always larger than zero): if this is the case, and only one function is used to define the variable, the default value of this number is set to the lowest end of the range of values of that function, if available (see Section <a href="#sec:cvc_list" title="4.1 Choosing a function ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.1</span></a>).
 Alternatively, this value may be provided by the user, to represent for example the left-most point of a PMF calculation along this variable.
@@ -4318,37 +4384,37 @@ In the latter case, it is the user’s responsibility to either <em class="ltx_e
 </li>
 <li id="colvar|upperBoundary" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I57.i2.p1" class="ltx_para">
+<div id="I58.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">upperBoundary</span> — <em class="ltx_emph ltx_font_italic">Upper boundary of the colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: natural boundary of the function [ decimal, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I57.i2.p2" class="ltx_para">
+<div id="I58.i2.p2" class="ltx_para">
 <p class="ltx_p">Similarly to <span class="ltx_text ltx_font_typewriter">lowerBoundary</span>, defines the highest of the “relevant” values of the variable.</p>
 </div>
 </li>
 <li id="colvar|width" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I57.i3.p1" class="ltx_para">
+<div id="I58.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">width</span> — <em class="ltx_emph ltx_font_italic">grid spacing, or unit of the variable</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: 1.0 [ positive decimal, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I57.i3.p2" class="ltx_para">
+<div id="I58.i3.p2" class="ltx_para">
 <p class="ltx_p">This number defines the width of a discrete “state” for a collective variable, and is used by the many biasing methods to achieve different purposes.
 Histograms (<a href="sec_colvarbias.html#sec:colvarbias_histogram" title="6.13 Multidimensional histograms ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.13</span></a>), ABF (<a href="sec_colvarbias.html#sec:colvarbias_abf" title="6.3 Adaptive Biasing Force ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.3</span></a>) and metadynamics (<a href="sec_colvarbias.html#sec:colvarbias_meta" title="6.6 Metadynamics ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.6</span></a>) all use this number as the initial choice for the grid spacing along this variable.
 As a typical rule of thumb, <span class="ltx_text ltx_font_typewriter">width</span> should be no larger than the standard deviation of the colvar in an unbiased simulation (to characterize a local free-energy minimum with at least two points).</p>
 </div>
-<div id="I57.i3.p3" class="ltx_para">
+<div id="I58.i3.p3" class="ltx_para">
 <p class="ltx_p">Further, many restraints such as harmonic potentials (<a href="sec_colvarbias.html#sec:colvarbias_harmonic" title="6.8 Harmonic restraints ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.8</span></a>), harmonic walls (<a href="sec_colvarbias.html#sec:colvarbias_harmonic_walls" title="6.10 Harmonic wall restraints ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.10</span></a>) and linear restraints (<a href="sec_colvarbias.html#sec:colvarbias_linear" title="6.11 Linear restraints ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.11</span></a>) also use this parameter to define the <em class="ltx_emph ltx_font_italic">expected fluctuations</em> of the colvar, allowing to express the force constant in terms of this unit.
 This is most useful with multi-dimensional restraints acting on variables that have very different units (for examples, working with Å and degrees <sup class="ltx_sup">∘</sup> simultaneously): a single force constant can be used for all, which is converted to the respective unit of each variable when forces are applied (the are printed at initialization time.</p>
 </div>
 </li>
 <li id="colvar|hardLowerBoundary" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I57.i4.p1" class="ltx_para">
+<div id="I58.i4.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">hardLowerBoundary</span> — <em class="ltx_emph ltx_font_italic">Whether the lower boundary is the physical lower limit</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: provided by the component [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I57.i4.p2" class="ltx_para">
+<div id="I58.i4.p2" class="ltx_para">
 <p class="ltx_p">When the colvar has a “natural” boundary (for example, a <span class="ltx_text ltx_font_typewriter">distance</span> colvar cannot go below 0) this flag is automatically enabled.
 For more complex variable definitions, or when <a href="#colvar%7ClowerBoundary" title="1st item ‣ 4.21 Defining grid parameters for a colvar ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">lowerBoundary</a> is provided directly by the user, it may be useful to set this flag explicitly.
 This option does not affect simulation results, but enables some internal optimizations by letting the code know that the variable is unable to cross the lower boundary, regardless of whether restraints are applied to it.</p>
@@ -4356,21 +4422,21 @@ This option does not affect simulation results, but enables some internal optimi
 </li>
 <li id="colvar|hardUpperBoundary" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I57.i5.p1" class="ltx_para">
+<div id="I58.i5.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">hardUpperBoundary</span> — <em class="ltx_emph ltx_font_italic">Whether the upper boundary is the physical upper limit of the colvar’s values</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: provided by the component [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I57.i5.p2" class="ltx_para">
+<div id="I58.i5.p2" class="ltx_para">
 <p class="ltx_p">Analogous to <span class="ltx_text ltx_font_typewriter">hardLowerBoundary</span>.</p>
 </div>
 </li>
 <li id="colvar|expandBoundaries" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I57.i6.p1" class="ltx_para">
+<div id="I58.i6.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">expandBoundaries</span> — <em class="ltx_emph ltx_font_italic">Allow to expand the two boundaries if needed</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I57.i6.p2" class="ltx_para">
+<div id="I58.i6.p2" class="ltx_para">
 <p class="ltx_p">If defined, <span class="ltx_text ltx_font_typewriter">lowerBoundary</span> and <span class="ltx_text ltx_font_typewriter">upperBoundary</span> may be automatically expanded to accommodate colvar values that do not fit in the initial range.
 Currently, this option is used by the metadynamics bias (<a href="sec_colvarbias.html#sec:colvarbias_meta" title="6.6 Metadynamics ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.6</span></a>) to keep all of its hills fully within the grid.
 Enabling this option does not affect any boundaries that are defined as “hard” (see above), or any boundaries that span the full period of a periodic colvar.</p>
@@ -4384,62 +4450,62 @@ Enabling this option does not affect any boundaries that are defined as “hard�
 <span class="ltx_tag ltx_tag_subsection">4.22 </span>Trajectory output</h2>
 
 <div id="SS22.p1" class="ltx_para">
-<ul id="I58" class="ltx_itemize">
-<li id="I58.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I59" class="ltx_itemize">
+<li id="I59.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I58.i1.p1" class="ltx_para">
+<div id="I59.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">outputValue</span> — <em class="ltx_emph ltx_font_italic">Output a trajectory for this colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">on</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I58.i1.p2" class="ltx_para">
+<div id="I59.i1.p2" class="ltx_para">
 <p class="ltx_p">If <span class="ltx_text ltx_font_typewriter">colvarsTrajFrequency</span> is non-zero, the value of this
 colvar is written to the trajectory file every
 <span class="ltx_text ltx_font_typewriter">colvarsTrajFrequency</span> steps in the column labeled
-“<math id="I58.i1.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math><span class="ltx_text ltx_font_typewriter">name<math id="I58.i1.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.</p>
+“<math id="I59.i1.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math><span class="ltx_text ltx_font_typewriter">name<math id="I59.i1.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.</p>
 </div>
 </li>
-<li id="I58.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I59.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I58.i2.p1" class="ltx_para">
+<div id="I59.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">outputVelocity</span> — <em class="ltx_emph ltx_font_italic">Output a velocity trajectory for this colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I58.i2.p2" class="ltx_para">
+<div id="I59.i2.p2" class="ltx_para">
 <p class="ltx_p">If <span class="ltx_text ltx_font_typewriter">colvarsTrajFrequency</span> is defined, the
 finite-difference calculated velocity of this colvar are written
 to the trajectory file under the label
-“<span class="ltx_text ltx_font_typewriter">v_<math id="I58.i2.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I58.i2.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.</p>
+“<span class="ltx_text ltx_font_typewriter">v_<math id="I59.i2.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I59.i2.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.</p>
 </div>
 </li>
-<li id="I58.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I59.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I58.i3.p1" class="ltx_para">
+<div id="I59.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">outputEnergy</span> — <em class="ltx_emph ltx_font_italic">Output an energy trajectory for this colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I58.i3.p2" class="ltx_para">
+<div id="I59.i3.p2" class="ltx_para">
 <p class="ltx_p">This option applies only to extended Lagrangian colvars. If
 <span class="ltx_text ltx_font_typewriter">colvarsTrajFrequency</span> is defined, the kinetic energy of
 the extended degree and freedom and the potential energy of the
 restraining spring are are written to the trajectory file under
-the labels “<span class="ltx_text ltx_font_typewriter">Ek_<math id="I58.i3.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I58.i3.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>” and
-“<span class="ltx_text ltx_font_typewriter">Ep_<math id="I58.i3.p2.m3" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I58.i3.p2.m4" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.</p>
+the labels “<span class="ltx_text ltx_font_typewriter">Ek_<math id="I59.i3.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I59.i3.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>” and
+“<span class="ltx_text ltx_font_typewriter">Ep_<math id="I59.i3.p2.m3" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I59.i3.p2.m4" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.</p>
 </div>
 </li>
 <li id="colvar|outputTotalForce" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I58.i4.p1" class="ltx_para">
+<div id="I59.i4.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">outputTotalForce</span> — <em class="ltx_emph ltx_font_italic">Output a total force trajectory for this
 colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I58.i4.p2" class="ltx_para">
+<div id="I59.i4.p2" class="ltx_para">
 <p class="ltx_p">If <span class="ltx_text ltx_font_typewriter">colvarsTrajFrequency</span> is defined, the total force on this
 colvar (i.e. the projection of all atomic total forces
 onto this colvar — see
 equation (<a href="sec_colvarbias.html#eq:gradient_vector" title="In 6.3 Adaptive Biasing Force ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">26</span></a>) in
 section <a href="sec_colvarbias.html#sec:colvarbias_abf" title="6.3 Adaptive Biasing Force ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.3</span></a>) are written to the trajectory
-file under the label “<span class="ltx_text ltx_font_typewriter">fs_<math id="I58.i4.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I58.i4.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.
+file under the label “<span class="ltx_text ltx_font_typewriter">fs_<math id="I59.i4.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I59.i4.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.
 For extended Lagrangian colvars, the “total force” felt by the extended degree of freedom
 is simply the force from the harmonic spring.
 
@@ -4450,16 +4516,16 @@ physical unit for this force is kcal/mol/<span class="ltx_text ltx_font_italic">
 </li>
 <li id="colvar|outputAppliedForce" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I58.i5.p1" class="ltx_para">
+<div id="I59.i5.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">outputAppliedForce</span> — <em class="ltx_emph ltx_font_italic">Output an applied force trajectory for this
 colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I58.i5.p2" class="ltx_para">
+<div id="I59.i5.p2" class="ltx_para">
 <p class="ltx_p">If <span class="ltx_text ltx_font_typewriter">colvarsTrajFrequency</span> is defined, the total force
 applied on this colvar by Colvars biases are
 written to the trajectory under the label
-“<span class="ltx_text ltx_font_typewriter">fa_<math id="I58.i5.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I58.i5.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.
+“<span class="ltx_text ltx_font_typewriter">fa_<math id="I59.i5.p2.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I59.i5.p2.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math></span>”.
 For extended Lagrangian colvars, this force is actually applied to the
 extended degree of freedom rather than the geometric colvar itself.
 The physical unit for this
@@ -4492,14 +4558,14 @@ Specifically for <span class="ltx_text ltx_font_typewriter">harmonicWalls</span>
 coordinates and act directly on the actual colvars.</p>
 </div>
 <div id="SS23.p3" class="ltx_para">
-<ul id="I59" class="ltx_itemize">
-<li id="I59.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I60" class="ltx_itemize">
+<li id="I60.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I59.i1.p1" class="ltx_para">
+<div id="I60.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">extendedLagrangian</span> — <em class="ltx_emph ltx_font_italic">Add extended degree of freedom</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I59.i1.p2" class="ltx_para">
+<div id="I60.i1.p2" class="ltx_para">
 <p class="ltx_p">Adds a fictitious particle to be coupled to the colvar by a harmonic
 spring. The fictitious mass and the force constant of the coupling
 potential are derived from the parameters <span class="ltx_text ltx_font_typewriter">extendedTimeConstant</span>
@@ -4510,57 +4576,57 @@ used in some metadynamics simulations <cite class="ltx_cite ltx_citemacro_cite"
 .</p>
 </div>
 </li>
-<li id="I59.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I60.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I59.i2.p1" class="ltx_para">
+<div id="I60.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">extendedFluctuation</span> — <em class="ltx_emph ltx_font_italic">Standard deviation between the colvar and the fictitious
 particle (colvar unit)</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ positive decimal, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I59.i2.p2" class="ltx_para">
+<div id="I60.i2.p2" class="ltx_para">
 <p class="ltx_p">Defines the spring stiffness for the <span class="ltx_text ltx_font_typewriter">extendedLagrangian</span>
 mode, by setting the typical deviation between the colvar and the extended
 degree of freedom due to thermal fluctuation.
-The spring force constant is calculated internally as <math id="I59.i2.p2.m1" class="ltx_Math" alttext="k_{B}T/\sigma^{2}" display="inline"><mrow><mrow><msub><mi>k</mi><mi>B</mi></msub><mo>⁢</mo><mi>T</mi></mrow><mo>/</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow></math>,
-where <math id="I59.i2.p2.m2" class="ltx_Math" alttext="\sigma" display="inline"><mi>σ</mi></math> is the value of <span class="ltx_text ltx_font_typewriter">extendedFluctuation</span>.</p>
+The spring force constant is calculated internally as <math id="I60.i2.p2.m1" class="ltx_Math" alttext="k_{B}T/\sigma^{2}" display="inline"><mrow><mrow><msub><mi>k</mi><mi>B</mi></msub><mo>⁢</mo><mi>T</mi></mrow><mo>/</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow></math>,
+where <math id="I60.i2.p2.m2" class="ltx_Math" alttext="\sigma" display="inline"><mi>σ</mi></math> is the value of <span class="ltx_text ltx_font_typewriter">extendedFluctuation</span>.</p>
 </div>
 </li>
-<li id="I59.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I60.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I59.i3.p1" class="ltx_para">
+<div id="I60.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">extendedTimeConstant</span> — <em class="ltx_emph ltx_font_italic">Oscillation period of the fictitious particle (fs)</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">200</span> [ positive decimal, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I59.i3.p2" class="ltx_para">
+<div id="I60.i3.p2" class="ltx_para">
 <p class="ltx_p">Defines the inertial mass of the fictitious particle, by setting the
 oscillation period of the harmonic oscillator formed by the fictitious
 particle and the spring. The period
 should be much larger than the MD time step to ensure accurate integration
 of the extended particle’s equation of motion.
-The fictitious mass is calculated internally as <math id="I59.i3.p2.m1" class="ltx_Math" alttext="k_{B}T(\tau/2\pi\sigma)^{2}" display="inline"><mrow><msub><mi>k</mi><mi>B</mi></msub><mo>⁢</mo><mi>T</mi><mo>⁢</mo><msup><mrow><mo stretchy="false">(</mo><mrow><mrow><mi>τ</mi><mo>/</mo><mn>2</mn></mrow><mo>⁢</mo><mi>π</mi><mo>⁢</mo><mi>σ</mi></mrow><mo stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></math>,
-where <math id="I59.i3.p2.m2" class="ltx_Math" alttext="\tau" display="inline"><mi>τ</mi></math> is the period and <math id="I59.i3.p2.m3" class="ltx_Math" alttext="\sigma" display="inline"><mi>σ</mi></math> is the typical fluctuation (see above).</p>
+The fictitious mass is calculated internally as <math id="I60.i3.p2.m1" class="ltx_Math" alttext="k_{B}T(\tau/2\pi\sigma)^{2}" display="inline"><mrow><msub><mi>k</mi><mi>B</mi></msub><mo>⁢</mo><mi>T</mi><mo>⁢</mo><msup><mrow><mo stretchy="false">(</mo><mrow><mrow><mi>τ</mi><mo>/</mo><mn>2</mn></mrow><mo>⁢</mo><mi>π</mi><mo>⁢</mo><mi>σ</mi></mrow><mo stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></math>,
+where <math id="I60.i3.p2.m2" class="ltx_Math" alttext="\tau" display="inline"><mi>τ</mi></math> is the period and <math id="I60.i3.p2.m3" class="ltx_Math" alttext="\sigma" display="inline"><mi>σ</mi></math> is the typical fluctuation (see above).</p>
 </div>
 </li>
 <li id="colvar|extendedMass" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I59.i4.p1" class="ltx_para">
-<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">extendedMass</span> — <em class="ltx_emph ltx_font_italic">Fictitious mass of the alchemical particle ([E]<math id="I59.i4.p1.m1" class="ltx_Math" alttext="\times" display="inline"><mo>×</mo></math>fs<sup class="ltx_sup"><span class="ltx_text ltx_font_upright">2</span></sup>)</em>
+<div id="I60.i4.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">extendedMass</span> — <em class="ltx_emph ltx_font_italic">Fictitious mass of the alchemical particle ([E]<math id="I60.i4.p1.m1" class="ltx_Math" alttext="\times" display="inline"><mo>×</mo></math>fs<sup class="ltx_sup"><span class="ltx_text ltx_font_upright">2</span></sup>)</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ positive decimal, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I59.i4.p2" class="ltx_para">
+<div id="I60.i4.p2" class="ltx_para">
 <p class="ltx_p">This parameter specifies the fictitious mass in the case of an alchemical
-variable used in lambda-dynamics (<a href="#colvar%7CalchLambda" title="4.9.1 alchLambda: alchemical lambda parameter. ‣ 4.9 Alchemical variables for lambda-dynamics ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">alchLambda</a>).
+variable used in lambda-dynamics (<a href="#colvar%7CalchLambda" title="4.9.1 alchLambda: alchemical lambda parameter. ‣ 4.9 Ensemble parameters controlled by the engine ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">alchLambda</a>).
 Note that the dimension is not that of a usual mass: its unit is the energy unit
 (<a href="sec_colvarmodule.html#sec:units" title="3.1 Units in the Colvars module ‣ 3 Enabling and controlling the Colvars module in Tinker-HP ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3.1</span></a>) times fs<sup class="ltx_sup">2</sup>.</p>
 </div>
 </li>
-<li id="I59.i5" class="ltx_item" style="list-style-type:none;">
+<li id="I60.i5" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I59.i5.p1" class="ltx_para">
+<div id="I60.i5.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">extendedTemp</span> — <em class="ltx_emph ltx_font_italic">Temperature for the extended degree of freedom (K)</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: thermostat temperature [ positive decimal, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I59.i5.p2" class="ltx_para">
+<div id="I60.i5.p2" class="ltx_para">
 <p class="ltx_p">Temperature used for calculating the coupling force constant of the
 extended variable (see <span class="ltx_text ltx_font_typewriter">extendedFluctuation</span>) and, if needed, as a
 target temperature for extended Langevin dynamics (see
@@ -4568,14 +4634,14 @@ target temperature for extended Langevin dynamics (see
 default value.</p>
 </div>
 </li>
-<li id="I59.i6" class="ltx_item" style="list-style-type:none;">
+<li id="I60.i6" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I59.i6.p1" class="ltx_para">
+<div id="I60.i6.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">extendedLangevinDamping</span> — <em class="ltx_emph ltx_font_italic">Damping factor for extended Langevin dynamics
 (ps<sup class="ltx_sup">-1</sup>)</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">1.0</span> [ positive decimal, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I59.i6.p2" class="ltx_para">
+<div id="I60.i6.p2" class="ltx_para">
 <p class="ltx_p">If this is non-zero, the extended degree of freedom undergoes Langevin dynamics
 at temperature <span class="ltx_text ltx_font_typewriter">extendedTemp</span>. The friction force is minus
 <span class="ltx_text ltx_font_typewriter">extendedLangevinDamping</span> times the velocity. This is useful because
@@ -4588,22 +4654,22 @@ doubt, use the default value.</p>
 </li>
 <li id="colvar|reflectingLowerBoundary" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I59.i7.p1" class="ltx_para">
+<div id="I60.i7.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">reflectingLowerBoundary</span> — <em class="ltx_emph ltx_font_italic">Whether the lower boundary reflects the extended Lagrangian particle</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I59.i7.p2" class="ltx_para">
+<div id="I60.i7.p2" class="ltx_para">
 <p class="ltx_p">This turns the specified <a href="#colvar%7ClowerBoundary" title="1st item ‣ 4.21 Defining grid parameters for a colvar ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">lowerBoundary</a> into a reflecting wall for the extended particle:
 upon collision, the particle is reflected with opposite momentum.</p>
 </div>
 </li>
 <li id="colvar|reflectingUpperBoundary" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I59.i8.p1" class="ltx_para">
+<div id="I60.i8.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">reflectingUpperBoundary</span> — <em class="ltx_emph ltx_font_italic">Whether the upper boundary reflects the extended Lagrangian particle</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I59.i8.p2" class="ltx_para">
+<div id="I60.i8.p2" class="ltx_para">
 <p class="ltx_p">This turns the specified <a href="#colvar%7CupperBoundary" title="2nd item ‣ 4.21 Defining grid parameters for a colvar ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref ltx_font_typewriter">upperBoundary</a> into a reflecting wall for the extended particle:
 upon collision, the particle is reflected with opposite momentum.</p>
 </div>
@@ -4616,14 +4682,14 @@ upon collision, the particle is reflected with opposite momentum.</p>
 <span class="ltx_tag ltx_tag_subsection">4.24 </span>Multiple time-step variables</h2>
 
 <div id="SS24.p1" class="ltx_para">
-<ul id="I60" class="ltx_itemize">
-<li id="I60.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I61" class="ltx_itemize">
+<li id="I61.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I60.i1.p1" class="ltx_para">
+<div id="I61.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">timeStepFactor</span> — <em class="ltx_emph ltx_font_italic">Compute this colvar once in a certain number of timesteps</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">1</span> or engine-specific [ positive integer, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I60.i1.p2" class="ltx_para">
+<div id="I61.i1.p2" class="ltx_para">
 <p class="ltx_p">Instructs this colvar to activate at a time interval equal to the base (MD)
 timestep times <span class="ltx_text ltx_font_typewriter">timeStepFactor</span>.<cite class="ltx_cite ltx_citemacro_cite">Ferrarotti<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="bib.html#bib13" title="Accurate multiple time step in biased molecular simulations." class="ltx_ref">2015</a>)</cite>
 At other time steps, the value of the
@@ -4640,14 +4706,14 @@ then applied as an impulse at the next update.</p>
 <span class="ltx_tag ltx_tag_subsection">4.25 </span>Backward-compatibility</h2>
 
 <div id="SS25.p1" class="ltx_para">
-<ul id="I61" class="ltx_itemize">
-<li id="I61.i1" class="ltx_item" style="list-style-type:none;">
+<ul id="I62" class="ltx_itemize">
+<li id="I62.i1" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I61.i1.p1" class="ltx_para">
+<div id="I62.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">subtractAppliedForce</span> — <em class="ltx_emph ltx_font_italic">Do not include biasing forces in the total force for this colvar</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I61.i1.p2" class="ltx_para">
+<div id="I62.i1.p2" class="ltx_para">
 <p class="ltx_p">If the colvar supports total force calculation (see <a href="#sec:cvc_sys_forces" title="4.17.1 Calculating total forces ‣ 4.17 Non-scalar components ‣ 4 Defining collective variables ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.17.1</span></a>), all forces applied to this colvar by biases will be removed from the total force.
 This keyword allows to recover some of the “system force” calculation available in the Colvars module before version 2016-08-10.
 Please note that removal of <em class="ltx_emph ltx_font_italic">all</em> other external forces (including biasing forces applied to a different colvar) is <em class="ltx_emph ltx_font_italic">no longer supported</em>, due to changes in the underlying simulation engines (primarily NAMD).
@@ -4668,141 +4734,141 @@ Currently, several types of time correlation functions, running averages and run
 For run-time computation of histograms, please see the histogram bias (<a href="sec_colvarbias.html#sec:colvarbias_histogram" title="6.13 Multidimensional histograms ‣ 6 Biasing and analysis methods ‣ Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.13</span></a>).</p>
 </div>
 <div id="SS26.p2" class="ltx_para">
-<ul id="I62" class="ltx_itemize">
+<ul id="I63" class="ltx_itemize">
 <li id="colvar|corrFunc" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i1.p1" class="ltx_para">
+<div id="I63.i1.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">corrFunc</span> — <em class="ltx_emph ltx_font_italic">Calculate a time correlation function?</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i1.p2" class="ltx_para">
+<div id="I63.i1.p2" class="ltx_para">
 <p class="ltx_p">Whether or not a time correlaction function should be calculated
 for this colvar.</p>
 </div>
 </li>
-<li id="I62.i2" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i2" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i2.p1" class="ltx_para">
+<div id="I63.i2.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">corrFuncWithColvar</span> — <em class="ltx_emph ltx_font_italic">Colvar name for the correlation function</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">[ string, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i2.p2" class="ltx_para">
+<div id="I63.i2.p2" class="ltx_para">
 <p class="ltx_p">By default, the auto-correlation function (ACF) of this colvar,
-<math id="I62.i2.p2.m1" class="ltx_Math" alttext="\xi_{i}" display="inline"><msub><mi>ξ</mi><mi>i</mi></msub></math>, is calculated. When this option is specified, the
+<math id="I63.i2.p2.m1" class="ltx_Math" alttext="\xi_{i}" display="inline"><msub><mi>ξ</mi><mi>i</mi></msub></math>, is calculated. When this option is specified, the
 correlation function is calculated instead with another colvar,
-<math id="I62.i2.p2.m2" class="ltx_Math" alttext="\xi_{j}" display="inline"><msub><mi>ξ</mi><mi>j</mi></msub></math>, which must be of the same type (scalar, vector, or
-quaternion) as <math id="I62.i2.p2.m3" class="ltx_Math" alttext="\xi_{i}" display="inline"><msub><mi>ξ</mi><mi>i</mi></msub></math>.</p>
+<math id="I63.i2.p2.m2" class="ltx_Math" alttext="\xi_{j}" display="inline"><msub><mi>ξ</mi><mi>j</mi></msub></math>, which must be of the same type (scalar, vector, or
+quaternion) as <math id="I63.i2.p2.m3" class="ltx_Math" alttext="\xi_{i}" display="inline"><msub><mi>ξ</mi><mi>i</mi></msub></math>.</p>
 </div>
 </li>
-<li id="I62.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i3" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i3.p1" class="ltx_para">
+<div id="I63.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">corrFuncType</span> — <em class="ltx_emph ltx_font_italic">Type of the correlation function</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">velocity</span> [ <span class="ltx_text ltx_font_typewriter">velocity</span>, <span class="ltx_text ltx_font_typewriter">coordinate</span> or
 <span class="ltx_text ltx_font_typewriter">coordinate_p2</span>, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i3.p2" class="ltx_para">
+<div id="I63.i3.p2" class="ltx_para">
 <p class="ltx_p">With <span class="ltx_text ltx_font_typewriter">coordinate</span> or <span class="ltx_text ltx_font_typewriter">velocity</span>, the correlation
-function <math id="I62.i3.p2.m1" class="ltx_Math" alttext="C_{i,j}(t)" display="inline"><mrow><msub><mi>C</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow></math> = <math id="I62.i3.p2.m2" class="ltx_Math" alttext="\left\langle\Pi\left(\xi_{i}(t_{0}),\xi_{j}(t_{0}+t)\right)\right\rangle" display="inline"><mrow><mo>⟨</mo><mrow><mi mathvariant="normal">Π</mi><mo>⁢</mo><mrow><mo>(</mo><mrow><msub><mi>ξ</mi><mi>i</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><msub><mi>ξ</mi><mi>j</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mrow><msub><mi>t</mi><mn>0</mn></msub><mo>+</mo><mi>t</mi></mrow><mo stretchy="false">)</mo></mrow></mrow><mo>)</mo></mrow></mrow><mo>⟩</mo></mrow></math> is calculated between
-the variables <math id="I62.i3.p2.m3" class="ltx_Math" alttext="\xi_{i}" display="inline"><msub><mi>ξ</mi><mi>i</mi></msub></math> and <math id="I62.i3.p2.m4" class="ltx_Math" alttext="\xi_{j}" display="inline"><msub><mi>ξ</mi><mi>j</mi></msub></math>, or their velocities.
-<math id="I62.i3.p2.m5" class="ltx_Math" alttext="\Pi(\xi_{i},\xi_{j})" display="inline"><mrow><mi mathvariant="normal">Π</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>ξ</mi><mi>i</mi></msub><mo>,</mo><msub><mi>ξ</mi><mi>j</mi></msub><mo stretchy="false">)</mo></mrow></mrow></math> is the scalar product when calculated
+function <math id="I63.i3.p2.m1" class="ltx_Math" alttext="C_{i,j}(t)" display="inline"><mrow><msub><mi>C</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow></math> = <math id="I63.i3.p2.m2" class="ltx_Math" alttext="\left\langle\Pi\left(\xi_{i}(t_{0}),\xi_{j}(t_{0}+t)\right)\right\rangle" display="inline"><mrow><mo>⟨</mo><mrow><mi mathvariant="normal">Π</mi><mo>⁢</mo><mrow><mo>(</mo><mrow><msub><mi>ξ</mi><mi>i</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><msub><mi>ξ</mi><mi>j</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mrow><msub><mi>t</mi><mn>0</mn></msub><mo>+</mo><mi>t</mi></mrow><mo stretchy="false">)</mo></mrow></mrow><mo>)</mo></mrow></mrow><mo>⟩</mo></mrow></math> is calculated between
+the variables <math id="I63.i3.p2.m3" class="ltx_Math" alttext="\xi_{i}" display="inline"><msub><mi>ξ</mi><mi>i</mi></msub></math> and <math id="I63.i3.p2.m4" class="ltx_Math" alttext="\xi_{j}" display="inline"><msub><mi>ξ</mi><mi>j</mi></msub></math>, or their velocities.
+<math id="I63.i3.p2.m5" class="ltx_Math" alttext="\Pi(\xi_{i},\xi_{j})" display="inline"><mrow><mi mathvariant="normal">Π</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>ξ</mi><mi>i</mi></msub><mo>,</mo><msub><mi>ξ</mi><mi>j</mi></msub><mo stretchy="false">)</mo></mrow></mrow></math> is the scalar product when calculated
 between scalar or vector values, whereas for quaternions it is the
 cosine between the two corresponding rotation axes. With
 <span class="ltx_text ltx_font_typewriter">coordinate_p2</span>, the second order Legendre polynomial,
-<math id="I62.i3.p2.m6" class="ltx_Math" alttext="(3\cos^{2}\theta-1)/2" display="inline"><mrow><mrow><mo stretchy="false">(</mo><mrow><mrow><mn>3</mn><mo lspace="0.167em">⁢</mo><mrow><msup><mi>cos</mi><mn>2</mn></msup><mo lspace="0.167em">⁡</mo><mi>θ</mi></mrow></mrow><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow><mo>/</mo><mn>2</mn></mrow></math>, is used instead of the cosine.</p>
+<math id="I63.i3.p2.m6" class="ltx_Math" alttext="(3\cos^{2}\theta-1)/2" display="inline"><mrow><mrow><mo stretchy="false">(</mo><mrow><mrow><mn>3</mn><mo lspace="0.167em">⁢</mo><mrow><msup><mi>cos</mi><mn>2</mn></msup><mo lspace="0.167em">⁡</mo><mi>θ</mi></mrow></mrow><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow><mo>/</mo><mn>2</mn></mrow></math>, is used instead of the cosine.</p>
 </div>
 </li>
-<li id="I62.i4" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i4" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i4.p1" class="ltx_para">
+<div id="I63.i4.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">corrFuncNormalize</span> — <em class="ltx_emph ltx_font_italic">Normalize the time correlation function?</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">on</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i4.p2" class="ltx_para">
-<p class="ltx_p">If enabled, the value of the correlation function at <math id="I62.i4.p2.m1" class="ltx_Math" alttext="t" display="inline"><mi>t</mi></math> = 0
-is normalized to 1; otherwise, it equals to <math id="I62.i4.p2.m2" class="ltx_Math" alttext="\left\langle O\left(\xi_{i},\xi_{j}\right)\right\rangle" display="inline"><mrow><mo>⟨</mo><mrow><mi>O</mi><mo>⁢</mo><mrow><mo>(</mo><msub><mi>ξ</mi><mi>i</mi></msub><mo>,</mo><msub><mi>ξ</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow><mo>⟩</mo></mrow></math>.</p>
+<div id="I63.i4.p2" class="ltx_para">
+<p class="ltx_p">If enabled, the value of the correlation function at <math id="I63.i4.p2.m1" class="ltx_Math" alttext="t" display="inline"><mi>t</mi></math> = 0
+is normalized to 1; otherwise, it equals to <math id="I63.i4.p2.m2" class="ltx_Math" alttext="\left\langle O\left(\xi_{i},\xi_{j}\right)\right\rangle" display="inline"><mrow><mo>⟨</mo><mrow><mi>O</mi><mo>⁢</mo><mrow><mo>(</mo><msub><mi>ξ</mi><mi>i</mi></msub><mo>,</mo><msub><mi>ξ</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow><mo>⟩</mo></mrow></math>.</p>
 </div>
 </li>
-<li id="I62.i5" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i5" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i5.p1" class="ltx_para">
+<div id="I63.i5.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">corrFuncLength</span> — <em class="ltx_emph ltx_font_italic">Length of the time correlation function</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">1000</span> [ positive integer, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i5.p2" class="ltx_para">
+<div id="I63.i5.p2" class="ltx_para">
 <p class="ltx_p">Length (in number of points) of the time correlation function.</p>
 </div>
 </li>
-<li id="I62.i6" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i6" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i6.p1" class="ltx_para">
+<div id="I63.i6.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">corrFuncStride</span> — <em class="ltx_emph ltx_font_italic">Stride of the time correlation function</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">1</span> [ positive integer, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i6.p2" class="ltx_para">
+<div id="I63.i6.p2" class="ltx_para">
 <p class="ltx_p">Number of steps between two values of the time correlation function.</p>
 </div>
 </li>
-<li id="I62.i7" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i7" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i7.p1" class="ltx_para">
+<div id="I63.i7.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">corrFuncOffset</span> — <em class="ltx_emph ltx_font_italic">Offset of the time correlation function</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">0</span> [ positive integer, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i7.p2" class="ltx_para">
+<div id="I63.i7.p2" class="ltx_para">
 <p class="ltx_p">The starting time (in number of steps) of the time correlation
-function (default: <math id="I62.i7.p2.m1" class="ltx_Math" alttext="t" display="inline"><mi>t</mi></math> = 0). <span class="ltx_text ltx_font_bold">Note:</span> <em class="ltx_emph ltx_font_italic">the value at <math id="I62.i7.p2.m2" class="ltx_Math" alttext="t" display="inline"><mi>t</mi></math> = 0 is always
+function (default: <math id="I63.i7.p2.m1" class="ltx_Math" alttext="t" display="inline"><mi>t</mi></math> = 0). <span class="ltx_text ltx_font_bold">Note:</span> <em class="ltx_emph ltx_font_italic">the value at <math id="I63.i7.p2.m2" class="ltx_Math" alttext="t" display="inline"><mi>t</mi></math> = 0 is always
 used for the normalization</em>.</p>
 </div>
 </li>
-<li id="I62.i8" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i8" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i8.p1" class="ltx_para">
+<div id="I63.i8.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">corrFuncOutputFile</span> — <em class="ltx_emph ltx_font_italic">Output file for the time correlation function</em>
-<br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <em class="ltx_emph ltx_font_italic">output</em><span class="ltx_text ltx_font_typewriter">.<math id="I62.i8.p1.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I62.i8.p1.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>.corrfunc.dat</span> [ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
+<br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <em class="ltx_emph ltx_font_italic">output</em><span class="ltx_text ltx_font_typewriter">.<math id="I63.i8.p1.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I63.i8.p1.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>.corrfunc.dat</span> [ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i8.p2" class="ltx_para">
+<div id="I63.i8.p2" class="ltx_para">
 <p class="ltx_p">The time correlation function is saved in this file.</p>
 </div>
 </li>
 <li id="colvar|runAve" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i9.p1" class="ltx_para">
+<div id="I63.i9.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">runAve</span> — <em class="ltx_emph ltx_font_italic">Calculate the running average and standard deviation</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i9.p2" class="ltx_para">
+<div id="I63.i9.p2" class="ltx_para">
 <p class="ltx_p">Whether or not the running average and standard deviation should
 be calculated for this colvar.</p>
 </div>
 </li>
-<li id="I62.i10" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i10" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i10.p1" class="ltx_para">
+<div id="I63.i10.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">runAveLength</span> — <em class="ltx_emph ltx_font_italic">Length of the running average window</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">1000</span> [ positive integer, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i10.p2" class="ltx_para">
+<div id="I63.i10.p2" class="ltx_para">
 <p class="ltx_p">Length (in number of points) of the running average window.</p>
 </div>
 </li>
-<li id="I62.i11" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i11" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i11.p1" class="ltx_para">
+<div id="I63.i11.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">runAveStride</span> — <em class="ltx_emph ltx_font_italic">Stride of the running average window values</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">1</span> [ positive integer, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i11.p2" class="ltx_para">
+<div id="I63.i11.p2" class="ltx_para">
 <p class="ltx_p">Number of steps between two values within the running average window.</p>
 </div>
 </li>
-<li id="I62.i12" class="ltx_item" style="list-style-type:none;">
+<li id="I63.i12" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I62.i12.p1" class="ltx_para">
+<div id="I63.i12.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">runAveOutputFile</span> — <em class="ltx_emph ltx_font_italic">Output file for the running average and standard deviation</em>
-<br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <em class="ltx_emph ltx_font_italic">output</em><span class="ltx_text ltx_font_typewriter">.<math id="I62.i12.p1.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I62.i12.p1.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>.runave.traj</span> [ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
+<br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <em class="ltx_emph ltx_font_italic">output</em><span class="ltx_text ltx_font_typewriter">.<math id="I63.i12.p1.m1" class="ltx_Math" alttext="&lt;" display="inline"><mo>&lt;</mo></math>name<math id="I63.i12.p1.m2" class="ltx_Math" alttext="&gt;" display="inline"><mo>&gt;</mo></math>.runave.traj</span> [ UNIX filename, context: <span class="ltx_text ltx_font_typewriter">colvar</span> ]</span></p>
 </div>
-<div id="I62.i12.p2" class="ltx_para">
+<div id="I63.i12.p2" class="ltx_para">
 <p class="ltx_p">The running average and standard deviation are saved in this file.</p>
 </div>
 </li>
@@ -4815,7 +4881,7 @@ be calculated for this colvar.</p>
 <div class="ltx_align_center">
 <a href="sec_colvarmodule.html" title="In Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref" rel="prev"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3 </span>Enabling and controlling the Colvars module in Tinker-HP</span></a><a href="bib.html" title="In Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref" rel="bibliography"><span class="ltx_text ltx_ref_title">References</span></a><a href="idx.html" title="In Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref" rel="index"><span class="ltx_text ltx_ref_title">Index</span></a><a href="sec_colvar_atom_groups.html" title="In Collective Variables Module Reference manual for Tinker-HP" class="ltx_ref" rel="next"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5 </span>Selecting atoms</span></a>
 </div>
-<div class="ltx_page_logo">Generated  on Thu Dec 10 15:32:36 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
+<div class="ltx_page_logo">Generated  on Mon Dec 14 21:54:42 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
 </div></footer>
 </div>
 </body>

@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['pbc_5forthogonal_3584',['pbc_orthogonal',['../classcolvarmodule_1_1system__boundary__conditions.html#abcaf616a33384392b9f49a1c59ea1473aa6ae3ae899ea41d9c8f3e43fc5e08831',1,'colvarmodule::system_boundary_conditions']]],
-  ['pbc_5ftriclinic_3585',['pbc_triclinic',['../classcolvarmodule_1_1system__boundary__conditions.html#abcaf616a33384392b9f49a1c59ea1473a3e808d365243f3fe79ea9e126eec9560',1,'colvarmodule::system_boundary_conditions']]]
+  ['namd_5fparam_5falch_5flambda_5ftype_5ffirst_3659',['namd_param_alch_lambda_type_first',['../classcolvarproxy__namd.html#a796a45e65ed329c439c1ae3cf6712917a474bf3cb1cd45f0e354c05ca805afecf',1,'colvarproxy_namd']]],
+  ['namd_5fparam_5ftemperature_5fscaling_3660',['namd_param_temperature_scaling',['../classcolvarproxy__namd.html#a796a45e65ed329c439c1ae3cf6712917a3790a1f89ab959696f4965f466f02712',1,'colvarproxy_namd']]]
 ];

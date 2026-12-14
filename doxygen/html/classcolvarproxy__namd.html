@@ -125,6 +125,12 @@ Public Types</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="separator:a4ea9db4f051d61f96fe32c3299caf14b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a796a45e65ed329c439c1ae3cf6712917"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a796a45e65ed329c439c1ae3cf6712917">namd_external_param_ids</a> { <a class="el" href="classcolvarproxy__namd.html#a796a45e65ed329c439c1ae3cf6712917a474bf3cb1cd45f0e354c05ca805afecf">namd_param_alch_lambda_type_first</a> = 1
+, <b>namd_param_alch_lambda_type_last</b> = 9
+, <a class="el" href="classcolvarproxy__namd.html#a796a45e65ed329c439c1ae3cf6712917a3790a1f89ab959696f4965f466f02712">namd_param_temperature_scaling</a> = 10
+ }</td></tr>
+<tr class="memdesc:a796a45e65ed329c439c1ae3cf6712917"><td class="mdescLeft">&#160;</td><td class="mdescRight">IDs of NAMD parameters, in addition to external_param_alch_lambda.  <a href="classcolvarproxy__namd.html#a796a45e65ed329c439c1ae3cf6712917">More...</a><br /></td></tr>
+<tr class="separator:a796a45e65ed329c439c1ae3cf6712917"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_types_classcolvarproxy"><td colspan="2" onclick="javascript:toggleInherit('pub_types_classcolvarproxy')"><img src="closed.png" alt="-"/>&#160;Public Types inherited from <a class="el" href="classcolvarproxy.html">colvarproxy</a></td></tr>
 <tr class="memitem:afc2a1dd6ab0b670d251720c85f88c031 inherit pub_types_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="afc2a1dd6ab0b670d251720c85f88c031"></a>enum &#160;</td><td class="memItemRight" valign="bottom">{ <b>volmap_flag_null</b> = 0
 , <b>volmap_flag_gradients</b> = 1
@@ -419,6 +425,32 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a9b4f68068396ec2726979c8f41cf51a7">get_dE_dlambda</a> (<a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> *dE_dlambda)</td></tr>
 <tr class="memdesc:a9b4f68068396ec2726979c8f41cf51a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get energy derivative with respect to lambda. <br /></td></tr>
 <tr class="separator:a9b4f68068396ec2726979c8f41cf51a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad64a5e10a89c228b469ddeb2a01dff6b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#ad64a5e10a89c228b469ddeb2a01dff6b">get_available_external_params</a> () const override</td></tr>
+<tr class="separator:ad64a5e10a89c228b469ddeb2a01dff6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e8ec9084252a5d82ea97ded29ff8493"><td class="memItemLeft" align="right" valign="top"><a id="a1e8ec9084252a5d82ea97ded29ff8493"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a1e8ec9084252a5d82ea97ded29ff8493">get_external_param_value</a> (int index, <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> *value) override</td></tr>
+<tr class="memdesc:a1e8ec9084252a5d82ea97ded29ff8493"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the current value of a parameter from the engine. <br /></td></tr>
+<tr class="separator:a1e8ec9084252a5d82ea97ded29ff8493"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7291edbac9be7ac352f159dd1e592136"><td class="memItemLeft" align="right" valign="top"><a id="a7291edbac9be7ac352f159dd1e592136"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a7291edbac9be7ac352f159dd1e592136">get_external_param_boundaries</a> (int index, <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> *lower, <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> *upper) override</td></tr>
+<tr class="memdesc:a7291edbac9be7ac352f159dd1e592136"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the allowed range of a parameter; returns COLVARS_NOT_IMPLEMENTED without raising an error if the parameter is unbounded. <br /></td></tr>
+<tr class="separator:a7291edbac9be7ac352f159dd1e592136"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa65bc719c382b9bf1c0dcf361ee74781"><td class="memItemLeft" align="right" valign="top"><a id="aa65bc719c382b9bf1c0dcf361ee74781"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#aa65bc719c382b9bf1c0dcf361ee74781">external_param_clamped</a> (int index) const override</td></tr>
+<tr class="memdesc:aa65bc719c382b9bf1c0dcf361ee74781"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the engine clamps the parameter to the range given by <a class="el" href="classcolvarproxy__namd.html#a7291edbac9be7ac352f159dd1e592136" title="Get the allowed range of a parameter; returns COLVARS_NOT_IMPLEMENTED without raising an error if the...">get_external_param_boundaries()</a>: a colvar driving it must then be reflected at exactly those boundaries. <br /></td></tr>
+<tr class="separator:aa65bc719c382b9bf1c0dcf361ee74781"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac798156c81cc3943dbdc680e56831394"><td class="memItemLeft" align="right" valign="top"><a id="ac798156c81cc3943dbdc680e56831394"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#ac798156c81cc3943dbdc680e56831394">request_driven_external_param</a> (int index, int freq) override</td></tr>
+<tr class="memdesc:ac798156c81cc3943dbdc680e56831394"><td class="mdescLeft">&#160;</td><td class="mdescRight">Declare that a colvar will drive this parameter, and request the derivative of the energy every freq steps (also checks the engine's settings) <br /></td></tr>
+<tr class="separator:ac798156c81cc3943dbdc680e56831394"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77d2862d496592045855542f2f3cfa21"><td class="memItemLeft" align="right" valign="top"><a id="a77d2862d496592045855542f2f3cfa21"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a77d2862d496592045855542f2f3cfa21">send_external_param_value</a> (int index, <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> value) override</td></tr>
+<tr class="memdesc:a77d2862d496592045855542f2f3cfa21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Send a new value of a parameter to the engine immediately. <br /></td></tr>
+<tr class="separator:a77d2862d496592045855542f2f3cfa21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0ee61bd69084deb1b36167e0aeb8f41"><td class="memItemLeft" align="right" valign="top"><a id="ac0ee61bd69084deb1b36167e0aeb8f41"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#ac0ee61bd69084deb1b36167e0aeb8f41">get_external_param_dE</a> (int index, <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> *dE_dparam) override</td></tr>
+<tr class="memdesc:ac0ee61bd69084deb1b36167e0aeb8f41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the derivative of the potential energy with respect to the parameter. <br /></td></tr>
+<tr class="separator:ac0ee61bd69084deb1b36167e0aeb8f41"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classcolvarproxy"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classcolvarproxy')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classcolvarproxy.html">colvarproxy</a></td></tr>
 <tr class="memitem:afed5c380ca76ceebc39715cb05bbd9ec inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="afed5c380ca76ceebc39715cb05bbd9ec"></a>
 <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#afed5c380ca76ceebc39715cb05bbd9ec">angstrom_to_internal</a> (<a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> l) const</td></tr>
@@ -472,10 +504,6 @@ virtual <a class="el" href="classcolvarmodule_1_1system__boundary__conditions.ht
 <tr class="separator:ad7a153331a837d0f1c2a648a700a1f41 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1f51da07ce35dbf6f0c37c8caa0beec1 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a1f51da07ce35dbf6f0c37c8caa0beec1">get_molid</a> (int &amp;molid)</td></tr>
 <tr class="separator:a1f51da07ce35dbf6f0c37c8caa0beec1 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4edcc82fdc85469f5ee5243e72e092fd inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a4edcc82fdc85469f5ee5243e72e092fd"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a4edcc82fdc85469f5ee5243e72e092fd">set_alch_lambda</a> (<a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> lambda)</td></tr>
-<tr class="memdesc:a4edcc82fdc85469f5ee5243e72e092fd inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set value of alchemical lambda parameter to be sent to back-end at end of timestep. <br /></td></tr>
-<tr class="separator:a4edcc82fdc85469f5ee5243e72e092fd inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7f7eb6339bd16ad38da582ac7d9dbb10 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a7f7eb6339bd16ad38da582ac7d9dbb10"></a>
 virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a7f7eb6339bd16ad38da582ac7d9dbb10">apply_force_dE_dlambda</a> (<a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> *force)</td></tr>
 <tr class="memdesc:a7f7eb6339bd16ad38da582ac7d9dbb10 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply a scalar force on dE_dlambda (back-end distributes it onto atoms) <br /></td></tr>
@@ -1054,6 +1082,46 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#ab1003f752c8c9c5b154ad7512be430f8">version_number</a> () const</td></tr>
 <tr class="memdesc:ab1003f752c8c9c5b154ad7512be430f8 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version number (higher = more recent) <br /></td></tr>
 <tr class="separator:ab1003f752c8c9c5b154ad7512be430f8 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2cfbe3bfcc67f8908bd07ec032083bab inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a2cfbe3bfcc67f8908bd07ec032083bab"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a2cfbe3bfcc67f8908bd07ec032083bab">request_external_param</a> (std::string const &amp;name)</td></tr>
+<tr class="memdesc:a2cfbe3bfcc67f8908bd07ec032083bab inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Request access to a parameter by name, returning its index (or a negative number after raising an error if the engine does not support it); different spellings of the same parameter share the same index. <br /></td></tr>
+<tr class="separator:a2cfbe3bfcc67f8908bd07ec032083bab inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7eedfc6089a091754b7424fa3367669b inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a7eedfc6089a091754b7424fa3367669b"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a7eedfc6089a091754b7424fa3367669b">is_external_param_usable</a> (std::string const &amp;name)</td></tr>
+<tr class="memdesc:a7eedfc6089a091754b7424fa3367669b inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the parameter is supported and usable in the current simulation; raises no error and requests nothing. <br /></td></tr>
+<tr class="separator:a7eedfc6089a091754b7424fa3367669b inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1d79a6a22b51d6c082a2bc277cb7371 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="aa1d79a6a22b51d6c082a2bc277cb7371"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#aa1d79a6a22b51d6c082a2bc277cb7371">clear_external_param</a> (int index)</td></tr>
+<tr class="memdesc:aa1d79a6a22b51d6c082a2bc277cb7371 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release one reference to the parameter with this index. <br /></td></tr>
+<tr class="separator:aa1d79a6a22b51d6c082a2bc277cb7371 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa95b5726817bc0968fb852d0e28684d8 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="aa95b5726817bc0968fb852d0e28684d8"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#aa95b5726817bc0968fb852d0e28684d8">reset_external_params</a> ()</td></tr>
+<tr class="memdesc:aa95b5726817bc0968fb852d0e28684d8 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release all parameters. <br /></td></tr>
+<tr class="separator:aa95b5726817bc0968fb852d0e28684d8 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89ae351b0bc73e3d13bd1e7995067d60 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a89ae351b0bc73e3d13bd1e7995067d60"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a89ae351b0bc73e3d13bd1e7995067d60">num_external_params</a> () const</td></tr>
+<tr class="memdesc:a89ae351b0bc73e3d13bd1e7995067d60 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of parameters currently requested. <br /></td></tr>
+<tr class="separator:a89ae351b0bc73e3d13bd1e7995067d60 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83ec1b6ce103acee0feb288801a17923 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a83ec1b6ce103acee0feb288801a17923"></a>
+std::string const  &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a83ec1b6ce103acee0feb288801a17923">get_external_param_name</a> (int index) const</td></tr>
+<tr class="memdesc:a83ec1b6ce103acee0feb288801a17923 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of the parameter with this index. <br /></td></tr>
+<tr class="separator:a83ec1b6ce103acee0feb288801a17923 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a03769d4b6aa149e00a0d90eab811c1b1 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a03769d4b6aa149e00a0d90eab811c1b1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a03769d4b6aa149e00a0d90eab811c1b1">set_external_param_value</a> (int index, <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> value)</td></tr>
+<tr class="memdesc:a03769d4b6aa149e00a0d90eab811c1b1 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a new value of a parameter, to be sent to the engine at the end of the step. <br /></td></tr>
+<tr class="separator:a03769d4b6aa149e00a0d90eab811c1b1 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ddf6bc24a86d8484727168e39d8cab2 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a6ddf6bc24a86d8484727168e39d8cab2"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a6ddf6bc24a86d8484727168e39d8cab2">send_cached_external_params</a> ()</td></tr>
+<tr class="memdesc:a6ddf6bc24a86d8484727168e39d8cab2 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Send to the engine all values set since the last call. <br /></td></tr>
+<tr class="separator:a6ddf6bc24a86d8484727168e39d8cab2 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12e0e2c902189e307a4655a890d4a28b inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a12e0e2c902189e307a4655a890d4a28b"></a>
+virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a12e0e2c902189e307a4655a890d4a28b">apply_external_param_dE_force</a> (int index, <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> force)</td></tr>
+<tr class="memdesc:a12e0e2c902189e307a4655a890d4a28b inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply a force on the energy derivative (the engine distributes it onto atoms) <br /></td></tr>
+<tr class="separator:a12e0e2c902189e307a4655a890d4a28b inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6777f709300ff202c08701ebfb8f0ea7 inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a6777f709300ff202c08701ebfb8f0ea7"></a>
+virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a6777f709300ff202c08701ebfb8f0ea7">get_external_param_d2E</a> (int index, <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> *d2E_dparam2)</td></tr>
+<tr class="memdesc:a6777f709300ff202c08701ebfb8f0ea7 inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the second derivative of the potential energy with respect to the parameter. <br /></td></tr>
+<tr class="separator:a6777f709300ff202c08701ebfb8f0ea7 inherit pub_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a388b4ea7bdf65cd7e23bb94cb81bfe8a inherit pub_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a388b4ea7bdf65cd7e23bb94cb81bfe8a"></a>
 virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a388b4ea7bdf65cd7e23bb94cb81bfe8a">allocate_host_T</a> (void **pp, const size_t len, const size_t sizeofT)</td></tr>
 <tr class="memdesc:a388b4ea7bdf65cd7e23bb94cb81bfe8a inherit pub_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Memory management and data transfer implementations. <br /></td></tr>
@@ -1125,6 +1193,13 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:a9101b4e8d7c50fbdcd34ccdcd5c01a1f"><td class="memItemLeft" align="right" valign="top"><a id="a9101b4e8d7c50fbdcd34ccdcd5c01a1f"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>update_accelMD_info</b> ()</td></tr>
 <tr class="separator:a9101b4e8d7c50fbdcd34ccdcd5c01a1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0daf35e1c3797e9d4eb3617806f6e378"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a0daf35e1c3797e9d4eb3617806f6e378">request_engine_external_param</a> (std::string const &amp;name, std::string *canonical_name, int *engine_id, bool query_only) override</td></tr>
+<tr class="memdesc:a0daf35e1c3797e9d4eb3617806f6e378"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validate a parameter's name with the engine, and set its canonical name and an engine-private numeric ID.  <a href="classcolvarproxy__namd.html#a0daf35e1c3797e9d4eb3617806f6e378">More...</a><br /></td></tr>
+<tr class="separator:a0daf35e1c3797e9d4eb3617806f6e378"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee6d6e9d359fd19a7418196b761e2dbd"><td class="memItemLeft" align="right" valign="top"><a id="aee6d6e9d359fd19a7418196b761e2dbd"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#aee6d6e9d359fd19a7418196b761e2dbd">alch_lambda_type_index</a> (int engine_id) const</td></tr>
+<tr class="memdesc:aee6d6e9d359fd19a7418196b761e2dbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index of a lambda type in SimParameters (-1 if not a typed lambda) <br /></td></tr>
+<tr class="separator:aee6d6e9d359fd19a7418196b761e2dbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_classcolvarproxy"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classcolvarproxy')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classcolvarproxy.html">colvarproxy</a></td></tr>
 <tr class="memitem:af8676b807aba069aea07c0d88cfc414b inherit pro_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#af8676b807aba069aea07c0d88cfc414b">add_atom_slot</a> (int atom_id)</td></tr>
 <tr class="separator:af8676b807aba069aea07c0d88cfc414b inherit pro_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1135,6 +1210,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>update_accelMD_info</
 int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a18b1826e2b1b8dd830621fa1ea033054">add_atom_group_slot</a> (int atom_group_id)</td></tr>
 <tr class="memdesc:a18b1826e2b1b8dd830621fa1ea033054 inherit pro_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used by all <a class="el" href="classcolvarproxy.html#a19a1b32a02d67d37e242544968769a48" title="Prepare this group for collective variables calculation, selecting atoms by internal ids (0-based)">init_atom_group()</a> functions: create a slot for an atom group not requested yet. <br /></td></tr>
 <tr class="separator:a18b1826e2b1b8dd830621fa1ea033054 inherit pro_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a324fa0a54c592e05cb2ab77379635dd2 inherit pro_methods_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a324fa0a54c592e05cb2ab77379635dd2"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a324fa0a54c592e05cb2ab77379635dd2">get_external_param_id</a> (int index) const</td></tr>
+<tr class="memdesc:a324fa0a54c592e05cb2ab77379635dd2 inherit pro_methods_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Numeric ID used by the engine for the parameter with this index. <br /></td></tr>
+<tr class="separator:a324fa0a54c592e05cb2ab77379635dd2 inherit pro_methods_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -1189,6 +1268,10 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <tr class="memitem:a74f76e0810b5b6348bfaffdc48ae1c49"><td class="memItemLeft" align="right" valign="top"><a id="a74f76e0810b5b6348bfaffdc48ae1c49"></a>
 <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><b>amd_weight_factor</b> = 1.0</td></tr>
 <tr class="separator:a74f76e0810b5b6348bfaffdc48ae1c49"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f0df141d82e93f62088dfdab008df4d"><td class="memItemLeft" align="right" valign="top"><a id="a2f0df141d82e93f62088dfdab008df4d"></a>
+std::set&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a2f0df141d82e93f62088dfdab008df4d">driven_external_params_</a></td></tr>
+<tr class="memdesc:a2f0df141d82e93f62088dfdab008df4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Engine IDs of the parameters that are driven by Colvars. <br /></td></tr>
+<tr class="separator:a2f0df141d82e93f62088dfdab008df4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a923f53f72cfb9f4e98d7031c6f2d4b37"><td class="memItemLeft" align="right" valign="top"><a id="a923f53f72cfb9f4e98d7031c6f2d4b37"></a>
 std::vector&lt; std::unique_ptr&lt; GridforceFullMainGrid &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy__namd.html#a923f53f72cfb9f4e98d7031c6f2d4b37">internal_gridforce_grids_</a></td></tr>
 <tr class="memdesc:a923f53f72cfb9f4e98d7031c6f2d4b37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointers to internally managed maps (set to nullptr for maps loaded by NAMD) <br /></td></tr>
@@ -1196,12 +1279,28 @@ std::vector&lt; std::unique_ptr&lt; GridforceFullMainGrid &gt; &gt;&#160;</td><t
 <tr class="inherit_header pro_attribs_classcolvarproxy"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvarproxy')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvarproxy.html">colvarproxy</a></td></tr>
 <tr class="memitem:aa530b2ea9c8bd1525e33e89e55af9cdd inherit pro_attribs_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="aa530b2ea9c8bd1525e33e89e55af9cdd"></a>
 <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#aa530b2ea9c8bd1525e33e89e55af9cdd">cached_alch_lambda</a></td></tr>
-<tr class="memdesc:aa530b2ea9c8bd1525e33e89e55af9cdd inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Next value of lambda to be sent to back-end. <br /></td></tr>
+<tr class="memdesc:aa530b2ea9c8bd1525e33e89e55af9cdd inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Value of lambda to be sent to back-end by <a class="el" href="classcolvarproxy.html#ae7ed00ed5fd845ff5d4c26d96f1dff63" title="Send value of alchemical lambda parameter (cached_alch_lambda) to back-end.">send_alch_lambda()</a> <br /></td></tr>
 <tr class="separator:aa530b2ea9c8bd1525e33e89e55af9cdd inherit pro_attribs_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aae1c4f2c804905e7447e0d16cf392e31 inherit pro_attribs_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="aae1c4f2c804905e7447e0d16cf392e31"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#aae1c4f2c804905e7447e0d16cf392e31">cached_alch_lambda_changed</a></td></tr>
-<tr class="memdesc:aae1c4f2c804905e7447e0d16cf392e31 inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether lambda has been set and needs to be updated in backend. <br /></td></tr>
-<tr class="separator:aae1c4f2c804905e7447e0d16cf392e31 inherit pro_attribs_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd42cfe24ef6e5d538f5c031da9d8e07 inherit pro_attribs_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="acd42cfe24ef6e5d538f5c031da9d8e07"></a>
+std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#acd42cfe24ef6e5d538f5c031da9d8e07">external_params_names</a></td></tr>
+<tr class="memdesc:acd42cfe24ef6e5d538f5c031da9d8e07 inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Canonical names of the ensemble parameters requested so far. <br /></td></tr>
+<tr class="separator:acd42cfe24ef6e5d538f5c031da9d8e07 inherit pro_attribs_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace43c7b99dc84b07c37c53df64282389 inherit pro_attribs_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="ace43c7b99dc84b07c37c53df64282389"></a>
+std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#ace43c7b99dc84b07c37c53df64282389">external_params_ids</a></td></tr>
+<tr class="memdesc:ace43c7b99dc84b07c37c53df64282389 inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Numeric IDs of the parameters used by the engine. <br /></td></tr>
+<tr class="separator:ace43c7b99dc84b07c37c53df64282389 inherit pro_attribs_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2493a4e311fb680b8e39720783328db7 inherit pro_attribs_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a2493a4e311fb680b8e39720783328db7"></a>
+std::vector&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a2493a4e311fb680b8e39720783328db7">external_params_refcount</a></td></tr>
+<tr class="memdesc:a2493a4e311fb680b8e39720783328db7 inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of objects using each parameter. <br /></td></tr>
+<tr class="separator:a2493a4e311fb680b8e39720783328db7 inherit pro_attribs_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a95cdbfdd4d53ad93d3a5e1cbc024a0f8 inherit pro_attribs_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="a95cdbfdd4d53ad93d3a5e1cbc024a0f8"></a>
+std::vector&lt; <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a95cdbfdd4d53ad93d3a5e1cbc024a0f8">external_params_new_values</a></td></tr>
+<tr class="memdesc:a95cdbfdd4d53ad93d3a5e1cbc024a0f8 inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Values set by Colvars, to be sent to the engine at the end of the step. <br /></td></tr>
+<tr class="separator:a95cdbfdd4d53ad93d3a5e1cbc024a0f8 inherit pro_attribs_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7b31b572b86cf658b614a2046d0925e inherit pro_attribs_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="ae7b31b572b86cf658b614a2046d0925e"></a>
+std::vector&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#ae7b31b572b86cf658b614a2046d0925e">external_params_changed</a></td></tr>
+<tr class="memdesc:ae7b31b572b86cf658b614a2046d0925e inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether each parameter has a new value to be sent to the engine. <br /></td></tr>
+<tr class="separator:ae7b31b572b86cf658b614a2046d0925e inherit pro_attribs_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af19556b1495d5b787f2a1623b727334d inherit pro_attribs_classcolvarproxy"><td class="memItemLeft" align="right" valign="top"><a id="af19556b1495d5b787f2a1623b727334d"></a>
 <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#af19556b1495d5b787f2a1623b727334d">boltzmann_</a></td></tr>
 <tr class="memdesc:af19556b1495d5b787f2a1623b727334d inherit pro_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boltzmann constant in internal Colvars units. <br /></td></tr>
@@ -1473,10 +1572,37 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 <a class="el" href="classcolvarmodule.html">colvarmodule</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#ae612e3c4cb646a1d82f23d840b5efaf1">cvmodule</a></td></tr>
 <tr class="memdesc:ae612e3c4cb646a1d82f23d840b5efaf1 inherit pub_attribs_classcolvarproxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to the associated colvarmodule object. <br /></td></tr>
 <tr class="separator:ae612e3c4cb646a1d82f23d840b5efaf1 inherit pub_attribs_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_types_classcolvarproxy"><td colspan="2" onclick="javascript:toggleInherit('pro_types_classcolvarproxy')"><img src="closed.png" alt="-"/>&#160;Protected Types inherited from <a class="el" href="classcolvarproxy.html">colvarproxy</a></td></tr>
+<tr class="memitem:a1bb474dd938ba8c24e19d302128cd39d inherit pro_types_classcolvarproxy"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarproxy.html#a1bb474dd938ba8c24e19d302128cd39d">external_param_ids</a> { <b>external_param_alch_lambda</b> = 0
+ }</td></tr>
+<tr class="separator:a1bb474dd938ba8c24e19d302128cd39d inherit pro_types_classcolvarproxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Communication between colvars and NAMD (implementation of <a class="el" href="classcolvarproxy.html">colvarproxy</a>) </p>
-</div><h2 class="groupheader">Member Function Documentation</h2>
+</div><h2 class="groupheader">Member Enumeration Documentation</h2>
+<a id="a796a45e65ed329c439c1ae3cf6712917"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a796a45e65ed329c439c1ae3cf6712917">&#9670;&nbsp;</a></span>namd_external_param_ids</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="classcolvarproxy__namd.html#a796a45e65ed329c439c1ae3cf6712917">colvarproxy_namd::namd_external_param_ids</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>IDs of NAMD parameters, in addition to external_param_alch_lambda. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a796a45e65ed329c439c1ae3cf6712917a474bf3cb1cd45f0e354c05ca805afecf"></a>namd_param_alch_lambda_type_first&#160;</td><td class="fielddoc"><p>Lambdas driven independently of the main one (offset by NAMD's lambda type index) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a796a45e65ed329c439c1ae3cf6712917a3790a1f89ab959696f4965f466f02712"></a>namd_param_temperature_scaling&#160;</td><td class="fielddoc"><p>Temperature scaling factor (potential energy divided by alpha) </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
 <a id="a7abc41a21330bd847e21132a3a080c75"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7abc41a21330bd847e21132a3a080c75">&#9670;&nbsp;</a></span>check_atom_id()</h2>
 
@@ -1571,6 +1697,34 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 </dl>
 
 <p>Reimplemented from <a class="el" href="classcolvarproxy.html#ab9c542d5e1d27199992de8ab755b9d37">colvarproxy</a>.</p>
+
+</div>
+</div>
+<a id="ad64a5e10a89c228b469ddeb2a01dff6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad64a5e10a89c228b469ddeb2a01dff6b">&#9670;&nbsp;</a></span>get_available_external_params()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;std::string&gt; colvarproxy_namd::get_available_external_params </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Canonical names of all the parameters supported by this build of the engine (some may not be usable in the current simulation) </p>
+
+<p>Reimplemented from <a class="el" href="classcolvarproxy.html#ae7d4b27ac3c2da08c9513b43c649955f">colvarproxy</a>.</p>
 
 </div>
 </div>
@@ -1822,6 +1976,65 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 
 </div>
 </div>
+<a id="a0daf35e1c3797e9d4eb3617806f6e378"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0daf35e1c3797e9d4eb3617806f6e378">&#9670;&nbsp;</a></span>request_engine_external_param()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int colvarproxy_namd::request_engine_external_param </td>
+          <td>(</td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string *&#160;</td>
+          <td class="paramname"><em>canonical_name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>engine_id</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>query_only</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Validate a parameter's name with the engine, and set its canonical name and an engine-private numeric ID. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">query_only</td><td>If true, only check that the parameter is supported and usable in the current simulation: return a non-zero code without raising an error if it is not, and have no other side effects </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>COLVARS_OK if the parameter is supported, an error code otherwise </dd></dl>
+
+<p>Reimplemented from <a class="el" href="classcolvarproxy.html#a5735556515b2ba144f76645c96c9a5a5">colvarproxy</a>.</p>
+
+</div>
+</div>
 <a id="adb16d95e4c162f7fa935b718b43aef11"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adb16d95e4c162f7fa935b718b43aef11">&#9670;&nbsp;</a></span>request_gm_atom_by_id()</h2>
 
@@ -1863,7 +2076,7 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Dec 10 2026 15:33:29 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Mon Dec 14 2026 21:55:38 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

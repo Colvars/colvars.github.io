@@ -1,12 +1,4 @@
 var searchData=
 [
-  ['type_5f3vector_3587',['type_3vector',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50a1b79a5eabc441faf3193e0cd81862375',1,'colvarvalue']]],
-  ['type_5fall_3588',['type_all',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50ac2ed536d36d31f28d8b43a9a0a6a113b',1,'colvarvalue']]],
-  ['type_5fnotset_3589',['type_notset',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50a1b0c36a0a1297ee2e35c2cfcb0e5583d',1,'colvarvalue']]],
-  ['type_5fquaternion_3590',['type_quaternion',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50a6f1a08bdbedde66ecf9623cefc96e0c5',1,'colvarvalue']]],
-  ['type_5fquaternionderiv_3591',['type_quaternionderiv',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50a3876474682f260bd56097277e90ee97b',1,'colvarvalue']]],
-  ['type_5fscalar_3592',['type_scalar',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50ad81844a872e39af912b6049608facdfd',1,'colvarvalue']]],
-  ['type_5funit3vector_3593',['type_unit3vector',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50a75e0072c95387c5464a6090e86fb8097',1,'colvarvalue']]],
-  ['type_5funit3vectorderiv_3594',['type_unit3vectorderiv',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50a3752a7b36ed98606d2391cd14c1330ac',1,'colvarvalue']]],
-  ['type_5fvector_3595',['type_vector',['../classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50a2df8b57d154ea3769b93d4ae5ed98032',1,'colvarvalue']]]
+  ['single_5freplica_3663',['single_replica',['../classcolvarbias__meta.html#a795c12aae8c0ae64166839531e1b7841afbefd6e10dd2f72844b3d3ce104b6b24',1,'colvarbias_meta::single_replica()'],['../classcolvarbias__opes.html#aa0746502440f618545740b18182851f4afb53c452b026141b0a5ce2335b964ceb',1,'colvarbias_opes::single_replica()']]]
 ];

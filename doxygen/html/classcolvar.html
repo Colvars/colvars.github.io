@@ -125,8 +125,6 @@ Collaboration diagram for colvar:</div>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html">alch_Flambda</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__lambda.html">alch_lambda</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alpha__angles.html">alpha_angles</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colvar component: alpha helix content of a contiguous segment of 5 or more residues, implemented as a sum of Ca-Ca-Ca angles and hydrogen bonds (<a class="el" href="classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50ad81844a872e39af912b6049608facdfd" title="Scalar number, implemented as colvarmodule::real (default)">colvarvalue::type_scalar</a> type, range [0:1])  <a href="classcolvar_1_1alpha__angles.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -196,6 +194,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1euler__psi.html">euler_psi</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1euler__theta.html">euler_theta</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1external__parameter.html">external_parameter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colvar component: a parameter of the simulated ensemble that is controlled by the engine (e.g. alchemical lambda), which a colvar may follow or drive through extended-Lagrangian dynamics. Generic ("externalParameter") or preset to one parameter (e.g. "alchLambda"); its properties depend on the parameter, not on the keyword used.  <a href="classcolvar_1_1external__parameter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1groupcoordnum.html">groupcoordnum</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colvar component: coordination number between centers of two groups (<a class="el" href="classcolvarvalue.html#a0433b10db3c5ecfd895a40dcc3a2cc50ad81844a872e39af912b6049608facdfd" title="Scalar number, implemented as colvarmodule::real (default)">colvarvalue::type_scalar</a> type, range [0:1])  <a href="classcolvar_1_1groupcoordnum.html#details">More...</a><br /></td></tr>
@@ -433,6 +434,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar.html#ae4f68aec782e53dd6d5100268301ac89">update_extended_Lagrangian</a> ()</td></tr>
 <tr class="memdesc:ae4f68aec782e53dd6d5100268301ac89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Integrate equations of motion of extended Lagrangian coordinate if needed. <br /></td></tr>
 <tr class="separator:ae4f68aec782e53dd6d5100268301ac89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afdee109ae365ae4a6eda162e4480a221"><td class="memItemLeft" align="right" valign="top"><a id="afdee109ae365ae4a6eda162e4480a221"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar.html#afdee109ae365ae4a6eda162e4480a221">reflect_extended_coordinate</a> (<a class="el" href="classcolvarvalue.html">colvarvalue</a> &amp;position, bool &amp;reflected, bool &amp;odd_reflections)</td></tr>
+<tr class="memdesc:afdee109ae365ae4a6eda162e4480a221"><td class="mdescLeft">&#160;</td><td class="mdescRight">Map a scalar extended coordinate into its reflecting boundaries. <br /></td></tr>
+<tr class="separator:afdee109ae365ae4a6eda162e4480a221"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a047a61492e022cc8f4993db2f9b46b82"><td class="memItemLeft" align="right" valign="top"><a id="a047a61492e022cc8f4993db2f9b46b82"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar.html#a047a61492e022cc8f4993db2f9b46b82">communicate_forces</a> ()</td></tr>
 <tr class="memdesc:a047a61492e022cc8f4993db2f9b46b82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Communicate forces (previously calculated in colvar::update()) to the external degrees of freedom. <br /></td></tr>
@@ -971,6 +976,10 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar.html#abd1d2096d4f67abd3a492638eef6dbfe">build_atom_list</a> (void)</td></tr>
 <tr class="memdesc:abd1d2096d4f67abd3a492638eef6dbfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the sorted list of atom IDs for atoms involved in all cvcs (called when enabling f_cv_collect_gradients) <br /></td></tr>
 <tr class="separator:abd1d2096d4f67abd3a492638eef6dbfe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0e112ff57c2f74d3ead72e85fe884c4"><td class="memItemLeft" align="right" valign="top"><a id="ab0e112ff57c2f74d3ead72e85fe884c4"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar.html#ab0e112ff57c2f74d3ead72e85fe884c4">add_component_type</a> (char const *description, char const *config_key, std::function&lt; <a class="el" href="classcolvar_1_1cvc.html">colvar::cvc</a> *(<a class="el" href="classcolvarmodule.html">colvarmodule</a> *)&gt; const &amp;create)</td></tr>
+<tr class="memdesc:ab0e112ff57c2f74d3ead72e85fe884c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Declare an available CVC type, created by the given function. <br /></td></tr>
+<tr class="separator:ab0e112ff57c2f74d3ead72e85fe884c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_classcolvardeps"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classcolvardeps')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classcolvardeps.html">colvardeps</a></td></tr>
 <tr class="memitem:ab9abd034505e8223e4a80fc02b205505 inherit pro_methods_classcolvardeps"><td class="memItemLeft" align="right" valign="top"><a id="ab9abd034505e8223e4a80fc02b205505"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvardeps.html#ab9abd034505e8223e4a80fc02b205505">get_keyval_feature</a> (<a class="el" href="classcolvarparse.html">colvarparse</a> *cvp, std::string const &amp;conf, char const *key, int feature_id, bool const &amp;def_value, colvarparse::Parse_Mode const parse_mode=<a class="el" href="colvarparse_8h.html#a02e7fc6c6609e2ed71f005fc43549cbe">colvarparse::parse_normal</a>)</td></tr>
@@ -1872,7 +1881,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Dec 10 2026 15:33:28 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Mon Dec 14 2026 21:55:37 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

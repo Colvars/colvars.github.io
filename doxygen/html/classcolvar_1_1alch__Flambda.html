@@ -74,6 +74,7 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-attribs">Protected Attributes</a> &#124;
 <a href="classcolvar_1_1alch__Flambda-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">colvar::alch_Flambda Class Reference</div>  </div>
@@ -118,17 +119,19 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a10b39d68d26e75c415cd8d9a2c5c4204"><td class="memItemLeft" align="right" valign="top"><a id="a10b39d68d26e75c415cd8d9a2c5c4204"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>alch_Flambda</b> (<a class="el" href="classcolvarmodule.html">colvarmodule</a> *cvmodule_in)</td></tr>
 <tr class="separator:a10b39d68d26e75c415cd8d9a2c5c4204"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a95890332e4e03c5dfe0e4d78dc0661f3"><td class="memItemLeft" align="right" valign="top"><a id="a95890332e4e03c5dfe0e4d78dc0661f3"></a>
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#a95890332e4e03c5dfe0e4d78dc0661f3">calc_value</a> ()</td></tr>
-<tr class="memdesc:a95890332e4e03c5dfe0e4d78dc0661f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the variable. <br /></td></tr>
-<tr class="separator:a95890332e4e03c5dfe0e4d78dc0661f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1944cec36efd0697aac0ec9ce3d78463"><td class="memItemLeft" align="right" valign="top"><a id="a1944cec36efd0697aac0ec9ce3d78463"></a>
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#a1944cec36efd0697aac0ec9ce3d78463">calc_gradients</a> ()</td></tr>
-<tr class="memdesc:a1944cec36efd0697aac0ec9ce3d78463"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the atomic gradients, to be reused later in order to apply forces. <br /></td></tr>
-<tr class="separator:a1944cec36efd0697aac0ec9ce3d78463"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a58d150bc9234222a5d723b76543d28f7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#a58d150bc9234222a5d723b76543d28f7">apply_force</a> (<a class="el" href="classcolvarvalue.html">colvarvalue</a> const &amp;force)</td></tr>
-<tr class="memdesc:a58d150bc9234222a5d723b76543d28f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply the collective variable force, by communicating the atomic forces to the simulation program (<b>Note:</b> the <a class="el" href="classcolvar_1_1cvc.html#a65f2cc4aad4a485579a3d8bb096ac78a">ft</a> member is not altered by this function)  <a href="classcolvar_1_1alch__Flambda.html#a58d150bc9234222a5d723b76543d28f7">More...</a><br /></td></tr>
-<tr class="separator:a58d150bc9234222a5d723b76543d28f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0fc05b48667da7225d467528102be9c8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#a0fc05b48667da7225d467528102be9c8">init</a> (std::string const &amp;conf) override</td></tr>
+<tr class="separator:a0fc05b48667da7225d467528102be9c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5ec0bd07de5ed86bdbdb26f53152d79"><td class="memItemLeft" align="right" valign="top"><a id="ae5ec0bd07de5ed86bdbdb26f53152d79"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#ae5ec0bd07de5ed86bdbdb26f53152d79">calc_value</a> () override</td></tr>
+<tr class="memdesc:ae5ec0bd07de5ed86bdbdb26f53152d79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the variable. <br /></td></tr>
+<tr class="separator:ae5ec0bd07de5ed86bdbdb26f53152d79"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93f3c27480a2465866648a13722a8a56"><td class="memItemLeft" align="right" valign="top"><a id="a93f3c27480a2465866648a13722a8a56"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#a93f3c27480a2465866648a13722a8a56">calc_gradients</a> () override</td></tr>
+<tr class="memdesc:a93f3c27480a2465866648a13722a8a56"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the atomic gradients, to be reused later in order to apply forces. <br /></td></tr>
+<tr class="separator:a93f3c27480a2465866648a13722a8a56"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc3c4ee3f203278cea7cd69ee89b6bf7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#abc3c4ee3f203278cea7cd69ee89b6bf7">apply_force</a> (<a class="el" href="classcolvarvalue.html">colvarvalue</a> const &amp;force) override</td></tr>
+<tr class="memdesc:abc3c4ee3f203278cea7cd69ee89b6bf7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply the collective variable force, by communicating the atomic forces to the simulation program (<b>Note:</b> the <a class="el" href="classcolvar_1_1cvc.html#a65f2cc4aad4a485579a3d8bb096ac78a">ft</a> member is not altered by this function)  <a href="classcolvar_1_1alch__Flambda.html#abc3c4ee3f203278cea7cd69ee89b6bf7">More...</a><br /></td></tr>
+<tr class="separator:abc3c4ee3f203278cea7cd69ee89b6bf7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classcolvar_1_1cvc"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classcolvar_1_1cvc')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classcolvar_1_1cvc.html">colvar::cvc</a></td></tr>
 <tr class="memitem:a1e660a59b5e2fc0b241788647e159ffc inherit pub_methods_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a1e660a59b5e2fc0b241788647e159ffc"></a>
 std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a1e660a59b5e2fc0b241788647e159ffc">function_type</a> () const</td></tr>
@@ -142,8 +145,6 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a2c7968e6dce6fb671a52c557a748ada4">~cvc</a> ()</td></tr>
 <tr class="memdesc:a2c7968e6dce6fb671a52c557a748ada4 inherit pub_methods_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor. <br /></td></tr>
 <tr class="separator:a2c7968e6dce6fb671a52c557a748ada4 inherit pub_methods_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a20958d9050359e9200bf0e57e5ad33f3 inherit pub_methods_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a20958d9050359e9200bf0e57e5ad33f3">init</a> (std::string const &amp;conf)</td></tr>
-<tr class="separator:a20958d9050359e9200bf0e57e5ad33f3 inherit pub_methods_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8e2fde77d8650848e4ed0435d22c937a inherit pub_methods_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a8e2fde77d8650848e4ed0435d22c937a"></a>
 virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a8e2fde77d8650848e4ed0435d22c937a">init_gpu</a> ()</td></tr>
 <tr class="memdesc:a8e2fde77d8650848e4ed0435d22c937a inherit pub_methods_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize GPU data. <br /></td></tr>
@@ -273,8 +274,9 @@ virtual <a class="el" href="classcolvarvalue.html">colvarvalue</a> const  *&#160
 virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a954d9d87058f4d58eda18c4fd26df90a">set_param</a> (std::string const &amp;param_name, void const *new_value) override</td></tr>
 <tr class="memdesc:a954d9d87058f4d58eda18c4fd26df90a inherit pub_methods_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the named parameter to the given value. <br /></td></tr>
 <tr class="separator:a954d9d87058f4d58eda18c4fd26df90a inherit pub_methods_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a966198a02c5c310429b92b4cb21c36c6 inherit pub_methods_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a966198a02c5c310429b92b4cb21c36c6">set_value</a> (<a class="el" href="classcolvarvalue.html">colvarvalue</a> const &amp;new_value, bool now=false)</td></tr>
-<tr class="separator:a966198a02c5c310429b92b4cb21c36c6 inherit pub_methods_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6258874ad95c987b4d9147b4ba742193 inherit pub_methods_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a6258874ad95c987b4d9147b4ba742193">set_value</a> (<a class="el" href="classcolvarvalue.html">colvarvalue</a> const &amp;new_value, bool now=false)</td></tr>
+<tr class="memdesc:a6258874ad95c987b4d9147b4ba742193 inherit pub_methods_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forcibly set value of CVC - useful for driving an external parameter, eg. lambda dynamics.  <a href="classcolvar_1_1cvc.html#a6258874ad95c987b4d9147b4ba742193">More...</a><br /></td></tr>
+<tr class="separator:a6258874ad95c987b4d9147b4ba742193 inherit pub_methods_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classcolvardeps"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classcolvardeps')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classcolvardeps.html">colvardeps</a></td></tr>
 <tr class="memitem:a6b9b6fa9356bd3a99ceaaecfe2bb2779 inherit pub_methods_classcolvardeps"><td class="memItemLeft" align="right" valign="top"><a id="a6b9b6fa9356bd3a99ceaaecfe2bb2779"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>colvardeps</b> (object_t type_in, <a class="el" href="classcolvarmodule.html">colvarmodule</a> *cvmodule_in)</td></tr>
@@ -511,6 +513,109 @@ virtual void const  *&#160;</td><td class="memItemRight" valign="bottom"><a clas
 virtual <a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparams.html#a0fbf419d3cfb624a806ec696d0b77cc2">get_param</a> (std::string const &amp;param_name)</td></tr>
 <tr class="memdesc:a0fbf419d3cfb624a806ec696d0b77cc2 inherit pub_methods_classcolvarparams"><td class="mdescLeft">&#160;</td><td class="mdescRight">Value of the parameter param_name (must be a scalar) <br /></td></tr>
 <tr class="separator:a0fbf419d3cfb624a806ec696d0b77cc2 inherit pub_methods_classcolvarparams"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-attribs"></a>
+Protected Attributes</h2></td></tr>
+<tr class="memitem:a19dd6ecf62199263c2c61b20788ad73f"><td class="memItemLeft" align="right" valign="top"><a id="a19dd6ecf62199263c2c61b20788ad73f"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#a19dd6ecf62199263c2c61b20788ad73f">param_name</a> = &quot;alchLambda&quot;</td></tr>
+<tr class="memdesc:a19dd6ecf62199263c2c61b20788ad73f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of the lambda parameter in the engine. <br /></td></tr>
+<tr class="separator:a19dd6ecf62199263c2c61b20788ad73f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa3b9c2386bed466ecd3071706dd1b762"><td class="memItemLeft" align="right" valign="top"><a id="aa3b9c2386bed466ecd3071706dd1b762"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1alch__Flambda.html#aa3b9c2386bed466ecd3071706dd1b762">param_index</a> = -1</td></tr>
+<tr class="memdesc:aa3b9c2386bed466ecd3071706dd1b762"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index of the parameter in the proxy. <br /></td></tr>
+<tr class="separator:aa3b9c2386bed466ecd3071706dd1b762"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_classcolvar_1_1cvc"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvar_1_1cvc')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvar_1_1cvc.html">colvar::cvc</a></td></tr>
+<tr class="memitem:a13d9531bec5aaf8f607ec986638ac8af inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a13d9531bec5aaf8f607ec986638ac8af"></a>
+std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a13d9531bec5aaf8f607ec986638ac8af">function_types</a></td></tr>
+<tr class="memdesc:a13d9531bec5aaf8f607ec986638ac8af inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Record the type of this class as well as those it is derived from. <br /></td></tr>
+<tr class="separator:a13d9531bec5aaf8f607ec986638ac8af inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa9894ef456afa05985e26332abffeae inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="aaa9894ef456afa05985e26332abffeae"></a>
+<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#aaa9894ef456afa05985e26332abffeae">x</a></td></tr>
+<tr class="memdesc:aaa9894ef456afa05985e26332abffeae inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cached value. <br /></td></tr>
+<tr class="separator:aaa9894ef456afa05985e26332abffeae inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad476534e3759e99285bbb72d9d4b754d inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="ad476534e3759e99285bbb72d9d4b754d"></a>
+<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#ad476534e3759e99285bbb72d9d4b754d">x_old</a></td></tr>
+<tr class="memdesc:ad476534e3759e99285bbb72d9d4b754d inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Value at the previous step. <br /></td></tr>
+<tr class="separator:ad476534e3759e99285bbb72d9d4b754d inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65f2cc4aad4a485579a3d8bb096ac78a inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a65f2cc4aad4a485579a3d8bb096ac78a"></a>
+<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a65f2cc4aad4a485579a3d8bb096ac78a">ft</a></td></tr>
+<tr class="memdesc:a65f2cc4aad4a485579a3d8bb096ac78a inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculated total force (<b>Note:</b> this is calculated from the total atomic forces read from the program, subtracting fromt the "internal" forces of the system the "external" forces from the colvar biases) <br /></td></tr>
+<tr class="separator:a65f2cc4aad4a485579a3d8bb096ac78a inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12e8a53f1077996e42a4791e3d3074ca inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a12e8a53f1077996e42a4791e3d3074ca"></a>
+<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a12e8a53f1077996e42a4791e3d3074ca">jd</a></td></tr>
+<tr class="memdesc:a12e8a53f1077996e42a4791e3d3074ca inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculated Jacobian derivative (divergence of the inverse gradients): serves to calculate the phase space correction. <br /></td></tr>
+<tr class="separator:a12e8a53f1077996e42a4791e3d3074ca inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adced62c873cefaeb77f86f667c621a80 inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="adced62c873cefaeb77f86f667c621a80"></a>
+<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#adced62c873cefaeb77f86f667c621a80">lower_boundary</a></td></tr>
+<tr class="memdesc:adced62c873cefaeb77f86f667c621a80 inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Location of the lower boundary (not defined by user choice) <br /></td></tr>
+<tr class="separator:adced62c873cefaeb77f86f667c621a80 inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad72130db543e55427cce40b51a90568f inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="ad72130db543e55427cce40b51a90568f"></a>
+<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#ad72130db543e55427cce40b51a90568f">upper_boundary</a></td></tr>
+<tr class="memdesc:ad72130db543e55427cce40b51a90568f inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Location of the upper boundary (not defined by user choice) <br /></td></tr>
+<tr class="separator:ad72130db543e55427cce40b51a90568f inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a292e89d0c7b948bdeb4c969664b834 inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a3a292e89d0c7b948bdeb4c969664b834"></a>
+<a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a3a292e89d0c7b948bdeb4c969664b834">width</a> = 0.0</td></tr>
+<tr class="memdesc:a3a292e89d0c7b948bdeb4c969664b834 inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">CVC-specific default colvar width (default: not provided) <br /></td></tr>
+<tr class="separator:a3a292e89d0c7b948bdeb4c969664b834 inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62873d2bf1be820ace0379dd48bb8683 inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a62873d2bf1be820ace0379dd48bb8683"></a>
+<a class="el" href="classcolvarmodule_1_1system__boundary__conditions.html">cvm::system_boundary_conditions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a62873d2bf1be820ace0379dd48bb8683">boundary_conditions</a></td></tr>
+<tr class="memdesc:a62873d2bf1be820ace0379dd48bb8683 inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boundary conditions for the system, copied from the engine when needed. <br /></td></tr>
+<tr class="separator:a62873d2bf1be820ace0379dd48bb8683 inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e1e55134544da4d7ae8468b8c94c0e2 inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a1e1e55134544da4d7ae8468b8c94c0e2"></a>
+std::array&lt; cudaEvent_t, static_cast&lt; int &gt;event_type::num_event_types)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>events</b> = {}</td></tr>
+<tr class="separator:a1e1e55134544da4d7ae8468b8c94c0e2 inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_classcolvardeps"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvardeps')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvardeps.html">colvardeps</a></td></tr>
+<tr class="memitem:af9fca6cfc343e41910514d00fcbc772a inherit pro_attribs_classcolvardeps"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvardeps.html#af9fca6cfc343e41910514d00fcbc772a">time_step_factor</a> = 1</td></tr>
+<tr class="separator:af9fca6cfc343e41910514d00fcbc772a inherit pro_attribs_classcolvardeps"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc849741d178135bfbb193077a83b722 inherit pro_attribs_classcolvardeps"><td class="memItemLeft" align="right" valign="top"><a id="adc849741d178135bfbb193077a83b722"></a>
+std::vector&lt; <a class="el" href="structcolvardeps_1_1feature__state.html">feature_state</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvardeps.html#adc849741d178135bfbb193077a83b722">feature_states</a></td></tr>
+<tr class="memdesc:adc849741d178135bfbb193077a83b722 inherit pro_attribs_classcolvardeps"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of the states of all features. <br /></td></tr>
+<tr class="separator:adc849741d178135bfbb193077a83b722 inherit pro_attribs_classcolvardeps"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfb1111c9a5eda6829fffd4e67ed7ffc inherit pro_attribs_classcolvardeps"><td class="memItemLeft" align="right" valign="top"><a id="acfb1111c9a5eda6829fffd4e67ed7ffc"></a>
+cudaStream_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvardeps.html#acfb1111c9a5eda6829fffd4e67ed7ffc">m_stream</a> = 0</td></tr>
+<tr class="memdesc:acfb1111c9a5eda6829fffd4e67ed7ffc inherit pro_attribs_classcolvardeps"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU stream for the computations of this colvardeps. <br /></td></tr>
+<tr class="separator:acfb1111c9a5eda6829fffd4e67ed7ffc inherit pro_attribs_classcolvardeps"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_classcolvarparse"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvarparse')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvarparse.html">colvarparse</a></td></tr>
+<tr class="memitem:a3ac164fe1f145b794a514c9145ca4ced inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a3ac164fe1f145b794a514c9145ca4ced"></a>
+std::string const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a3ac164fe1f145b794a514c9145ca4ced">keyword_delimiters_left</a></td></tr>
+<tr class="memdesc:a3ac164fe1f145b794a514c9145ca4ced inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">Characters allowed immediately to the left of a kewyord. <br /></td></tr>
+<tr class="separator:a3ac164fe1f145b794a514c9145ca4ced inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35016f96946098712c9c8bbccfa1f387 inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a35016f96946098712c9c8bbccfa1f387"></a>
+std::string const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a35016f96946098712c9c8bbccfa1f387">keyword_delimiters_right</a></td></tr>
+<tr class="memdesc:a35016f96946098712c9c8bbccfa1f387 inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">Characters allowed immediately to the right of a kewyord. <br /></td></tr>
+<tr class="separator:a35016f96946098712c9c8bbccfa1f387 inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e3abe5ee9dc4dc42bd5d4e13d385844 inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a9e3abe5ee9dc4dc42bd5d4e13d385844"></a>
+std::list&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a9e3abe5ee9dc4dc42bd5d4e13d385844">allowed_keywords</a></td></tr>
+<tr class="memdesc:a9e3abe5ee9dc4dc42bd5d4e13d385844 inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of legal keywords for this object: this is updated by each call to colvarparse::get_keyval() or <a class="el" href="classcolvarparse.html#a1360f692811beef726ef42cd0f9d8a7c" title="Low-level function for parsing configuration strings; automatically adds the requested keyword to the...">colvarparse::key_lookup()</a> <br /></td></tr>
+<tr class="separator:a9e3abe5ee9dc4dc42bd5d4e13d385844 inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb5b1fd3b0a87b1e85435144ffa3d63a inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="aeb5b1fd3b0a87b1e85435144ffa3d63a"></a>
+std::map&lt; std::string, <a class="el" href="classcolvarparse.html#a43cd0db6d3985cf207042e74e7e95c52">key_set_mode</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#aeb5b1fd3b0a87b1e85435144ffa3d63a">key_set_modes</a></td></tr>
+<tr class="memdesc:aeb5b1fd3b0a87b1e85435144ffa3d63a inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">Track which keywords have been already set, and how. <br /></td></tr>
+<tr class="separator:aeb5b1fd3b0a87b1e85435144ffa3d63a inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39c128c5f96f1d6d74038024c1e25ce9 inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a39c128c5f96f1d6d74038024c1e25ce9"></a>
+std::list&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a39c128c5f96f1d6d74038024c1e25ce9">data_begin_pos</a></td></tr>
+<tr class="memdesc:a39c128c5f96f1d6d74038024c1e25ce9 inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of delimiters for the values of each keyword in the configuration string; all keywords will be stripped of their values before the keyword check is performed. <br /></td></tr>
+<tr class="separator:a39c128c5f96f1d6d74038024c1e25ce9 inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a953417bf426b3f6743ad08a5d6f5549c inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a953417bf426b3f6743ad08a5d6f5549c"></a>
+std::list&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a953417bf426b3f6743ad08a5d6f5549c">data_end_pos</a></td></tr>
+<tr class="memdesc:a953417bf426b3f6743ad08a5d6f5549c inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of delimiters for the values of each keyword in the configuration string; all keywords will be stripped of their values before the keyword check is performed. <br /></td></tr>
+<tr class="separator:a953417bf426b3f6743ad08a5d6f5549c inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3efdb5575176425895f3114a21e4c0ec inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a3efdb5575176425895f3114a21e4c0ec"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a3efdb5575176425895f3114a21e4c0ec">config_string</a></td></tr>
+<tr class="memdesc:a3efdb5575176425895f3114a21e4c0ec inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configuration string of the object (includes comments) <br /></td></tr>
+<tr class="separator:a3efdb5575176425895f3114a21e4c0ec inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_classcolvarparams"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvarparams')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvarparams.html">colvarparams</a></td></tr>
+<tr class="memitem:a3316ea5aa13a9c40d7cbcbae5255a4e9 inherit pro_attribs_classcolvarparams"><td class="memItemLeft" align="right" valign="top"><a id="a3316ea5aa13a9c40d7cbcbae5255a4e9"></a>
+<a class="el" href="classcolvarmodule.html">colvarmodule</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>cvmodule</b> = nullptr</td></tr>
+<tr class="separator:a3316ea5aa13a9c40d7cbcbae5255a4e9 inherit pro_attribs_classcolvarparams"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a226a5f768da504f9922d58cabe47e9b4 inherit pro_attribs_classcolvarparams"><td class="memItemLeft" align="right" valign="top"><a id="a226a5f768da504f9922d58cabe47e9b4"></a>
+std::map&lt; std::string, void const * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparams.html#a226a5f768da504f9922d58cabe47e9b4">param_map</a></td></tr>
+<tr class="memdesc:a226a5f768da504f9922d58cabe47e9b4 inherit pro_attribs_classcolvarparams"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointers to relevant parameters that may be accessed by other objects. <br /></td></tr>
+<tr class="separator:a226a5f768da504f9922d58cabe47e9b4 inherit pro_attribs_classcolvarparams"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66393bba85cc0c0bab029ac5bc48b5af inherit pro_attribs_classcolvarparams"><td class="memItemLeft" align="right" valign="top"><a id="a66393bba85cc0c0bab029ac5bc48b5af"></a>
+std::map&lt; std::string, <a class="el" href="classcolvarvalue.html">colvarvalue</a> const * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparams.html#a66393bba85cc0c0bab029ac5bc48b5af">param_grad_map</a></td></tr>
+<tr class="memdesc:a66393bba85cc0c0bab029ac5bc48b5af inherit pro_attribs_classcolvarparams"><td class="mdescLeft">&#160;</td><td class="mdescRight">Derivatives of the object with respect to internal parameters. <br /></td></tr>
+<tr class="separator:a66393bba85cc0c0bab029ac5bc48b5af inherit pro_attribs_classcolvarparams"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -851,98 +956,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparams.html#aa100fed51577e32a6b418fccd926e418">register_param_grad</a> (std::string const &amp;param_name, <a class="el" href="classcolvarvalue.html">colvarvalue</a> *param_grad_ptr)</td></tr>
 <tr class="memdesc:aa100fed51577e32a6b418fccd926e418 inherit pro_methods_classcolvarparams"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register the gradient of the given parameter. <br /></td></tr>
 <tr class="separator:aa100fed51577e32a6b418fccd926e418 inherit pro_methods_classcolvarparams"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pro_attribs_classcolvar_1_1cvc"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvar_1_1cvc')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvar_1_1cvc.html">colvar::cvc</a></td></tr>
-<tr class="memitem:a13d9531bec5aaf8f607ec986638ac8af inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a13d9531bec5aaf8f607ec986638ac8af"></a>
-std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a13d9531bec5aaf8f607ec986638ac8af">function_types</a></td></tr>
-<tr class="memdesc:a13d9531bec5aaf8f607ec986638ac8af inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Record the type of this class as well as those it is derived from. <br /></td></tr>
-<tr class="separator:a13d9531bec5aaf8f607ec986638ac8af inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaa9894ef456afa05985e26332abffeae inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="aaa9894ef456afa05985e26332abffeae"></a>
-<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#aaa9894ef456afa05985e26332abffeae">x</a></td></tr>
-<tr class="memdesc:aaa9894ef456afa05985e26332abffeae inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cached value. <br /></td></tr>
-<tr class="separator:aaa9894ef456afa05985e26332abffeae inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad476534e3759e99285bbb72d9d4b754d inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="ad476534e3759e99285bbb72d9d4b754d"></a>
-<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#ad476534e3759e99285bbb72d9d4b754d">x_old</a></td></tr>
-<tr class="memdesc:ad476534e3759e99285bbb72d9d4b754d inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Value at the previous step. <br /></td></tr>
-<tr class="separator:ad476534e3759e99285bbb72d9d4b754d inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a65f2cc4aad4a485579a3d8bb096ac78a inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a65f2cc4aad4a485579a3d8bb096ac78a"></a>
-<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a65f2cc4aad4a485579a3d8bb096ac78a">ft</a></td></tr>
-<tr class="memdesc:a65f2cc4aad4a485579a3d8bb096ac78a inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculated total force (<b>Note:</b> this is calculated from the total atomic forces read from the program, subtracting fromt the "internal" forces of the system the "external" forces from the colvar biases) <br /></td></tr>
-<tr class="separator:a65f2cc4aad4a485579a3d8bb096ac78a inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a12e8a53f1077996e42a4791e3d3074ca inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a12e8a53f1077996e42a4791e3d3074ca"></a>
-<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a12e8a53f1077996e42a4791e3d3074ca">jd</a></td></tr>
-<tr class="memdesc:a12e8a53f1077996e42a4791e3d3074ca inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculated Jacobian derivative (divergence of the inverse gradients): serves to calculate the phase space correction. <br /></td></tr>
-<tr class="separator:a12e8a53f1077996e42a4791e3d3074ca inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adced62c873cefaeb77f86f667c621a80 inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="adced62c873cefaeb77f86f667c621a80"></a>
-<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#adced62c873cefaeb77f86f667c621a80">lower_boundary</a></td></tr>
-<tr class="memdesc:adced62c873cefaeb77f86f667c621a80 inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Location of the lower boundary (not defined by user choice) <br /></td></tr>
-<tr class="separator:adced62c873cefaeb77f86f667c621a80 inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad72130db543e55427cce40b51a90568f inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="ad72130db543e55427cce40b51a90568f"></a>
-<a class="el" href="classcolvarvalue.html">colvarvalue</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#ad72130db543e55427cce40b51a90568f">upper_boundary</a></td></tr>
-<tr class="memdesc:ad72130db543e55427cce40b51a90568f inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Location of the upper boundary (not defined by user choice) <br /></td></tr>
-<tr class="separator:ad72130db543e55427cce40b51a90568f inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3a292e89d0c7b948bdeb4c969664b834 inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a3a292e89d0c7b948bdeb4c969664b834"></a>
-<a class="el" href="classcolvarmodule.html#a1ef542d23cf36504a8154c281eba2d5b">cvm::real</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a3a292e89d0c7b948bdeb4c969664b834">width</a> = 0.0</td></tr>
-<tr class="memdesc:a3a292e89d0c7b948bdeb4c969664b834 inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">CVC-specific default colvar width (default: not provided) <br /></td></tr>
-<tr class="separator:a3a292e89d0c7b948bdeb4c969664b834 inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a62873d2bf1be820ace0379dd48bb8683 inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a62873d2bf1be820ace0379dd48bb8683"></a>
-<a class="el" href="classcolvarmodule_1_1system__boundary__conditions.html">cvm::system_boundary_conditions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a62873d2bf1be820ace0379dd48bb8683">boundary_conditions</a></td></tr>
-<tr class="memdesc:a62873d2bf1be820ace0379dd48bb8683 inherit pro_attribs_classcolvar_1_1cvc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boundary conditions for the system, copied from the engine when needed. <br /></td></tr>
-<tr class="separator:a62873d2bf1be820ace0379dd48bb8683 inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1e1e55134544da4d7ae8468b8c94c0e2 inherit pro_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a1e1e55134544da4d7ae8468b8c94c0e2"></a>
-std::array&lt; cudaEvent_t, static_cast&lt; int &gt;event_type::num_event_types)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>events</b> = {}</td></tr>
-<tr class="separator:a1e1e55134544da4d7ae8468b8c94c0e2 inherit pro_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pro_attribs_classcolvardeps"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvardeps')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvardeps.html">colvardeps</a></td></tr>
-<tr class="memitem:af9fca6cfc343e41910514d00fcbc772a inherit pro_attribs_classcolvardeps"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvardeps.html#af9fca6cfc343e41910514d00fcbc772a">time_step_factor</a> = 1</td></tr>
-<tr class="separator:af9fca6cfc343e41910514d00fcbc772a inherit pro_attribs_classcolvardeps"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adc849741d178135bfbb193077a83b722 inherit pro_attribs_classcolvardeps"><td class="memItemLeft" align="right" valign="top"><a id="adc849741d178135bfbb193077a83b722"></a>
-std::vector&lt; <a class="el" href="structcolvardeps_1_1feature__state.html">feature_state</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvardeps.html#adc849741d178135bfbb193077a83b722">feature_states</a></td></tr>
-<tr class="memdesc:adc849741d178135bfbb193077a83b722 inherit pro_attribs_classcolvardeps"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of the states of all features. <br /></td></tr>
-<tr class="separator:adc849741d178135bfbb193077a83b722 inherit pro_attribs_classcolvardeps"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acfb1111c9a5eda6829fffd4e67ed7ffc inherit pro_attribs_classcolvardeps"><td class="memItemLeft" align="right" valign="top"><a id="acfb1111c9a5eda6829fffd4e67ed7ffc"></a>
-cudaStream_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvardeps.html#acfb1111c9a5eda6829fffd4e67ed7ffc">m_stream</a> = 0</td></tr>
-<tr class="memdesc:acfb1111c9a5eda6829fffd4e67ed7ffc inherit pro_attribs_classcolvardeps"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU stream for the computations of this colvardeps. <br /></td></tr>
-<tr class="separator:acfb1111c9a5eda6829fffd4e67ed7ffc inherit pro_attribs_classcolvardeps"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pro_attribs_classcolvarparse"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvarparse')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvarparse.html">colvarparse</a></td></tr>
-<tr class="memitem:a3ac164fe1f145b794a514c9145ca4ced inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a3ac164fe1f145b794a514c9145ca4ced"></a>
-std::string const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a3ac164fe1f145b794a514c9145ca4ced">keyword_delimiters_left</a></td></tr>
-<tr class="memdesc:a3ac164fe1f145b794a514c9145ca4ced inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">Characters allowed immediately to the left of a kewyord. <br /></td></tr>
-<tr class="separator:a3ac164fe1f145b794a514c9145ca4ced inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a35016f96946098712c9c8bbccfa1f387 inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a35016f96946098712c9c8bbccfa1f387"></a>
-std::string const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a35016f96946098712c9c8bbccfa1f387">keyword_delimiters_right</a></td></tr>
-<tr class="memdesc:a35016f96946098712c9c8bbccfa1f387 inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">Characters allowed immediately to the right of a kewyord. <br /></td></tr>
-<tr class="separator:a35016f96946098712c9c8bbccfa1f387 inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9e3abe5ee9dc4dc42bd5d4e13d385844 inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a9e3abe5ee9dc4dc42bd5d4e13d385844"></a>
-std::list&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a9e3abe5ee9dc4dc42bd5d4e13d385844">allowed_keywords</a></td></tr>
-<tr class="memdesc:a9e3abe5ee9dc4dc42bd5d4e13d385844 inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of legal keywords for this object: this is updated by each call to colvarparse::get_keyval() or <a class="el" href="classcolvarparse.html#a1360f692811beef726ef42cd0f9d8a7c" title="Low-level function for parsing configuration strings; automatically adds the requested keyword to the...">colvarparse::key_lookup()</a> <br /></td></tr>
-<tr class="separator:a9e3abe5ee9dc4dc42bd5d4e13d385844 inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aeb5b1fd3b0a87b1e85435144ffa3d63a inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="aeb5b1fd3b0a87b1e85435144ffa3d63a"></a>
-std::map&lt; std::string, <a class="el" href="classcolvarparse.html#a43cd0db6d3985cf207042e74e7e95c52">key_set_mode</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#aeb5b1fd3b0a87b1e85435144ffa3d63a">key_set_modes</a></td></tr>
-<tr class="memdesc:aeb5b1fd3b0a87b1e85435144ffa3d63a inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">Track which keywords have been already set, and how. <br /></td></tr>
-<tr class="separator:aeb5b1fd3b0a87b1e85435144ffa3d63a inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a39c128c5f96f1d6d74038024c1e25ce9 inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a39c128c5f96f1d6d74038024c1e25ce9"></a>
-std::list&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a39c128c5f96f1d6d74038024c1e25ce9">data_begin_pos</a></td></tr>
-<tr class="memdesc:a39c128c5f96f1d6d74038024c1e25ce9 inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of delimiters for the values of each keyword in the configuration string; all keywords will be stripped of their values before the keyword check is performed. <br /></td></tr>
-<tr class="separator:a39c128c5f96f1d6d74038024c1e25ce9 inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a953417bf426b3f6743ad08a5d6f5549c inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a953417bf426b3f6743ad08a5d6f5549c"></a>
-std::list&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a953417bf426b3f6743ad08a5d6f5549c">data_end_pos</a></td></tr>
-<tr class="memdesc:a953417bf426b3f6743ad08a5d6f5549c inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of delimiters for the values of each keyword in the configuration string; all keywords will be stripped of their values before the keyword check is performed. <br /></td></tr>
-<tr class="separator:a953417bf426b3f6743ad08a5d6f5549c inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3efdb5575176425895f3114a21e4c0ec inherit pro_attribs_classcolvarparse"><td class="memItemLeft" align="right" valign="top"><a id="a3efdb5575176425895f3114a21e4c0ec"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparse.html#a3efdb5575176425895f3114a21e4c0ec">config_string</a></td></tr>
-<tr class="memdesc:a3efdb5575176425895f3114a21e4c0ec inherit pro_attribs_classcolvarparse"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configuration string of the object (includes comments) <br /></td></tr>
-<tr class="separator:a3efdb5575176425895f3114a21e4c0ec inherit pro_attribs_classcolvarparse"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pro_attribs_classcolvarparams"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classcolvarparams')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classcolvarparams.html">colvarparams</a></td></tr>
-<tr class="memitem:a3316ea5aa13a9c40d7cbcbae5255a4e9 inherit pro_attribs_classcolvarparams"><td class="memItemLeft" align="right" valign="top"><a id="a3316ea5aa13a9c40d7cbcbae5255a4e9"></a>
-<a class="el" href="classcolvarmodule.html">colvarmodule</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>cvmodule</b> = nullptr</td></tr>
-<tr class="separator:a3316ea5aa13a9c40d7cbcbae5255a4e9 inherit pro_attribs_classcolvarparams"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a226a5f768da504f9922d58cabe47e9b4 inherit pro_attribs_classcolvarparams"><td class="memItemLeft" align="right" valign="top"><a id="a226a5f768da504f9922d58cabe47e9b4"></a>
-std::map&lt; std::string, void const * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparams.html#a226a5f768da504f9922d58cabe47e9b4">param_map</a></td></tr>
-<tr class="memdesc:a226a5f768da504f9922d58cabe47e9b4 inherit pro_attribs_classcolvarparams"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointers to relevant parameters that may be accessed by other objects. <br /></td></tr>
-<tr class="separator:a226a5f768da504f9922d58cabe47e9b4 inherit pro_attribs_classcolvarparams"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a66393bba85cc0c0bab029ac5bc48b5af inherit pro_attribs_classcolvarparams"><td class="memItemLeft" align="right" valign="top"><a id="a66393bba85cc0c0bab029ac5bc48b5af"></a>
-std::map&lt; std::string, <a class="el" href="classcolvarvalue.html">colvarvalue</a> const * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarparams.html#a66393bba85cc0c0bab029ac5bc48b5af">param_grad_map</a></td></tr>
-<tr class="memdesc:a66393bba85cc0c0bab029ac5bc48b5af inherit pro_attribs_classcolvarparams"><td class="mdescLeft">&#160;</td><td class="mdescRight">Derivatives of the object with respect to internal parameters. <br /></td></tr>
-<tr class="separator:a66393bba85cc0c0bab029ac5bc48b5af inherit pro_attribs_classcolvarparams"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_static_attribs_classcolvar_1_1cvc"><td colspan="2" onclick="javascript:toggleInherit('pro_static_attribs_classcolvar_1_1cvc')"><img src="closed.png" alt="-"/>&#160;Static Protected Attributes inherited from <a class="el" href="classcolvar_1_1cvc.html">colvar::cvc</a></td></tr>
 <tr class="memitem:a5f79e6cc6e882920ec4e7ddd64261ba6 inherit pro_static_attribs_classcolvar_1_1cvc"><td class="memItemLeft" align="right" valign="top"><a id="a5f79e6cc6e882920ec4e7ddd64261ba6"></a>
 static std::vector&lt; <a class="el" href="classcolvardeps_1_1feature.html">feature</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvar_1_1cvc.html#a5f79e6cc6e882920ec4e7ddd64261ba6">cvc_features</a></td></tr>
@@ -950,8 +963,8 @@ static std::vector&lt; <a class="el" href="classcolvardeps_1_1feature.html">feat
 <tr class="separator:a5f79e6cc6e882920ec4e7ddd64261ba6 inherit pro_static_attribs_classcolvar_1_1cvc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a58d150bc9234222a5d723b76543d28f7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a58d150bc9234222a5d723b76543d28f7">&#9670;&nbsp;</a></span>apply_force()</h2>
+<a id="abc3c4ee3f203278cea7cd69ee89b6bf7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc3c4ee3f203278cea7cd69ee89b6bf7">&#9670;&nbsp;</a></span>apply_force()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -969,7 +982,7 @@ static std::vector&lt; <a class="el" href="classcolvardeps_1_1feature.html">feat
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -986,6 +999,40 @@ static std::vector&lt; <a class="el" href="classcolvardeps_1_1feature.html">feat
 
 </div>
 </div>
+<a id="a0fc05b48667da7225d467528102be9c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fc05b48667da7225d467528102be9c8">&#9670;&nbsp;</a></span>init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int colvar::alch_Flambda::init </td>
+          <td>(</td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>conf</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>An init function should be defined for every class inheriting from cvc </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">conf</td><td>Contents of the configuration file pertaining to this <a class="el" href="classcolvar_1_1cvc.html">cvc</a> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="classcolvar_1_1cvc.html#a20958d9050359e9200bf0e57e5ad33f3">colvar::cvc</a>.</p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="colvarcomp_8h_source.html">colvarcomp.h</a></li>
 <li>colvarcomp_alchlambda.cpp</li>
@@ -993,7 +1040,7 @@ static std::vector&lt; <a class="el" href="classcolvardeps_1_1feature.html">feat
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Dec 10 2026 15:33:28 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Mon Dec 14 2026 21:55:37 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>
