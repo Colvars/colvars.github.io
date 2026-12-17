@@ -48,12 +48,11 @@ var searchData=
   ['modify_5flock_1076',['modify_lock',['../classcvm_1_1atom__group.html#a10a4c63adb5002f7ddf7d21489e1ccfd',1,'cvm::atom_group']]],
   ['modify_5fstr_5fresult_1077',['modify_str_result',['../classcolvarscript.html#aa3d51f6c3375410f4ff76bc49deec0da',1,'colvarscript']]],
   ['module_1078',['module',['../classcolvarscript.html#afc0f16658766502ed520da153575bd5a',1,'colvarscript']]],
-  ['molecule_1079',['molecule',['../classcolvarproxy__namd.html#ac72c81b414fc5c0308f231f759c73fd5',1,'colvarproxy_namd']]],
-  ['monitor_5fcrossings_1080',['monitor_crossings',['../classcolvarmodule_1_1rotation.html#a9967b62b87d70fd7cf35b1a5b4fd8513',1,'colvarmodule::rotation']]],
-  ['msgcolvars_1081',['msgColvars',['../classcolvarproxy__vmd.html#a11d498ad34c25eee1264d11a5c56923b',1,'colvarproxy_vmd']]],
-  ['mult_1082',['mult',['../classcolvar__grid.html#a44046656fa8400d6bf6583416ddb4c85',1,'colvar_grid']]],
-  ['multiple_5freplicas_1083',['multiple_replicas',['../classcolvarbias__meta.html#a795c12aae8c0ae64166839531e1b7841a5569c538d97cd61b96beecc63990877a',1,'colvarbias_meta::multiple_replicas()'],['../classcolvarbias__opes.html#aa0746502440f618545740b18182851f4af7f86bbd315fcb429c9658393318e08f',1,'colvarbias_opes::multiple_replicas()']]],
-  ['multiplicity_1084',['multiplicity',['../classcolvar__grid.html#a4538cdb8d605ab9d70a0aeb7ca5a1f3d',1,'colvar_grid']]],
-  ['multiply_5fconstant_1085',['multiply_constant',['../classcolvar__grid.html#a5861f628eab12b32e08c995eac4ee3f6',1,'colvar_grid']]],
-  ['multiply_5fmatrix_1086',['multiply_matrix',['../classneuralnetworkCV_1_1neuralNetworkCompute.html#a93950e34788726c748a72b9c350be698',1,'neuralnetworkCV::neuralNetworkCompute']]]
+  ['monitor_5fcrossings_1079',['monitor_crossings',['../classcolvarmodule_1_1rotation.html#a9967b62b87d70fd7cf35b1a5b4fd8513',1,'colvarmodule::rotation']]],
+  ['msgcolvars_1080',['msgColvars',['../classcolvarproxy__vmd.html#a11d498ad34c25eee1264d11a5c56923b',1,'colvarproxy_vmd']]],
+  ['mult_1081',['mult',['../classcolvar__grid.html#a44046656fa8400d6bf6583416ddb4c85',1,'colvar_grid']]],
+  ['multiple_5freplicas_1082',['multiple_replicas',['../classcolvarbias__meta.html#a795c12aae8c0ae64166839531e1b7841a5569c538d97cd61b96beecc63990877a',1,'colvarbias_meta::multiple_replicas()'],['../classcolvarbias__opes.html#aa0746502440f618545740b18182851f4af7f86bbd315fcb429c9658393318e08f',1,'colvarbias_opes::multiple_replicas()']]],
+  ['multiplicity_1083',['multiplicity',['../classcolvar__grid.html#a4538cdb8d605ab9d70a0aeb7ca5a1f3d',1,'colvar_grid']]],
+  ['multiply_5fconstant_1084',['multiply_constant',['../classcolvar__grid.html#a5861f628eab12b32e08c995eac4ee3f6',1,'colvar_grid']]],
+  ['multiply_5fmatrix_1085',['multiply_matrix',['../classneuralnetworkCV_1_1neuralNetworkCompute.html#a93950e34788726c748a72b9c350be698',1,'neuralnetworkCV::neuralNetworkCompute']]]
 ];

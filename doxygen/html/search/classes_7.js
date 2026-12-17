@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['inertia_1917',['inertia',['../classcolvar_1_1inertia.html',1,'colvar']]],
-  ['inertia_5fz_1918',['inertia_z',['../classcolvar_1_1inertia__z.html',1,'colvar']]]
+  ['inertia_1916',['inertia',['../classcolvar_1_1inertia.html',1,'colvar']]],
+  ['inertia_5fz_1917',['inertia_z',['../classcolvar_1_1inertia__z.html',1,'colvar']]]
 ];
