@@ -294,10 +294,6 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>init_well_tempered_par
 <tr class="memitem:a7dc25e12372395dbe5f249bf1520a8f4"><td class="memItemLeft" align="right" valign="top"><a id="a7dc25e12372395dbe5f249bf1520a8f4"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>init_ebmeta_params</b> (std::string const &amp;conf)</td></tr>
 <tr class="separator:a7dc25e12372395dbe5f249bf1520a8f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0fe0b8a332de2845444748241759362e"><td class="memItemLeft" align="right" valign="top"><a id="a0fe0b8a332de2845444748241759362e"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias__meta.html#a0fe0b8a332de2845444748241759362e">clear_state_data</a> () override</td></tr>
-<tr class="memdesc:a0fe0b8a332de2845444748241759362e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delete only the allocatable data (save memory) <br /></td></tr>
-<tr class="separator:a0fe0b8a332de2845444748241759362e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5f28948d2c16fac54ff8fab003bbb6ea"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias__meta.html#a5f28948d2c16fac54ff8fab003bbb6ea">update</a> () override</td></tr>
 <tr class="separator:a5f28948d2c16fac54ff8fab003bbb6ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a10dcb352312c9a552986a2d4da340558"><td class="memItemLeft" align="right" valign="top"><a id="a10dcb352312c9a552986a2d4da340558"></a>
@@ -381,6 +377,7 @@ std::vector&lt; <a class="el" href="classcolvar.html">colvar</a> * &gt; *&#160;<
 <tr class="memdesc:ae6319c8308fcd46f610be53b2eeb8f3c inherit pub_methods_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access the i-th variable. <br /></td></tr>
 <tr class="separator:ae6319c8308fcd46f610be53b2eeb8f3c inherit pub_methods_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a85faf736f01810c9beadde8efb03b4ac inherit pub_methods_classcolvarbias"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#a85faf736f01810c9beadde8efb03b4ac">can_accumulate_data</a> ()</td></tr>
+<tr class="memdesc:a85faf736f01810c9beadde8efb03b4ac inherit pub_methods_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this bias records data (samples, hills...) from the current evaluation.  <a href="classcolvarbias.html#a85faf736f01810c9beadde8efb03b4ac">More...</a><br /></td></tr>
 <tr class="separator:a85faf736f01810c9beadde8efb03b4ac inherit pub_methods_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0da9fe4ee56b15b7a9f12b7ceedecb10 inherit pub_methods_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="a0da9fe4ee56b15b7a9f12b7ceedecb10"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#a0da9fe4ee56b15b7a9f12b7ceedecb10">communicate_forces</a> ()</td></tr>
@@ -750,6 +747,10 @@ virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 <tr class="memitem:aabea274b7368b025fef1d92b2bf03b33 inherit pub_methods_classcolvarbias__ti"><td class="memItemLeft" align="right" valign="top"><a id="aabea274b7368b025fef1d92b2bf03b33"></a>
 virtual int&#160;</td><td class="memItemRight" valign="bottom"><b>init_grids</b> ()</td></tr>
 <tr class="separator:aabea274b7368b025fef1d92b2bf03b33 inherit pub_methods_classcolvarbias__ti"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac36050d52c3a478703e9b7b225ff97aa inherit pub_methods_classcolvarbias__ti"><td class="memItemLeft" align="right" valign="top"><a id="ac36050d52c3a478703e9b7b225ff97aa"></a>
+virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias__ti.html#ac36050d52c3a478703e9b7b225ff97aa">check_other_biases</a> ()</td></tr>
+<tr class="memdesc:ac36050d52c3a478703e9b7b225ff97aa inherit pub_methods_classcolvarbias__ti"><td class="mdescLeft">&#160;</td><td class="mdescRight">TI samples would include the forces of other time-dependent biases, unless subtracted. <br /></td></tr>
+<tr class="separator:ac36050d52c3a478703e9b7b225ff97aa inherit pub_methods_classcolvarbias__ti"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a74dae24feb767d957bf4f5917028749d inherit pub_methods_classcolvarbias__ti"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias__ti.html#a74dae24feb767d957bf4f5917028749d">update_system_forces</a> (std::vector&lt; <a class="el" href="classcolvarvalue.html">colvarvalue</a> &gt; const *subtract_forces)</td></tr>
 <tr class="separator:a74dae24feb767d957bf4f5917028749d inherit pub_methods_classcolvarbias__ti"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -1129,6 +1130,10 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <a class="el" href="classcolvarmodule.html#af5c180df4b713800d770d96612c59489">cvm::step_number</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#a15d4536b41ea8f408ea8dd768c8ebef8">state_file_step</a></td></tr>
 <tr class="memdesc:a15d4536b41ea8f408ea8dd768c8ebef8 inherit pro_attribs_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Step number read from the last state file. <br /></td></tr>
 <tr class="separator:a15d4536b41ea8f408ea8dd768c8ebef8 inherit pro_attribs_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab59f90b72ccbbee2d5879ae7b9b58074 inherit pro_attribs_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="ab59f90b72ccbbee2d5879ae7b9b58074"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#ab59f90b72ccbbee2d5879ae7b9b58074">state_loaded</a> = false</td></tr>
+<tr class="memdesc:ab59f90b72ccbbee2d5879ae7b9b58074 inherit pro_attribs_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a state was loaded for this bias: if so, step zero of the run repeats the last step of the previous one, whose data are already in that state (see stepZeroData) <br /></td></tr>
+<tr class="separator:ab59f90b72ccbbee2d5879ae7b9b58074 inherit pro_attribs_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a11e947b5d4c578a6f019ec8c14b99282 inherit pro_attribs_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="a11e947b5d4c578a6f019ec8c14b99282"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#a11e947b5d4c578a6f019ec8c14b99282">matching_state</a></td></tr>
 <tr class="memdesc:a11e947b5d4c578a6f019ec8c14b99282 inherit pro_attribs_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flag used to tell if the state string being read is for this bias. <br /></td></tr>
@@ -1536,7 +1541,7 @@ static const char *const&#160;</td><td class="memItemRight" valign="bottom"><a c
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Wed Dec 23 2026 11:14:36 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sat Dec 26 2026 09:36:56 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

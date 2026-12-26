@@ -189,6 +189,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear_error</b> ()</t
 <tr class="separator:a86c8cc20f59eb806e3bfcf6b39f04fdf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a557db95619f288bed77f66b827e8bd03"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcolvarmodule.html#af5c180df4b713800d770d96612c59489">step_number</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#a557db95619f288bed77f66b827e8bd03">step_absolute</a> ()</td></tr>
 <tr class="separator:a557db95619f288bed77f66b827e8bd03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada53d32ee8139729cda47b08cd9791d6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#ada53d32ee8139729cda47b08cd9791d6">evaluating_new_step</a> () const</td></tr>
+<tr class="memdesc:ada53d32ee8139729cda47b08cd9791d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the current evaluation is a new point of the trajectory.  <a href="classcolvarmodule.html#ada53d32ee8139729cda47b08cd9791d6">More...</a><br /></td></tr>
+<tr class="separator:ada53d32ee8139729cda47b08cd9791d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a64c0ce569499b99144c256d2e12288d6"><td class="memItemLeft" align="right" valign="top"><a id="a64c0ce569499b99144c256d2e12288d6"></a>
 std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#a64c0ce569499b99144c256d2e12288d6">output_prefix</a> ()</td></tr>
 <tr class="memdesc:a64c0ce569499b99144c256d2e12288d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accessor for the above. <br /></td></tr>
@@ -1105,6 +1108,26 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 
 </div>
 </div>
+<a id="ada53d32ee8139729cda47b08cd9791d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada53d32ee8139729cda47b08cd9791d6">&#9670;&nbsp;</a></span>evaluating_new_step()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool colvarmodule::evaluating_new_step </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Whether the current evaluation is a new point of the trajectory. </p>
+<p>False if the engine repeats a step that was already computed, e.g. at the start of a new "run" command. Biases record data only from new points; each bias adds its own rules for step zero (<a class="el" href="classcolvarbias.html#a85faf736f01810c9beadde8efb03b4ac" title="Whether this bias records data (samples, hills...) from the current evaluation.">colvarbias::can_accumulate_data()</a>). </p>
+
+</div>
+</div>
 <a id="acd9f035364ca1b14cabdeb9ca016dd97"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acd9f035364ca1b14cabdeb9ca016dd97">&#9670;&nbsp;</a></span>getline()</h2>
 
@@ -1587,7 +1610,7 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Wed Dec 23 2026 11:14:36 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sat Dec 26 2026 09:36:57 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>
