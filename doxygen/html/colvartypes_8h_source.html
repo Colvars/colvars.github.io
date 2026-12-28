@@ -366,7 +366,7 @@ $(function() {
 <div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;            (count &lt; (v.size()-1) ? ((is &gt;&gt; sep) &amp;&amp; (sep == <span class="charliteral">&#39;,&#39;</span>)) : <span class="keyword">true</span>) ) {</div>
 <div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;      <span class="keywordflow">if</span> (++count == v.size()) <span class="keywordflow">break</span>;</div>
 <div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;    }</div>
-<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;    <span class="keywordflow">if</span> (count &lt; v.size()) {</div>
+<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;    <span class="keywordflow">if</span> (count &lt; v.size() || !(is &gt;&gt; sep) || !(sep == <span class="charliteral">&#39;)&#39;</span>)) {</div>
 <div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;      is.clear();</div>
 <div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;      is.seekg(start_pos, std::ios::beg);</div>
 <div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;      is.setstate(std::ios::failbit);</div>
@@ -1679,7 +1679,7 @@ $(function() {
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sat Dec 26 2026 09:36:56 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Mon Dec 28 2026 15:22:18 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>
