@@ -2,8 +2,8 @@
 <head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <title>4 Enabling and controlling the Colvars module in VMD ‣ Collective Variables Module Reference manual for VMD</title>
-<!--Generated on Mon Dec 28 15:22:04 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
-<!--Document created on Code version: 2026‐12‐28.-->
+<!--Generated on Tue Dec 29 17:41:29 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
+<!--Document created on Code version: 2026‐12‐29.-->
 
 <link rel="shortcut icon" href="logo/colvars-logo-compact.svg" type="image/svg+xml">
 <link rel="stylesheet" href="LaTeXML.css" type="text/css">
@@ -241,7 +241,10 @@ Because not only a state file (used to continue simulations) but also other data
 cv save "&lt;job&gt;"
 </pre>
 
-</p>
+The prefix is used only for the files written by this call: the names of all files written later in the simulation do not change.
+Files that are appended during a simulation (such as the Colvars trajectory, the metadynamics hills trajectory, or history files) are not written by <span class="ltx_text ltx_font_typewriter">save</span>, and are not affected by it.
+Histogram files with a name set explicitly by <span class="ltx_text ltx_font_typewriter">outputFile</span> or <span class="ltx_text ltx_font_typewriter">outputFileDX</span> are written to that name, regardless of the prefix.
+In multiple-replica simulations with shared ABF or OPES, writing output files requires communication: <span class="ltx_text ltx_font_typewriter">save</span> must then be called by all replicas at the same step.</p>
 </div>
 </section>
 <section id="sec:cv_command_atomic_data" class="ltx_subsubsection">
@@ -480,6 +483,16 @@ Please note that the file above must contain only the state information for that
 <p class="ltx_p">This pair of functions is also used internally by Colvars to implement e.g. multiple-walker metadynamics (<a href="sec_colvarbias.html#sec:colvarbias_meta_mr" title="7.6.7 Multiple-walker metadynamics ‣ 7.6 Metadynamics ‣ 7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref"><span class="ltx_text ltx_ref_tag">7.6.7</span></a>), but they can be called from a scripted function to implement alternative coupling schemes.</p>
 </div>
 <div id="SS2.SSS9.p3" class="ltx_para">
+<p class="ltx_p">Other output files of a bias, such as free energy profiles or histograms, can be written at any time with the “<span class="ltx_text ltx_font_typewriter">writeoutput</span>” function:
+
+<pre class="ltx_verbatim cv_example cv_example_engine ltx_font_typewriter">
+cv bias "metadynamics1" writeoutput "snapshot"
+</pre>
+
+As with <span class="ltx_text ltx_font_typewriter">cv save</span> (<a href="#sec:cv_command_loadsave" title="4.2.3 Loading and saving the Colvars state and other information ‣ 4.2 Using the scripting interface to control the Colvars module ‣ 4 Enabling and controlling the Colvars module in VMD ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2.3</span></a>), the prefix is used only for this call and files that are appended during a simulation are not written.
+For a <span class="ltx_text ltx_font_typewriter">metadynamics</span> bias, the PMF includes the hills added up to the last update of the grids (see <a href="sec_colvarbias.html#metadynamics%7CgridsUpdateFrequency" title="2nd item ‣ 7.6.4 Performance optimization ‣ 7.6 Metadynamics ‣ 7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref ltx_font_typewriter">gridsUpdateFrequency</a>).</p>
+</div>
+<div id="SS2.SSS9.p4" class="ltx_para">
 <p class="ltx_p">See <a href="sec_cvscript_cmdline.html#sec:cvscript_cmdline_bias" title="8.3 Commands to manage individual biases ‣ 8 Tcl command-line interface: list of commands ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref"><span class="ltx_text ltx_ref_tag">8.3</span></a> for a complete list of scripting commands used to manage biases.</p>
 </div>
 </section>
@@ -1225,7 +1238,7 @@ For two dimensional grid files, this allows quick visualization by programs such
 <div class="ltx_align_center">
 <a href="sec_dashboard.html" title="In Collective Variables Module Reference manual for VMD" class="ltx_ref" rel="prev"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3 </span>The Colvars dashboard</span></a><a href="bib.html" title="In Collective Variables Module Reference manual for VMD" class="ltx_ref" rel="bibliography"><span class="ltx_text ltx_ref_title">References</span></a><a href="idx.html" title="In Collective Variables Module Reference manual for VMD" class="ltx_ref" rel="index"><span class="ltx_text ltx_ref_title">Index</span></a><a href="sec_colvar.html" title="In Collective Variables Module Reference manual for VMD" class="ltx_ref" rel="next"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5 </span>Defining collective variables</span></a>
 </div>
-<div class="ltx_page_logo">Generated  on Mon Dec 28 15:22:04 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
+<div class="ltx_page_logo">Generated  on Tue Dec 29 17:41:29 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
 </div></footer>
 </div>
 </body>

@@ -192,10 +192,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear_error</b> ()</t
 <tr class="memitem:ada53d32ee8139729cda47b08cd9791d6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#ada53d32ee8139729cda47b08cd9791d6">evaluating_new_step</a> () const</td></tr>
 <tr class="memdesc:ada53d32ee8139729cda47b08cd9791d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the current evaluation is a new point of the trajectory.  <a href="classcolvarmodule.html#ada53d32ee8139729cda47b08cd9791d6">More...</a><br /></td></tr>
 <tr class="separator:ada53d32ee8139729cda47b08cd9791d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a64c0ce569499b99144c256d2e12288d6"><td class="memItemLeft" align="right" valign="top"><a id="a64c0ce569499b99144c256d2e12288d6"></a>
-std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#a64c0ce569499b99144c256d2e12288d6">output_prefix</a> ()</td></tr>
-<tr class="memdesc:a64c0ce569499b99144c256d2e12288d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accessor for the above. <br /></td></tr>
-<tr class="separator:a64c0ce569499b99144c256d2e12288d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2d89c17668ba768e69b710f26ed20236"><td class="memItemLeft" align="right" valign="top"><a id="a2d89c17668ba768e69b710f26ed20236"></a>
+std::string const  &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#a2d89c17668ba768e69b710f26ed20236">output_prefix</a> () const</td></tr>
+<tr class="memdesc:a2d89c17668ba768e69b710f26ed20236"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prefix for all output files for this run (defined by the proxy) <br /></td></tr>
+<tr class="separator:a2d89c17668ba768e69b710f26ed20236"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1ece56309fcfb1de303e9cd0813299a7"><td class="memItemLeft" align="right" valign="top"><a id="a1ece56309fcfb1de303e9cd0813299a7"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>register_named_atom_group</b> (atom_group *ag)</td></tr>
 <tr class="separator:a1ece56309fcfb1de303e9cd0813299a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -383,6 +383,10 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#aa890feaf20b33e29c091778e2968b988">write_output_files</a> ()</td></tr>
 <tr class="memdesc:aa890feaf20b33e29c091778e2968b988"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write all other output files. <br /></td></tr>
 <tr class="separator:aa890feaf20b33e29c091778e2968b988"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae75e6e40a8f527cca79140097bc15abd"><td class="memItemLeft" align="right" valign="top"><a id="ae75e6e40a8f527cca79140097bc15abd"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#ae75e6e40a8f527cca79140097bc15abd">write_output_files</a> (std::string const &amp;prefix)</td></tr>
+<tr class="memdesc:ae75e6e40a8f527cca79140097bc15abd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write the output files of all biases once to the given prefix, without affecting later output. <br /></td></tr>
+<tr class="separator:ae75e6e40a8f527cca79140097bc15abd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a49efc5129a53b498b9238d3561a0440a"><td class="memItemLeft" align="right" valign="top"><a id="a49efc5129a53b498b9238d3561a0440a"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#a49efc5129a53b498b9238d3561a0440a">backup_file</a> (char const *filename)</td></tr>
 <tr class="memdesc:a49efc5129a53b498b9238d3561a0440a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Backup a file before writing it. <br /></td></tr>
@@ -887,10 +891,6 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 <tr class="separator:a6db2ce26fc77e27d7aa28124e4587516"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d228802609d99aaee261e01b8768e06"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#a9d228802609d99aaee261e01b8768e06">errorCode</a> = 0</td></tr>
 <tr class="separator:a9d228802609d99aaee261e01b8768e06"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af3c31eccaea134be14ab4946cd99ae76"><td class="memItemLeft" align="right" valign="top"><a id="af3c31eccaea134be14ab4946cd99ae76"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#af3c31eccaea134be14ab4946cd99ae76">cvm_output_prefix</a></td></tr>
-<tr class="memdesc:af3c31eccaea134be14ab4946cd99ae76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prefix for all output files for this run. <br /></td></tr>
-<tr class="separator:af3c31eccaea134be14ab4946cd99ae76"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d2aa4055e5ef3fdcee25b716f02f806"><td class="memItemLeft" align="right" valign="top"><a id="a9d2aa4055e5ef3fdcee25b716f02f806"></a>
 std::vector&lt; <a class="el" href="classcolvar.html">colvar</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarmodule.html#a9d2aa4055e5ef3fdcee25b716f02f806">colvars</a></td></tr>
 <tr class="memdesc:a9d2aa4055e5ef3fdcee25b716f02f806"><td class="mdescLeft">&#160;</td><td class="mdescRight">Array of collective variables. <br /></td></tr>
@@ -1610,7 +1610,7 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Dec 28 2026 15:22:19 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Tue Dec 29 2026 17:41:39 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

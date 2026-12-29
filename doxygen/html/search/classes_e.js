@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['quaternion_1937',['quaternion',['../classcolvarmodule_1_1quaternion.html',1,'colvarmodule']]]
+  ['quaternion_1940',['quaternion',['../classcolvarmodule_1_1quaternion.html',1,'colvarmodule']]]
 ];

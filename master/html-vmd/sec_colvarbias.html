@@ -2,8 +2,8 @@
 <head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <title>7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD</title>
-<!--Generated on Mon Dec 28 15:22:04 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
-<!--Document created on Code version: 2026‐12‐28.-->
+<!--Generated on Tue Dec 29 17:41:29 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
+<!--Document created on Code version: 2026‐12‐29.-->
 
 <link rel="shortcut icon" href="logo/colvars-logo-compact.svg" type="image/svg+xml">
 <link rel="stylesheet" href="LaTeXML.css" type="text/css">
@@ -26,7 +26,7 @@
 <link rel="section" href="sec_compilation_notes.html" title="10 Compilation notes ‣ Collective Variables Module Reference manual for VMD">
 <link rel="index" href="idx.html" title="Index ‣ Collective Variables Module Reference manual for VMD">
 <link rel="bibliography" href="bib.html" title="References ‣ Collective Variables Module Reference manual for VMD">
-<meta name="keywords" lang="en" content=", , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , colvar bias, global">
+<meta name="keywords" lang="en" content=", , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , colvar bias, global">
 </head>
 <body>
 <nav class="ltx_page_navbar"><a href="./" title="" class="ltx_ref" rel="start"><span class="ltx_text ltx_ref_title">Collective Variables Module<span class="ltx_text"> </span>Reference manual for VMD</span></a>
@@ -216,7 +216,10 @@ If <span class="ltx_text ltx_font_typewriter">bypassExtendedLagrangian</span> is
 <p class="ltx_p">This option is meaningful for biases that record and accumulate data during a simulation, such as ABF (<a href="#sec:colvarbias_abf" title="7.3 Adaptive Biasing Force ‣ 7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref"><span class="ltx_text ltx_ref_tag">7.3</span></a>), metadynamics (<a href="#sec:colvarbias_meta" title="7.6 Metadynamics ‣ 7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref"><span class="ltx_text ltx_ref_tag">7.6</span></a>), histograms (<a href="#sec:colvarbias_histogram" title="7.13 Multidimensional histograms ‣ 7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref"><span class="ltx_text ltx_ref_tag">7.13</span></a>) and in general any bias that accumulates free-energy samples with thermodynamic integration, or TI (<a href="#sec:colvarbias_ti" title="7.2 Thermodynamic integration ‣ 7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref"><span class="ltx_text ltx_ref_tag">7.2</span></a>).
 When this option is disabled (default), data will only be recorded into the bias after the first coordinate update: this is generally the correct choice in simulation runs.
 When the bias continues from a state file, step 0 is the last step of the previous run, whose data are already in that state: they are not recorded a second time.
-Biasing energy and forces will always be computed for all active biases, regardless of this option.</p>
+Biasing energy and forces will always be computed for all active biases, regardless of this option.
+
+
+</p>
 </div>
 </li>
 <li id="colvarbias|scaledBiasingForce" class="ltx_item" style="list-style-type:none;">
@@ -600,7 +603,8 @@ difference of two components, or <span class="ltx_text ltx_font_typewriter">dist
 <div id="I4.i4.p1" class="ltx_para">
 <p class="ltx_p"><em class="ltx_emph ltx_font_italic">Mutual orthogonality of components</em>: when several components are combined into a colvar,
 it is assumed that their vectors <math id="I4.i4.p1.m1" class="ltx_Math" alttext="{\mbox{\boldmath{$v$}}}_{i}" display="inline"><msub><mi>𝒗</mi><mi>i</mi></msub></math> (equation (<a href="#eq:gradient_vector" title="In 7.3 Adaptive Biasing Force ‣ 7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref"><span class="ltx_text ltx_ref_tag">30</span></a>))
-are mutually orthogonal. The cases described for colvars in the previous paragraph apply.</p>
+are mutually orthogonal. The cases described for colvars in the previous paragraph apply.
+</p>
 </div>
 </li>
 <li id="I4.i5" class="ltx_item" style="list-style-type:none;">
@@ -1684,28 +1688,41 @@ in one of the colvars, grids are automatically expanded along the
 direction of that colvar.</p>
 </div>
 </li>
-<li id="I17.i2" class="ltx_item" style="list-style-type:none;">
+<li id="metadynamics|gridsUpdateFrequency" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
 <div id="I17.i2.p1" class="ltx_para">
+<p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">gridsUpdateFrequency</span> — <em class="ltx_emph ltx_font_italic">Frequency of projection of the hills onto the grids</em>
+<br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">newHillFrequency</span> [ positive integer, context: <span class="ltx_text ltx_font_typewriter">metadynamics</span> ]</span></p>
+</div>
+<div id="I17.i2.p2" class="ltx_para">
+<p class="ltx_p">When <span class="ltx_text ltx_font_typewriter">useGrids</span> is <span class="ltx_text ltx_font_typewriter">on</span>, this option sets the number of steps between updates of the grids.
+Hills added since the last update are computed analytically.
+PMF files are computed from the grids: if this number is larger than <span class="ltx_text ltx_font_typewriter">newHillFrequency</span>, they may not include the most recent hills.
+Setting <a href="#colvarbias%7CoutputFreq" title="4th item ‣ 7 Biasing and analysis methods ‣ Collective Variables Module Reference manual for VMD" class="ltx_ref ltx_font_typewriter">outputFreq</a> to a multiple of <span class="ltx_text ltx_font_typewriter">gridsUpdateFrequency</span> avoids this for the hills added by the current simulation.</p>
+</div>
+</li>
+<li id="I17.i3" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="I17.i3.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">rebinGrids</span> — <em class="ltx_emph ltx_font_italic">Recompute the grids when reading a state
 file</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">metadynamics</span> ]</span></p>
 </div>
-<div id="I17.i2.p2" class="ltx_para">
+<div id="I17.i3.p2" class="ltx_para">
 <p class="ltx_p">When restarting from a state file, the grid’s parameters (boundaries
 and widths) saved in the state file override those in the
 configuration file. Enabling this option forces the grids to match
 those in the current configuration file.</p>
 </div>
 </li>
-<li id="I17.i3" class="ltx_item" style="list-style-type:none;">
+<li id="I17.i4" class="ltx_item" style="list-style-type:none;">
 <span class="ltx_tag ltx_tag_item">•</span> 
-<div id="I17.i3.p1" class="ltx_para">
+<div id="I17.i4.p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text cv_keyword ltx_font_typewriter">keepHills</span> — <em class="ltx_emph ltx_font_italic">Write each individual hill to the state
 file</em>
 <br class="ltx_break"><span class="ltx_text cv_keymeta">Default: <span class="ltx_text ltx_font_typewriter">off</span> [ boolean, context: <span class="ltx_text ltx_font_typewriter">metadynamics</span> ]</span></p>
 </div>
-<div id="I17.i3.p2" class="ltx_para">
+<div id="I17.i4.p2" class="ltx_para">
 <p class="ltx_p">When <span class="ltx_text ltx_font_typewriter">useGrids</span> and this option are <span class="ltx_text ltx_font_typewriter">on</span>, all hills
 are saved to the state file in their analytic form, alongside their
 grids. This makes it possible to later use exact analytic Gaussians
@@ -3880,7 +3897,7 @@ to increase performance.</p>
 <div class="ltx_align_center">
 <a href="sec_colvar_atom_groups.html" title="In Collective Variables Module Reference manual for VMD" class="ltx_ref" rel="prev"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">6 </span>Selecting atoms</span></a><a href="bib.html" title="In Collective Variables Module Reference manual for VMD" class="ltx_ref" rel="bibliography"><span class="ltx_text ltx_ref_title">References</span></a><a href="idx.html" title="In Collective Variables Module Reference manual for VMD" class="ltx_ref" rel="index"><span class="ltx_text ltx_ref_title">Index</span></a><a href="sec_cvscript_cmdline.html" title="In Collective Variables Module Reference manual for VMD" class="ltx_ref" rel="next"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">8 </span>Tcl command-line interface: list of commands</span></a>
 </div>
-<div class="ltx_page_logo">Generated  on Mon Dec 28 15:22:04 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
+<div class="ltx_page_logo">Generated  on Tue Dec 29 17:41:29 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
 </div></footer>
 </div>
 </body>

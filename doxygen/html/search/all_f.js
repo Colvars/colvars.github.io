@@ -24,7 +24,7 @@ var searchData=
   ['output_5fbuffer_1155',['output_buffer',['../classcvm_1_1memory__stream.html#a934537b1c101ea4ff396371dc2981fa5',1,'cvm::memory_stream']]],
   ['output_5ffreq_1156',['output_freq',['../classcolvarbias.html#a8a34b9372b8df39531ecb2e04c752190',1,'colvarbias']]],
   ['output_5flocation_1157',['output_location',['../classcvm_1_1memory__stream.html#a70257d0cc9db9336da7e76e1f437a782',1,'cvm::memory_stream']]],
-  ['output_5fprefix_1158',['output_prefix',['../classcolvarbias.html#af6a378920ad82509ba44089c668f584d',1,'colvarbias::output_prefix()'],['../classcolvarmodule.html#a64c0ce569499b99144c256d2e12288d6',1,'colvarmodule::output_prefix()'],['../classcolvarproxy.html#ae4afd0e01411dde1bcb8d5038549b92c',1,'colvarproxy::output_prefix() const']]],
+  ['output_5fprefix_1158',['output_prefix',['../classcolvarmodule.html#a2d89c17668ba768e69b710f26ed20236',1,'colvarmodule::output_prefix()'],['../classcolvarproxy.html#ae4afd0e01411dde1bcb8d5038549b92c',1,'colvarproxy::output_prefix() const']]],
   ['output_5fprefix_5fstr_1159',['output_prefix_str',['../classcolvarproxy.html#adc6dcefacf682e27f37e45e33b0f1a6d',1,'colvarproxy']]],
   ['output_5fstream_1160',['output_stream',['../classcolvarproxy.html#afecad039dcabf9cc4b729c32314d8512',1,'colvarproxy::output_stream()'],['../classcolvarproxy__namd.html#a832d2fefce741fefcb2da0fff2157fec',1,'colvarproxy_namd::output_stream()']]],
   ['output_5fstream_5ferror_5f_1161',['output_stream_error_',['../classcolvarproxy.html#ae804dd63e3124a281188e5152e4eca22',1,'colvarproxy']]],

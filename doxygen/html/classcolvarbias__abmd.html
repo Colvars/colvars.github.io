@@ -160,10 +160,9 @@ std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="
 <a class="el" href="classcvm_1_1memory__stream.html">cvm::memory_stream</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias__abmd.html#a3663f0727f335894d99d30bfcccdb78e">read_state_data</a> (<a class="el" href="classcvm_1_1memory__stream.html">cvm::memory_stream</a> &amp;is) override</td></tr>
 <tr class="memdesc:a3663f0727f335894d99d30bfcccdb78e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read all mutable data not already set by <a class="el" href="classcolvarbias__abmd.html#abde451007e2ac7968fb8d4a1357bff14" title="Read the values of specific mutable properties from a string.">set_state_params()</a> from an unformatted stream. <br /></td></tr>
 <tr class="separator:a3663f0727f335894d99d30bfcccdb78e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5f9d2a1262c697de6d95b34ba249c4b0"><td class="memItemLeft" align="right" valign="top"><a id="a5f9d2a1262c697de6d95b34ba249c4b0"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias__abmd.html#a5f9d2a1262c697de6d95b34ba249c4b0">write_output_files</a> () override</td></tr>
-<tr class="memdesc:a5f9d2a1262c697de6d95b34ba249c4b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write any output files that this bias may have (e.g. PMF files) <br /></td></tr>
-<tr class="separator:a5f9d2a1262c697de6d95b34ba249c4b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a552b7f6df6436b36e97335e4f101d4f7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias__abmd.html#a552b7f6df6436b36e97335e4f101d4f7">write_output_files_prefix</a> (std::string const &amp;prefix) override</td></tr>
+<tr class="memdesc:a552b7f6df6436b36e97335e4f101d4f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write the output files of this bias using the given prefix.  <a href="classcolvarbias__abmd.html#a552b7f6df6436b36e97335e4f101d4f7">More...</a><br /></td></tr>
+<tr class="separator:a552b7f6df6436b36e97335e4f101d4f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classcolvarbias"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classcolvarbias')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classcolvarbias.html">colvarbias</a></td></tr>
 <tr class="memitem:a2012d7262356cb524bbe0bad5cf32d06 inherit pub_methods_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="a2012d7262356cb524bbe0bad5cf32d06"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#a2012d7262356cb524bbe0bad5cf32d06">add_colvar</a> (std::string const &amp;cv_name)</td></tr>
@@ -302,6 +301,18 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#aa85f1378271f7dcf2f3613a4b6ac23a8">setup_output</a> ()</td></tr>
 <tr class="memdesc:aa85f1378271f7dcf2f3613a4b6ac23a8 inherit pub_methods_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">(Re)initialize the output files (does not write them yet) <br /></td></tr>
 <tr class="separator:aa85f1378271f7dcf2f3613a4b6ac23a8 inherit pub_methods_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4960041691899bb08d2c84d757680f8 inherit pub_methods_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="ad4960041691899bb08d2c84d757680f8"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#ad4960041691899bb08d2c84d757680f8">write_output_files</a> ()</td></tr>
+<tr class="memdesc:ad4960041691899bb08d2c84d757680f8 inherit pub_methods_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write any output files that this bias may have (e.g. PMF files) <br /></td></tr>
+<tr class="separator:ad4960041691899bb08d2c84d757680f8 inherit pub_methods_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ea62aa072eb9ce08894a17e10212ca2 inherit pub_methods_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="a3ea62aa072eb9ce08894a17e10212ca2"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#a3ea62aa072eb9ce08894a17e10212ca2">is_run_output_prefix</a> (std::string const &amp;prefix) const</td></tr>
+<tr class="memdesc:a3ea62aa072eb9ce08894a17e10212ca2 inherit pub_methods_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this is the output prefix of the current run, and not one requested for a single write. <br /></td></tr>
+<tr class="separator:a3ea62aa072eb9ce08894a17e10212ca2 inherit pub_methods_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0074a2c726dcc60b91639646b3077fc inherit pub_methods_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="af0074a2c726dcc60b91639646b3077fc"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#af0074a2c726dcc60b91639646b3077fc">pmf_output_prefix</a> (std::string const &amp;prefix) const</td></tr>
+<tr class="memdesc:af0074a2c726dcc60b91639646b3077fc inherit pub_methods_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prefix for PMF-related files: includes the bias name if several biases compute PMFs. <br /></td></tr>
+<tr class="separator:af0074a2c726dcc60b91639646b3077fc inherit pub_methods_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a25fd4ff9c796628f169d603bd04a5b50 inherit pub_methods_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="a25fd4ff9c796628f169d603bd04a5b50"></a>
 virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#a25fd4ff9c796628f169d603bd04a5b50">write_state_to_replicas</a> ()</td></tr>
 <tr class="memdesc:a25fd4ff9c796628f169d603bd04a5b50 inherit pub_methods_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">If this bias is communicating with other replicas through files, send it to them. <br /></td></tr>
@@ -891,10 +902,6 @@ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class
 size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#a8a34b9372b8df39531ecb2e04c752190">output_freq</a></td></tr>
 <tr class="memdesc:a8a34b9372b8df39531ecb2e04c752190 inherit pub_attribs_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frequency for writing output files. <br /></td></tr>
 <tr class="separator:a8a34b9372b8df39531ecb2e04c752190 inherit pub_attribs_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af6a378920ad82509ba44089c668f584d inherit pub_attribs_classcolvarbias"><td class="memItemLeft" align="right" valign="top"><a id="af6a378920ad82509ba44089c668f584d"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcolvarbias.html#af6a378920ad82509ba44089c668f584d">output_prefix</a></td></tr>
-<tr class="memdesc:af6a378920ad82509ba44089c668f584d inherit pub_attribs_classcolvarbias"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this prefix for all output files. <br /></td></tr>
-<tr class="separator:af6a378920ad82509ba44089c668f584d inherit pub_attribs_classcolvarbias"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_attribs_classcolvardeps"><td colspan="2" onclick="javascript:toggleInherit('pub_attribs_classcolvardeps')"><img src="closed.png" alt="-"/>&#160;Public Attributes inherited from <a class="el" href="classcolvardeps.html">colvardeps</a></td></tr>
 <tr class="memitem:a4facda3836e54a8fb85dc5e4d604404b inherit pub_attribs_classcolvardeps"><td class="memItemLeft" align="right" valign="top"><a id="a4facda3836e54a8fb85dc5e4d604404b"></a>
 object_t&#160;</td><td class="memItemRight" valign="bottom"><b>my_type</b> = object_t::undefined</td></tr>
@@ -1045,6 +1052,37 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 
 </div>
 </div>
+<a id="a552b7f6df6436b36e97335e4f101d4f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a552b7f6df6436b36e97335e4f101d4f7">&#9670;&nbsp;</a></span>write_output_files_prefix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int colvarbias_abmd::write_output_files_prefix </td>
+          <td>(</td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write the output files of this bias using the given prefix. </p>
+<p>If this is not the prefix of the current run (see <a class="el" href="classcolvarbias.html#a3ea62aa072eb9ce08894a17e10212ca2" title="Whether this is the output prefix of the current run, and not one requested for a single write.">is_run_output_prefix()</a>), only files that are complete at each write should be written, not those that are appended during the run </p>
+
+<p>Reimplemented from <a class="el" href="classcolvarbias.html#af43f8fc629b50ca92f60d7ef8c96502e">colvarbias</a>.</p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="colvarbias__abmd_8h_source.html">colvarbias_abmd.h</a></li>
 <li>colvarbias_abmd.cpp</li>
@@ -1052,7 +1090,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Dec 28 2026 15:22:18 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Tue Dec 29 2026 17:41:39 for Collective Variables Module - Developer Documentation by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>
